@@ -44,6 +44,12 @@ class MachinePulseEdge:
     def emergency_stop(self) -> None:
         self._emergency_stop = True
 
+    def clear_emergency_stop(self, now: float, *, confirmed: bool = False) -> None:
+        if not confirmed:
+            raise RuntimeError("emergency stop release requires explicit confirmation")
+        self.safety.reset(now, emergency_cleared=True)
+        self._emergency_stop = False
+
     def _write(self, telemetry: dict[str, Any]) -> None:
         if self.log_path:
             with self.log_path.open("a", encoding="utf-8") as stream:

@@ -1,0 +1,19 @@
+{
+  "mode": "simulation",
+  "ros_domain_id": 74,
+  "ros_namespace": "/machinepulse",
+  "warmup_s": 1.0,
+  "simulation": {
+    "dt_s": 0.1,
+    "duration_s": 6.0,
+    "fault_onset_s": 2.0,
+    "command_rad_s": 60.0
+  },
+  "limits": {
+    "maximum_speed_rad_s": 150.0,
+    "current_a": [-30.0, 30.0],
+    "temperature_c": [-20.0, 90.0],
+    "vibration_g": [0.0, 1.5],
+    "maximum_compensation_s": 5.0
+  }
+}

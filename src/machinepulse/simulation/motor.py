@@ -47,6 +47,11 @@ class MotorSimulator:
     def emergency_stop(self) -> None:
         self._emergency_stop = True
 
+    def release_emergency_stop(self, *, confirmed: bool = False) -> None:
+        if not confirmed:
+            raise RuntimeError("emergency stop release requires explicit confirmation")
+        self._emergency_stop = False
+
     def frames(self):
         self.reset()
         while self.time_s < self.duration_s - 1e-9:

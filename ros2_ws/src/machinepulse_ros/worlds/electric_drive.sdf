@@ -1,0 +1,41 @@
+<?xml version="1.0" ?>
+<sdf version="1.9">
+  <world name="machinepulse_electric_drive">
+    <gravity>0 0 0</gravity>
+    <model name="electric_drive">
+      <pose>0 0 0.5 0 0 0</pose>
+      <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+        <joint_name>drive_shaft</joint_name>
+        <topic>/machinepulse/joint_states</topic>
+      </plugin>
+      <link name="stator">
+        <visual name="stator_visual">
+          <geometry><cylinder><radius>0.28</radius><length>0.45</length></cylinder></geometry>
+          <material><ambient>0.12 0.20 0.30 1</ambient><diffuse>0.20 0.35 0.50 1</diffuse></material>
+        </visual>
+        <collision name="stator_collision"><geometry><cylinder><radius>0.28</radius><length>0.45</length></cylinder></geometry></collision>
+        <inertial><mass>8.0</mass><inertia><ixx>0.2</ixx><iyy>0.2</iyy><izz>0.16</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+      </link>
+      <link name="rotor">
+        <pose>0 0 0.45 0 0 0</pose>
+        <visual name="rotor_visual">
+          <geometry><cylinder><radius>0.12</radius><length>0.55</length></cylinder></geometry>
+          <material><ambient>0.65 0.20 0.08 1</ambient><diffuse>0.85 0.32 0.10 1</diffuse></material>
+        </visual>
+        <collision name="rotor_collision"><geometry><cylinder><radius>0.12</radius><length>0.55</length></cylinder></geometry></collision>
+        <inertial><mass>1.2</mass><inertia><ixx>0.04</ixx><iyy>0.04</iyy><izz>0.009</izz><ixy>0</ixy><ixz>0</ixz><iyz>0</iyz></inertia></inertial>
+      </link>
+      <joint name="drive_shaft" type="revolute">
+        <parent>stator</parent><child>rotor</child>
+        <axis><xyz>0 0 1</xyz><dynamics><damping>0.04</damping></dynamics></axis>
+      </joint>
+      <plugin filename="gz-sim-joint-controller-system" name="gz::sim::systems::JointController">
+        <joint_name>drive_shaft</joint_name>
+        <topic>/machinepulse/cmd_vel</topic>
+        <initial_velocity>0</initial_velocity>
+        <max_velocity>80</max_velocity>
+        <min_velocity>-80</min_velocity>
+      </plugin>
+    </model>
+  </world>
+</sdf>
