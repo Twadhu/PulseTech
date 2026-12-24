@@ -27,3 +27,20 @@ def test_machine_adapter_keeps_entity_and_load_memories_independent():
     assert adapter.infer("a", "load-0", (0.1, 0.9)).label == "fault"
     assert adapter.infer("b", "load-0", (0.1, 0.9)).label is None
     assert adapter.infer("a", "load-1", (0.1, 0.9)).label is None
+
+
+def test_p3_machine_adapter_uses_bounded_history_and_verified_reward():
+    adapter = MachinePulseNeuroCoreAdapter(("normal", "fault"), architecture="p3")
+    normal = ((0.8, 0.2), (0.9, 0.1), (0.8, 0.2))
+    fault = tuple(reversed(normal))
+    for _ in range(15):
+        for signature in normal:
+            adapter.learn("a", "load-0", signature, "normal", verified=True)
+        for signature in fault:
+            adapter.learn("a", "load-0", signature, "fault", verified=True)
+    for signature in fault:
+        result = adapter.infer("a", "load-0", signature)
+    assert result.label == "fault"
+    assert len(adapter._histories[("a", "load-0")]) == adapter.temporal_window
+    with pytest.raises(ValueError, match="trusted"):
+        adapter.learn("a", "load-0", normal[0], "normal", verified=False)

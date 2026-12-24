@@ -108,7 +108,10 @@ class EvidenceBuilder:
 
 
 class DiagnosticEngine:
-    def __init__(self, *, seed: int = 0, brain: StreamingBrain | None = None, adaptive: bool = False, entity_id: str = "default") -> None:
+    def __init__(
+        self, *, seed: int = 0, brain: StreamingBrain | None = None,
+        adaptive: bool = False, entity_id: str = "default", neural_architecture: str = "p2",
+    ) -> None:
         config = BrainConfig(neurons_per_pool=12, inhibitory_neurons=8, dt_s=0.004, refractory_s=0.004, rate_tau_s=0.03, decision_rate_hz=18.0, decision_margin_hz=4.0, minimum_decision_s=0.04, segment_s=0.08, tail_s=0.08, max_segments=3)
         self.brain = brain or StreamingBrain(("physics", "temporal"), DIAGNOSTIC_HYPOTHESES, config, seed=seed)
         self.evidence_builder = EvidenceBuilder()
@@ -116,7 +119,9 @@ class DiagnosticEngine:
         self.entity_id = entity_id
         if adaptive:
             from ..neurocore_adapter import MachinePulseNeuroCoreAdapter
-            self.adaptive = MachinePulseNeuroCoreAdapter(DIAGNOSTIC_HYPOTHESES, seed=seed)
+            self.adaptive = MachinePulseNeuroCoreAdapter(
+                DIAGNOSTIC_HYPOTHESES, seed=seed, architecture=neural_architecture,
+            )
         else:
             self.adaptive = None
 

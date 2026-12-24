@@ -1,0 +1,278 @@
+{
+  "source": "deterministic synthetic MotorSimulator; no physical-machine validation",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_seeds": [
+    11,
+    12,
+    13
+  ],
+  "epochs": 2,
+  "baseline": {
+    "balanced_accuracy": 0.5633333333333334,
+    "diagnostic_accuracy": 0.6521324777462215,
+    "coverage": 0.48055555555555557,
+    "false_positive_rate": 0.295,
+    "false_negative_rate": 0.28750000000000003
+  },
+  "summary": {
+    "p2": {
+      "balanced_accuracy": {
+        "mean": 0.465,
+        "std": 0.03317629675938333
+      },
+      "diagnostic_accuracy": {
+        "mean": 0.7051390364651313,
+        "std": 0.019505946289015603
+      },
+      "coverage": {
+        "mean": 0.9435185185185185,
+        "std": 0.022831162973959183
+      },
+      "false_positive_rate": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "false_negative_rate": {
+        "mean": 0.6270833333333333,
+        "std": 0.005892556509887875
+      },
+      "mean_inference_ms": 4.025215277916114,
+      "training_seconds": 8.964564833324403,
+      "unfamiliar_balanced_accuracy_before": 0.45533333333333337,
+      "unfamiliar_balanced_accuracy_after_20_verified": 0.4546666666666666
+    },
+    "p3": {
+      "balanced_accuracy": {
+        "mean": 0.27066666666666667,
+        "std": 0.004027681991198179
+      },
+      "diagnostic_accuracy": {
+        "mean": 0.30370370370370375,
+        "std": 0.009166199015381163
+      },
+      "coverage": {
+        "mean": 1.0,
+        "std": 0.0
+      },
+      "false_positive_rate": {
+        "mean": 0.655,
+        "std": 0.016329931618554536
+      },
+      "false_negative_rate": {
+        "mean": 0.2625,
+        "std": 0.05179084539440022
+      },
+      "mean_inference_ms": 15.609455278253236,
+      "training_seconds": 77.90722163333946,
+      "unfamiliar_balanced_accuracy_before": 0.17800000000000002,
+      "unfamiliar_balanced_accuracy_after_20_verified": 0.18300000000000002
+    }
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "baseline": {
+        "samples": 360,
+        "coverage": 0.49722222222222223,
+        "diagnostic_accuracy": 0.6256983240223464,
+        "balanced_accuracy": 0.56,
+        "false_positive_rate": 0.325,
+        "false_negative_rate": 0.2875
+      },
+      "p2": {
+        "metrics": {
+          "samples": 360,
+          "coverage": 0.9138888888888889,
+          "diagnostic_accuracy": 0.6778115501519757,
+          "balanced_accuracy": 0.41899999999999993,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.63125
+        },
+        "learning_curve": [
+          {
+            "epoch": 1,
+            "training_replay_accuracy": 0.9333333333333333
+          },
+          {
+            "epoch": 2,
+            "training_replay_accuracy": 0.9333333333333333
+          }
+        ],
+        "training_seconds": 8.217902500007767,
+        "mean_inference_ms": 3.9144688887366406,
+        "p95_inference_ms": 7.053644958068619,
+        "unfamiliar_balanced_accuracy_before": 0.414,
+        "unfamiliar_balanced_accuracy_after_20_verified": 0.414,
+        "unfamiliar_false_negative_before": 0.63125,
+        "unfamiliar_false_negative_after_20_verified": 0.63125
+      },
+      "p3": {
+        "metrics": {
+          "samples": 360,
+          "coverage": 1.0,
+          "diagnostic_accuracy": 0.3055555555555556,
+          "balanced_accuracy": 0.27399999999999997,
+          "false_positive_rate": 0.655,
+          "false_negative_rate": 0.20625
+        },
+        "learning_curve": [
+          {
+            "epoch": 1,
+            "training_replay_accuracy": 0.25
+          },
+          {
+            "epoch": 2,
+            "training_replay_accuracy": 0.26666666666666666
+          }
+        ],
+        "training_seconds": 74.65287940000417,
+        "mean_inference_ms": 14.35557416682261,
+        "p95_inference_ms": 20.824220011127185,
+        "unfamiliar_balanced_accuracy_before": 0.22199999999999998,
+        "unfamiliar_balanced_accuracy_after_20_verified": 0.22599999999999998,
+        "unfamiliar_false_negative_before": 0.80625,
+        "unfamiliar_false_negative_after_20_verified": 0.80625
+      }
+    },
+    {
+      "seed": 1,
+      "baseline": {
+        "samples": 360,
+        "coverage": 0.4527777777777778,
+        "diagnostic_accuracy": 0.6809815950920245,
+        "balanced_accuracy": 0.5549999999999999,
+        "false_positive_rate": 0.25,
+        "false_negative_rate": 0.29375
+      },
+      "p2": {
+        "metrics": {
+          "samples": 360,
+          "coverage": 0.9694444444444444,
+          "diagnostic_accuracy": 0.7220630372492837,
+          "balanced_accuracy": 0.496,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.61875
+        },
+        "learning_curve": [
+          {
+            "epoch": 1,
+            "training_replay_accuracy": 0.925
+          },
+          {
+            "epoch": 2,
+            "training_replay_accuracy": 0.925
+          }
+        ],
+        "training_seconds": 8.565319999994244,
+        "mean_inference_ms": 3.953201944144288,
+        "p95_inference_ms": 6.459390043164603,
+        "unfamiliar_balanced_accuracy_before": 0.485,
+        "unfamiliar_balanced_accuracy_after_20_verified": 0.48200000000000004,
+        "unfamiliar_false_negative_before": 0.60625,
+        "unfamiliar_false_negative_after_20_verified": 0.60625
+      },
+      "p3": {
+        "metrics": {
+          "samples": 360,
+          "coverage": 1.0,
+          "diagnostic_accuracy": 0.3138888888888889,
+          "balanced_accuracy": 0.273,
+          "false_positive_rate": 0.635,
+          "false_negative_rate": 0.25
+        },
+        "learning_curve": [
+          {
+            "epoch": 1,
+            "training_replay_accuracy": 0.225
+          },
+          {
+            "epoch": 2,
+            "training_replay_accuracy": 0.2833333333333333
+          }
+        ],
+        "training_seconds": 81.00645939999959,
+        "mean_inference_ms": 15.593189723020057,
+        "p95_inference_ms": 23.11316496343352,
+        "unfamiliar_balanced_accuracy_before": 0.161,
+        "unfamiliar_balanced_accuracy_after_20_verified": 0.171,
+        "unfamiliar_false_negative_before": 0.93125,
+        "unfamiliar_false_negative_after_20_verified": 0.93125
+      }
+    },
+    {
+      "seed": 2,
+      "baseline": {
+        "samples": 360,
+        "coverage": 0.49166666666666664,
+        "diagnostic_accuracy": 0.6497175141242938,
+        "balanced_accuracy": 0.575,
+        "false_positive_rate": 0.31,
+        "false_negative_rate": 0.28125
+      },
+      "p2": {
+        "metrics": {
+          "samples": 360,
+          "coverage": 0.9472222222222222,
+          "diagnostic_accuracy": 0.7155425219941349,
+          "balanced_accuracy": 0.48,
+          "false_positive_rate": 0.0,
+          "false_negative_rate": 0.63125
+        },
+        "learning_curve": [
+          {
+            "epoch": 1,
+            "training_replay_accuracy": 0.95
+          },
+          {
+            "epoch": 2,
+            "training_replay_accuracy": 0.975
+          }
+        ],
+        "training_seconds": 10.110471999971196,
+        "mean_inference_ms": 4.207975000867413,
+        "p95_inference_ms": 6.44419499731157,
+        "unfamiliar_balanced_accuracy_before": 0.46699999999999997,
+        "unfamiliar_balanced_accuracy_after_20_verified": 0.46799999999999997,
+        "unfamiliar_false_negative_before": 0.63125,
+        "unfamiliar_false_negative_after_20_verified": 0.63125
+      },
+      "p3": {
+        "metrics": {
+          "samples": 360,
+          "coverage": 1.0,
+          "diagnostic_accuracy": 0.2916666666666667,
+          "balanced_accuracy": 0.265,
+          "false_positive_rate": 0.675,
+          "false_negative_rate": 0.33125
+        },
+        "learning_curve": [
+          {
+            "epoch": 1,
+            "training_replay_accuracy": 0.31666666666666665
+          },
+          {
+            "epoch": 2,
+            "training_replay_accuracy": 0.2916666666666667
+          }
+        ],
+        "training_seconds": 78.06232610001462,
+        "mean_inference_ms": 16.879601944917038,
+        "p95_inference_ms": 24.655530008021742,
+        "unfamiliar_balanced_accuracy_before": 0.151,
+        "unfamiliar_balanced_accuracy_after_20_verified": 0.152,
+        "unfamiliar_false_negative_before": 0.7,
+        "unfamiliar_false_negative_after_20_verified": 0.7
+      }
+    }
+  ],
+  "checkpoint_weights_exact": true,
+  "mechanisms": {
+    "p2": "isolated class-score vector, immediate pair-STDP",
+    "p3": "four-sample entity/load history, centered signed temporal evidence, recurrent competition, error-gated reward-STDP"
+  },
+  "limitations": "Synthetic data only. Neural outputs remain shadow diagnostics and cannot authorize compensation. Unfamiliar-condition scores include abstention and changing_load normal transitions. Application temporal deques are process-local; the NeuroCore checkpoint includes neural and EMA state, not those deques."
+}
