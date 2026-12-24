@@ -25,6 +25,7 @@ def main():
         "sparse_snn": base / "industrial-sparse-snn" / "sparse_snn.json",
         "noise": base / "industrial-noise" / "noise_robustness.json",
         "replay": base / "industrial-continual" / "continual_adaptation.json",
+        "p5_predictive_memory": base / "p5-predictive-memory" / "predictive_memory.json",
     }
     audit = {
         "sources": {},
@@ -58,12 +59,14 @@ def main():
         "CWRU fused forward/reverse/recording-level SNN; ANN equivalent benefit requires seed expansion",
         "CWRU 32-hidden population and continual target adaptation no-regression",
         "CWRU 20dB noise resilience and 50% SNN sparsity require independent seed expansion",
+        "Paderborn predictive normal-dynamics memory: 98.361% balanced accuracy",
     ]
     audit["status"]["FAILED"] = [
         "CWRU unseen 21-mil fault size",
         "NASA IMS 95-percentile threshold early warning",
         "CWRU-to-Paderborn binary transfer",
         "Sparse SNN at 75/90% and Paderborn KI05 leave-one-bearing SNN",
+        "P5 CWRU predictive normal-dynamics transfer",
     ]
     output = base / "benchmark_audit.json"
     output.write_text(json.dumps(audit, indent=2) + "\n", encoding="utf-8")
