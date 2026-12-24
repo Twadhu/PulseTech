@@ -58,6 +58,7 @@ class DiagnosticResult:
     references: dict[str, ReferenceDetection]
     evidence: EvidenceFrame
     brain: dict[str, object]
+    adaptive: dict[str, object] | None = None
 
 
 class EvidenceBuilder:
@@ -107,11 +108,28 @@ class EvidenceBuilder:
 
 
 class DiagnosticEngine:
-    def __init__(self, *, seed: int = 0, brain: StreamingBrain | None = None) -> None:
+    def __init__(self, *, seed: int = 0, brain: StreamingBrain | None = None, adaptive: bool = False, entity_id: str = "default") -> None:
         config = BrainConfig(neurons_per_pool=12, inhibitory_neurons=8, dt_s=0.004, refractory_s=0.004, rate_tau_s=0.03, decision_rate_hz=18.0, decision_margin_hz=4.0, minimum_decision_s=0.04, segment_s=0.08, tail_s=0.08, max_segments=3)
         self.brain = brain or StreamingBrain(("physics", "temporal"), DIAGNOSTIC_HYPOTHESES, config, seed=seed)
         self.evidence_builder = EvidenceBuilder()
         self.references = {"threshold": ThresholdDetector(), "ewma": EWMADetector(), "cusum": CUSUMDetector(), "physics": PhysicsResidualDetector()}
+        self.entity_id = entity_id
+        if adaptive:
+            from ..neurocore_adapter import MachinePulseNeuroCoreAdapter
+            self.adaptive = MachinePulseNeuroCoreAdapter(DIAGNOSTIC_HYPOTHESES, seed=seed)
+        else:
+            self.adaptive = None
+
+    @staticmethod
+    def operating_context(sample: MotorSample) -> str:
+        return f"load-{min(3, int((sample.load_nm or 0.0) / 0.20))}"
+
+    def learn_verified(self, label: str, *, verified: bool = False) -> None:
+        if self.adaptive is None:
+            raise RuntimeError("adaptive NeuroCore integration is disabled")
+        if not hasattr(self, "_last_context"):
+            raise ValueError("no diagnostic signature has been observed")
+        self.adaptive.verify_maintenance(self.entity_id, self._last_context, label, verified=verified)
 
     def process(self, sample: MotorSample, expected: MotorExpectation, features: dict[str, SignalFeatures]) -> DiagnosticResult:
         evidence = self.evidence_builder.build(sample, expected, features)
@@ -120,4 +138,10 @@ class DiagnosticEngine:
         candidates = tuple(DiagnosticHypothesis(name, evidence.scores[name]) for name in sorted(FAULTS, key=lambda name: evidence.scores[name], reverse=True) if evidence.scores[name] >= 0.45)
         primary = neural.label if neural and neural.label in FAULTS else (candidates[0].name if candidates and candidates[0].score >= 0.65 else None)
         confidence = neural.confidence if neural else (candidates[0].score if candidates else evidence.fused["normal"])
-        return DiagnosticResult(primary, neural.label if neural else None, float(confidence), neural.probabilities if neural else evidence.fused, candidates, bool(candidates), self.brain.last_status, neural, references, evidence, self.brain.diagnostics())
+        adaptive_result = None
+        if self.adaptive is not None:
+            self._last_context = self.operating_context(sample)
+            signature = [evidence.scores[name] for name in DIAGNOSTIC_HYPOTHESES]
+            learned = self.adaptive.infer(self.entity_id, self._last_context, signature)
+            adaptive_result = {"label": learned.label, "probabilities": dict(learned.probabilities), "spikes": dict(learned.spikes), "entity_id": learned.entity_id, "context_id": learned.context_id}
+        return DiagnosticResult(primary, neural.label if neural else None, float(confidence), neural.probabilities if neural else evidence.fused, candidates, bool(candidates), self.brain.last_status, neural, references, evidence, self.brain.diagnostics(), adaptive_result)

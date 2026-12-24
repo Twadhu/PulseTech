@@ -12,7 +12,7 @@ license = "MIT"
 authors = [{name = "PulseTech"}]
 dependencies = [
   "numpy>=1.26",
-  "neurocore @ git+https://github.com/Twadhu/NeuroCore.git@dfb236b3fecb47489ee3a70411177a7e902630c8",
+  "neurocore @ git+https://github.com/Twadhu/NeuroCore.git@a0887c84cc9568cf0f51976a5b0bdde37ec5dcec",
 ]
 
 [project.optional-dependencies]

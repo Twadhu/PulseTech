@@ -1,0 +1,48 @@
+{
+  "source": "deterministic Python motor simulation",
+  "training_scenarios": [
+    "normal",
+    "changing_load",
+    "mechanical_resistance",
+    "vibration_abnormality",
+    "overheating",
+    "reduced_actuator"
+  ],
+  "test_seed": 11,
+  "epochs": 2,
+  "learning_curve": [
+    {
+      "epoch": 1,
+      "training_replay_accuracy": 0.9333333333333333
+    },
+    {
+      "epoch": 2,
+      "training_replay_accuracy": 0.9333333333333333
+    }
+  ],
+  "training_seconds": 33.73196480004117,
+  "baseline": {
+    "samples": 360,
+    "coverage": 0.49722222222222223,
+    "diagnostic_accuracy": 0.6256983240223464,
+    "false_positive_rate": 0.325,
+    "false_negative_rate": 0.2875
+  },
+  "adaptive": {
+    "samples": 360,
+    "coverage": 0.9138888888888889,
+    "diagnostic_accuracy": 0.7112462006079028,
+    "false_positive_rate": 0.0,
+    "false_negative_rate": 0.625
+  },
+  "baseline_mean_latency_ms": 14.575839166193166,
+  "combined_engine_mean_latency_ms": 23.7864652784386,
+  "unfamiliar_condition_accuracy_before": 0.75,
+  "unfamiliar_condition_accuracy_after_20_verified": 0.75,
+  "checkpoint_weights_exact": true,
+  "extended_operation": {
+    "samples": 360,
+    "all_finite_metrics": true
+  },
+  "limitations": "Synthetic motor model only. No physical-machine accuracy, fault-prediction superiority, or safe corrective-action claim. Adaptive diagnostics are shadow-only."
+}
