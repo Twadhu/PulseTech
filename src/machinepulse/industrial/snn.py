@@ -33,6 +33,66 @@ class FeatureLIF(nn.Module):
         return torch.stack(outputs, dim=0).sum(dim=0)
 
 
+class FeatureANN(nn.Module):
+    def __init__(self, input_size: int, hidden_size: int, output_size: int):
+        super().__init__()
+        self.network = nn.Sequential(
+            nn.Linear(input_size, hidden_size),
+            nn.ReLU(),
+            nn.Linear(hidden_size, output_size),
+        )
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        return self.network(x)
+
+
+def train_supervised_ann(
+    x_train: np.ndarray,
+    y_train: np.ndarray,
+    x_test: np.ndarray,
+    *,
+    seed: int,
+    hidden_size: int = 64,
+    epochs: int = 10,
+    return_artifacts: bool = False,
+):
+    torch.manual_seed(seed)
+    scaler = StandardScaler()
+    x_train = scaler.fit_transform(x_train)
+    x_test = scaler.transform(x_test)
+    labels = sorted(set(y_train.tolist()))
+    label_ids = {label: index for index, label in enumerate(labels)}
+    train_tensor = torch.tensor(x_train, dtype=torch.float32)
+    target_tensor = torch.tensor([label_ids[label] for label in y_train], dtype=torch.long)
+    test_tensor = torch.tensor(x_test, dtype=torch.float32)
+    model = FeatureANN(x_train.shape[1], hidden_size, len(labels))
+    optimizer = torch.optim.Adam(model.parameters(), lr=2e-3)
+    loss_fn = nn.CrossEntropyLoss()
+    model.train()
+    rng = np.random.default_rng(seed)
+    for _ in range(epochs):
+        indices = rng.permutation(len(train_tensor))
+        for start in range(0, len(indices), 64):
+            batch = indices[start:start + 64]
+            optimizer.zero_grad()
+            loss = loss_fn(model(train_tensor[batch]), target_tensor[batch])
+            loss.backward()
+            optimizer.step()
+    model.eval()
+    with torch.no_grad():
+        predicted = model(test_tensor).argmax(dim=1).numpy()
+    parameter_count = sum(parameter.numel() for parameter in model.parameters())
+    result = np.asarray([labels[index] for index in predicted]), {
+        "labels": labels,
+        "population_count": hidden_size + len(labels),
+        "synapse_count": x_train.shape[1] * hidden_size + hidden_size * len(labels),
+        "parameter_count": parameter_count,
+    }
+    if return_artifacts:
+        return *result, model, scaler
+    return result
+
+
 def train_supervised_snn(
     x_train: np.ndarray,
     y_train: np.ndarray,

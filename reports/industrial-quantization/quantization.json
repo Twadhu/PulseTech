@@ -1,0 +1,94 @@
+{
+  "dataset": "CWRU load-forward fused",
+  "method": "PyTorch dynamic int8 quantization of equivalent ANN Linear layers",
+  "float_scores": {
+    "labels": [
+      "ball",
+      "inner_race",
+      "normal",
+      "outer_race"
+    ],
+    "balanced_accuracy": 0.9683908045977012,
+    "per_class_recall": {
+      "ball": 0.8735632183908046,
+      "inner_race": 1.0,
+      "normal": 1.0,
+      "outer_race": 1.0
+    },
+    "normal_false_alarm_rate": 0.0,
+    "missed_fault_rate": 0.0,
+    "confusion_matrix": [
+      [
+        152,
+        0,
+        0,
+        22
+      ],
+      [
+        0,
+        175,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        236,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        406
+      ]
+    ]
+  },
+  "quantized_scores": {
+    "labels": [
+      "ball",
+      "inner_race",
+      "normal",
+      "outer_race"
+    ],
+    "balanced_accuracy": 0.9712643678160919,
+    "per_class_recall": {
+      "ball": 0.8850574712643678,
+      "inner_race": 1.0,
+      "normal": 1.0,
+      "outer_race": 1.0
+    },
+    "normal_false_alarm_rate": 0.0,
+    "missed_fault_rate": 0.0,
+    "confusion_matrix": [
+      [
+        154,
+        0,
+        0,
+        20
+      ],
+      [
+        0,
+        175,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        236,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        406
+      ]
+    ]
+  },
+  "parameter_count": 1316,
+  "fp32_weight_bytes": 5264,
+  "int8_weight_estimate_bytes": 1316,
+  "memory_ratio": 0.25
+}

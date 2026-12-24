@@ -44,23 +44,38 @@ def load_paderborn_windows(
     for mat_path in sorted(root.rglob("*.mat")):
         code_match = re.search(r"(KI\d+|KA\d+|KB\d+|K\d+)", mat_path.stem)
         code = code_match.group(1) if code_match else mat_path.stem
-        condition = mat_path.stem.split("_", 1)[0] if "_" in mat_path.stem else "unknown"
+        condition_match = re.match(r"^([^_]+_[^_]+_[^_]+)_", mat_path.stem)
+        condition = condition_match.group(1) if condition_match else "unknown"
         mat = loadmat(mat_path)
-        candidate_keys = [
-            key for key in mat
-            if not key.startswith("__") and (
-                channel in key.lower() or "vibration" in key.lower() or "acc" in key.lower()
-            )
-        ]
-        if not candidate_keys:
+        candidate_keys = [key for key in mat if not key.startswith("__")]
+        signal = None
+        selected_channel = channel
+        if candidate_keys:
+            record = mat[candidate_keys[0]]
+            if record.dtype.names:
+                record = record[0, 0]
+                if "Y" in record.dtype.names:
+                    y = record["Y"]
+                    names = y["Name"].reshape(-1)
+                    data = y["Data"].reshape(-1)
+                    for name, values in zip(names, data, strict=True):
+                        name_text = str(name.item()).strip() if hasattr(name, "item") else str(name)
+                        if channel in name_text or (channel == "vibration" and "vibration" in name_text):
+                            signal = np.asarray(values).reshape(-1).astype(np.float64)
+                            selected_channel = name_text
+                            break
+            elif candidate_keys[0] not in mat:
+                signal = None
+            else:
+                signal = np.asarray(record).reshape(-1).astype(np.float64)
+        if signal is None:
             continue
-        signal = np.asarray(mat[candidate_keys[0]]).reshape(-1).astype(np.float64)
         for start in range(0, len(signal) - window_samples + 1, stride_samples):
             windows.append(PaderbornWindow(
                 bearing_code=code,
                 operating_condition=condition,
                 run_name=mat_path.stem,
-                channel=candidate_keys[0],
+                channel=selected_channel,
                 start=start,
                 signal=signal[start:start + window_samples].copy(),
             ))

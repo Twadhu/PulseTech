@@ -1,0 +1,108 @@
+{
+  "dataset": "CWRU RPM adaptation",
+  "source_rpm": [
+    "1772",
+    "1797"
+  ],
+  "target_rpm": [
+    "1730",
+    "1750"
+  ],
+  "adapt_fraction": 0.2,
+  "source_windows": 931,
+  "adaptation_windows": 198,
+  "test_windows": 793,
+  "seed": 7,
+  "base_snn": {
+    "labels": [
+      "ball",
+      "inner_race",
+      "normal",
+      "outer_race"
+    ],
+    "balanced_accuracy": 1.0,
+    "per_class_recall": {
+      "ball": 1.0,
+      "inner_race": 1.0,
+      "normal": 1.0,
+      "outer_race": 1.0
+    },
+    "normal_false_alarm_rate": 0.0,
+    "missed_fault_rate": 0.0,
+    "confusion_matrix": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        141,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        186,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        326
+      ]
+    ],
+    "population_count": 36,
+    "synapse_count": 1280,
+    "timesteps": 8
+  },
+  "adapted_snn": {
+    "labels": [
+      "ball",
+      "inner_race",
+      "normal",
+      "outer_race"
+    ],
+    "balanced_accuracy": 1.0,
+    "per_class_recall": {
+      "ball": 1.0,
+      "inner_race": 1.0,
+      "normal": 1.0,
+      "outer_race": 1.0
+    },
+    "normal_false_alarm_rate": 0.0,
+    "missed_fault_rate": 0.0,
+    "confusion_matrix": [
+      [
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        141,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        186,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        326
+      ]
+    ],
+    "population_count": 36,
+    "synapse_count": 1280,
+    "timesteps": 8
+  }
+}
