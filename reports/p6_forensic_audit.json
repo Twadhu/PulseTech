@@ -1,0 +1,102 @@
+[
+  {
+    "finding_id": "P6-AUD-001",
+    "file": "src/neurocore/physical_prediction.py",
+    "function": "observe",
+    "severity": "high",
+    "reproduction": "Provide sensor_health=0 for a channel and learn_normal=True after a transition.",
+    "evidence": "Delta excludes the missing channel, but transition target observed still includes all dimensions.",
+    "proposed_correction": "Build a health mask and fit only valid target dimensions; never update missing values.",
+    "regression_test": "test_missing_sensor_is_not_learned"
+  },
+  {
+    "finding_id": "P6-AUD-002",
+    "file": "src/neurocore/physical_prediction.py",
+    "function": "restore",
+    "severity": "medium",
+    "reproduction": "Save with one alpha configuration, restore into a circuit with different alpha configuration.",
+    "evidence": "State vectors restore but circuit-level config fields are not restored or validated.",
+    "proposed_correction": "Validate all checkpoint config fields and apply only a complete matching configuration.",
+    "regression_test": "test_physical_prediction_checkpoint_config_mismatch"
+  },
+  {
+    "finding_id": "P6-AUD-003",
+    "file": "src/machinepulse/experiment_p6_physical_prediction.py",
+    "function": "main",
+    "severity": "high",
+    "reproduction": "Compare CWRU source and target recording stems.",
+    "evidence": "Source RPM 1772/1797 and target RPM 1730/1750; source and target recording stems are disjoint.",
+    "proposed_correction": "Retain explicit recording and entity manifests in every benchmark result.",
+    "regression_test": "test_cwru_p6_split_no_recording_overlap"
+  },
+  {
+    "finding_id": "P6-AUD-004",
+    "file": "src/machinepulse/experiment_p6_physical_prediction.py",
+    "function": "main",
+    "severity": "medium",
+    "reproduction": "Run with source normal sequences and inspect threshold and target predictions.",
+    "evidence": "Threshold is fitted from source normal observations and applied to target.",
+    "proposed_correction": "Use an untouched validation split for threshold selection and report test threshold exactly.",
+    "regression_test": "test_p6_threshold_is_not_selected_on_test"
+  },
+  {
+    "finding_id": "P6-AUD-005",
+    "file": "src/neurocore/physical_prediction.py",
+    "function": "observe",
+    "severity": "medium",
+    "reproduction": "Alternate entity and context observations.",
+    "evidence": "State key is (entity_id, context_id), so entity and context memories are isolated.",
+    "proposed_correction": "Add explicit global registry tests and prohibit cross-key state lookup.",
+    "regression_test": "test_entity_context_state_is_isolated"
+  },
+  {
+    "finding_id": "P6-AUD-006",
+    "file": "src/neurocore/physical_prediction.py",
+    "function": "observe",
+    "severity": "low",
+    "reproduction": "Inspect action_dimensions validation and action vector conversion.",
+    "evidence": "Action is finite and fixed dimension before prediction.",
+    "proposed_correction": "Version action units and operating-condition scale in application contracts.",
+    "regression_test": "test_action_vector_dimension"
+  },
+  {
+    "finding_id": "P6-AUD-007",
+    "file": "src/neurocore/physical_prediction.py",
+    "function": "observe",
+    "severity": "medium",
+    "reproduction": "Compare surprise formula across scales.",
+    "evidence": "Surprise = normalized Euclidean error / max(predicted norm, residual floor).",
+    "proposed_correction": "Report raw error and normalized surprise separately.",
+    "regression_test": "test_surprise_is_finite_and_separated"
+  },
+  {
+    "finding_id": "P6-AUD-008",
+    "file": "src/neurocore/physical_prediction.py",
+    "function": "event learning",
+    "severity": "medium",
+    "reproduction": "Call learn_normal=True with surprise above threshold.",
+    "evidence": "The source code gates updates below surprise multiplier.",
+    "proposed_correction": "Require explicit normal-only labels or calibration; never infer normal from low surprise alone.",
+    "regression_test": "test_low_surprise_only_updates"
+  },
+  {
+    "finding_id": "P6-AUD-009",
+    "file": "src/machinepulse/experiment_p6_physical_prediction.py",
+    "function": "Paderborn main",
+    "severity": "high",
+    "reproduction": "Compare source condition and target held condition.",
+    "evidence": "Paderborn source normal conditions exclude N15_M07_F10; target uses that held condition.",
+    "proposed_correction": "Retain exact condition manifests and add reverse/fault bearing disjoint folds.",
+    "regression_test": "test_paderborn_condition_disjoint"
+  },
+  {
+    "finding_id": "P6-AUD-010",
+    "file": "src/machinepulse/experiment_p6_physical_prediction.py",
+    "function": "balanced_accuracy",
+    "severity": "high",
+    "reproduction": "Inspect CWRU/Paderborn missed-fault rates in p6_physical_prediction.json.",
+    "evidence": "CWRU missed 96.5635%; Paderborn missed 95.3301%.",
+    "proposed_correction": "Never promote a balanced accuracy result while missed-fault exceeds a declared gate.",
+    "regression_test": "test_p6_negative_missed_fault_gate"
+  }
+]

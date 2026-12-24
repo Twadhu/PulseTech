@@ -1,0 +1,29 @@
+{
+  "environment": "SyntheticPhysicalEnvironment seed=17",
+  "predictors": {
+    "persistence": {
+      "mae": 0.25841450418344963,
+      "rmse": 0.3309467268575997,
+      "valid_samples": 395,
+      "tail_rmse_p95": 0.5804543123424722
+    },
+    "moving_average": {
+      "mae": 0.25996122329901816,
+      "rmse": 0.3092089701513606,
+      "valid_samples": 395,
+      "tail_rmse_p95": 0.4433975702700102
+    },
+    "linear_state_space": {
+      "mae": 0.25450289566071577,
+      "rmse": 0.29556178908443115,
+      "valid_samples": 395,
+      "tail_rmse_p95": 0.4578901573558713
+    },
+    "online_adaptive_linear": {
+      "mae": 0.25778598639901845,
+      "rmse": 0.31964876838419426,
+      "valid_samples": 395,
+      "tail_rmse_p95": 0.5415408883402143
+    }
+  }
+}
