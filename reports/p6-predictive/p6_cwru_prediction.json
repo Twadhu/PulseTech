@@ -1,0 +1,19 @@
+{
+  "circuit": "Action-Conditioned Multi-Timescale P6",
+  "dataset": "CWRU 12 kHz DE12 first 4096-sample window",
+  "source_rpm": [
+    "1772",
+    "1797"
+  ],
+  "target_rpm": [
+    "1730",
+    "1750"
+  ],
+  "normal_surprise_threshold": 0.9165706920762465,
+  "source_normal_samples": 177,
+  "target_samples": 527,
+  "balanced_accuracy": 0.5129448424485993,
+  "persistent_deviation_windows": 0,
+  "normal_false_alarm_rate": 0.00847457627118644,
+  "missed_fault_rate": 0.9656357388316151
+}
