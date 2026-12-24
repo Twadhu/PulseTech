@@ -47,6 +47,9 @@ class MachinePulseWindow(QMainWindow):
         layout.addWidget(heading)
         subtitle = QLabel("Simulation-first industrial monitoring • NeuroCore intelligence • Independent SafetyGate")
         layout.addWidget(subtitle)
+        equipment = QLabel(f"Equipment ID: {backend.equipment_id}")
+        equipment.setStyleSheet("font-weight: 600")
+        layout.addWidget(equipment)
 
         controls = QGroupBox("Control")
         control_layout = QHBoxLayout(controls)

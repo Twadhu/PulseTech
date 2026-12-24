@@ -15,6 +15,15 @@ def wait_for(predicate, timeout=3):
     return predicate()
 
 
+def test_studio_backend_uses_equipment_identity(tmp_path):
+    backend = StudioBackend(tmp_path, real_time=False, equipment_id="motor-studio-123")
+    backend.start("normal", 1)
+    assert wait_for(lambda: backend.latest is not None)
+    assert backend.equipment_id == "motor-studio-123"
+    assert backend._edge.entity_id == "motor-studio-123"
+    backend.close()
+
+
 def test_studio_backend_displays_actual_seeded_telemetry(tmp_path):
     backend = StudioBackend(tmp_path, real_time=False)
     rows = []

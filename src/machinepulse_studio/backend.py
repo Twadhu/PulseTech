@@ -23,9 +23,18 @@ def windows_to_wsl(path: Path) -> str:
 
 
 class StudioBackend:
-    def __init__(self, repository_root: str | Path, *, real_time: bool = True) -> None:
+    def __init__(
+        self,
+        repository_root: str | Path,
+        *,
+        real_time: bool = True,
+        equipment_id: str = "motor-studio-default",
+    ) -> None:
         self.repository_root = Path(repository_root).resolve()
         self.real_time = bool(real_time)
+        if not equipment_id:
+            raise ValueError("equipment_id is required")
+        self.equipment_id = equipment_id
         self.on_telemetry: Callable[[dict[str, Any]], None] | None = None
         self.on_log: Callable[[str, str], None] | None = None
         self.on_state: Callable[[str], None] | None = None
@@ -59,7 +68,10 @@ class StudioBackend:
 
     def _new_run(self) -> None:
         self._simulator = MotorSimulator(self._scenario, self._seed)
-        self._edge = MachinePulseEdge(seed=self._seed)
+        self._edge = MachinePulseEdge(
+            seed=self._seed,
+            entity_id=self.equipment_id,
+        )
         self._reset.clear()
 
     def start(self, scenario: str = "normal", seed: int = 1) -> None:
