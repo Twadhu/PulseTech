@@ -6,6 +6,7 @@ import argparse
 import json
 from pathlib import Path
 
+import numpy as np
 from neurocore import OperatingMode
 
 from .edge import MachinePulseEdge
@@ -18,6 +19,12 @@ from .platform import (
     EquipmentRegistry,
     SensorChannel,
 )
+from .platform.acquisition import SensorHealthMonitor, SensorObservation
+from .platform.diagnostics import P8DiagnosticEngine
+from .platform.equipment import validate_equipment_type
+from .platform.reporting import export_diagnostic_markdown, export_diagnostic_report
+from .platform.signal_processing import process_window
+from .platform.storage import MachinePulseStore
 from .simulation import SCENARIOS, MotorSimulator
 
 
@@ -38,6 +45,14 @@ def parser() -> argparse.ArgumentParser:
     demo.add_argument("--csv", type=Path)
     demo.add_argument("--registry", type=Path, default=Path("artifacts/equipment-registry.json"))
     demo.add_argument("--seed", type=int, default=7)
+    p8 = commands.add_parser("p8-demo", help="run the P8 multi-equipment platform foundation")
+    p8.add_argument("--equipment-id", default="motor-p8-001")
+    p8.add_argument("--equipment-type", choices=(
+        "electric_motor", "bearing", "pump", "fan",
+        "gearbox", "compressor", "rotating_machinery",
+    ), default="electric_motor")
+    p8.add_argument("--output", type=Path, default=Path("artifacts/p8-diagnostic"))
+    p8.add_argument("--sqlite", type=Path, default=Path("artifacts/p8-machinepulse.sqlite"))
     return root
 
 
@@ -99,6 +114,92 @@ def main(argv: list[str] | None = None) -> None:
             "neural_shadow": final_feedback.neural_shadow,
             "registry": str(args.registry),
         }, indent=2, allow_nan=False))
+        return
+    if args.command == "p8-demo":
+        spec = validate_equipment_type(args.equipment_type)
+        timestamp_ns = 1_000_000_000
+        rng = np.random.default_rng(17)
+        vibration = rng.normal(0.05, 0.01, 4096)
+        observation = SensorObservation(
+            timestamp_ns=timestamp_ns,
+            equipment_id=args.equipment_id,
+            sensor_id="vibration",
+            value=float(np.sqrt(np.mean(vibration**2))),
+            unit="g",
+            sampling_hz=100.0,
+            quality=1.0,
+            provenance="deterministic_simulation",
+        )
+        health = SensorHealthMonitor().assess([observation], stale_seconds=1.0)
+        features = process_window(
+            vibration,
+            sampling_hz=100.0,
+            source_signature="deterministic-vibration-window",
+        )
+        status = P8DiagnosticEngine().classify(
+            sensor_health=health,
+            rms=features.rms,
+            crest=features.crest_factor,
+            kurtosis=features.kurtosis,
+            trend=features.trend,
+        )
+        status_dict = {
+            "sensor_quality": status.sensor_quality,
+            "physical_state": status.physical_state,
+            "anomaly": status.anomaly,
+            "fault_suspected": status.fault_suspected,
+            "fault_classified": status.fault_classified,
+            "degradation_trend": status.degradation_trend,
+            "failure_predicted": status.failure_predicted,
+            "confidence": status.confidence,
+            "uncertainty": status.uncertainty,
+            "evidence": status.evidence,
+            "neural_shadow": status.neural_shadow,
+        }
+        store = MachinePulseStore(args.sqlite)
+        store.register_equipment(
+            args.equipment_id,
+            args.equipment_type,
+            {
+                "rated_conditions": spec.rated_conditions,
+                "required_channels": spec.required_channels,
+                "source": "deterministic_simulation",
+            },
+        )
+        store.record_observation(
+            args.equipment_id,
+            timestamp_ns,
+            "vibration",
+            observation.value,
+            "g",
+            1.0,
+            "deterministic_simulation",
+        )
+        store.record_diagnostic(args.equipment_id, timestamp_ns, status_dict)
+        args.output.mkdir(parents=True, exist_ok=True)
+        json_path = export_diagnostic_report(
+            args.output / "diagnostic.json",
+            equipment_id=args.equipment_id,
+            timestamp_ns=timestamp_ns,
+            status=status_dict,
+        )
+        markdown_path = export_diagnostic_markdown(
+            args.output / "diagnostic.md",
+            equipment_id=args.equipment_id,
+            timestamp_ns=timestamp_ns,
+            status=status_dict,
+        )
+        store.close()
+        print(json.dumps({
+            "equipment_id": args.equipment_id,
+            "equipment_type": args.equipment_type,
+            "source": "deterministic_simulation",
+            "sensor_health": health,
+            "diagnostic": status_dict,
+            "sqlite": str(args.sqlite),
+            "json_report": str(json_path),
+            "markdown_report": str(markdown_path),
+        }, indent=2))
         return
     report = run_suite(tuple(args.seeds), tuple(args.scenarios))
     json_path = export_json(report, args.output_prefix.with_suffix(".json"))
