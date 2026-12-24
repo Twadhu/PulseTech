@@ -19,8 +19,9 @@ from ..signals import RollingSignalFeatures, validate_sample
 
 
 class MachinePulseEdge:
-    def __init__(self, *, seed: int = 0, mode: OperatingMode = OperatingMode.SIMULATION, warmup_s: float = 1.0, log_path: str | Path | None = None) -> None:
+    def __init__(self, *, seed: int = 0, mode: OperatingMode = OperatingMode.SIMULATION, warmup_s: float = 1.0, log_path: str | Path | None = None, adaptive: bool = False, entity_id: str = "default") -> None:
         self.seed, self.mode, self.warmup_s = int(seed), OperatingMode(mode), float(warmup_s)
+        self.adaptive, self.entity_id = adaptive, entity_id
         self.log_path = Path(log_path) if log_path else None
         if self.log_path:
             self.log_path.parent.mkdir(parents=True, exist_ok=True)
@@ -29,7 +30,7 @@ class MachinePulseEdge:
     def _build(self) -> None:
         self.model = MotorModel()
         self.features = RollingSignalFeatures()
-        self.diagnostics = DiagnosticEngine(seed=self.seed)
+        self.diagnostics = DiagnosticEngine(seed=self.seed, adaptive=self.adaptive, entity_id=self.entity_id)
         self.health = HealthMonitor()
         self.virtual_sensor = VirtualSensor(self.model)
         self.compensation = CompensationPolicy()
@@ -92,6 +93,7 @@ class MachinePulseEdge:
             "hypotheses": [{"name": item.name, "score": item.score} for item in diagnosis.hypotheses] if diagnosis else [],
             "raw_neural_prediction": {"label": diagnosis.neural.label, "confidence": diagnosis.neural.confidence, "probabilities": diagnosis.neural.probabilities} if diagnosis and diagnosis.neural else None,
             "neural": diagnosis.brain if diagnosis else {"status": status},
+            "adaptive_neurocore": diagnosis.adaptive if diagnosis else None,
             "reference_detections": {name: {"detected": item.detected, "score": item.score, "reason": item.reason} for name, item in diagnosis.references.items()} if diagnosis else {},
             "prediction": {"status": assessment.status if assessment else "unavailable", "early_warning": assessment.early_warning if assessment else False, "uncertainty": assessment.uncertainty if assessment else None, "horizon_s": forecast.horizon_s if forecast else None, "predicted_health": forecast.predicted_value if forecast else None},
             "virtual_speed": {"speed_rad_s": virtual.speed_rad_s, "uncertainty_rad_s": virtual.uncertainty_rad_s if virtual.uncertainty_rad_s != float("inf") else None, "confidence": virtual.confidence, "independent_support": virtual.independent_support, "reason": virtual.reason},
@@ -102,6 +104,10 @@ class MachinePulseEdge:
         }
         self._write(telemetry)
         return telemetry
+
+    def record_maintenance(self, label: str, *, verified: bool = False) -> None:
+        """Learn the last observed signature only from an explicit trusted outcome."""
+        self.diagnostics.learn_verified(label, verified=verified)
 
     def run(self, samples: Iterable[MotorSample]) -> list[dict[str, Any]]:
         return [self.process(sample) for sample in samples]
