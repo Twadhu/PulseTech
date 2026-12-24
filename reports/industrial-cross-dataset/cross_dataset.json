@@ -1,0 +1,81 @@
+{
+  "source": "CWRU 1772/1797 RPM normal-versus-fault",
+  "target": "Paderborn held condition N15_M07_F10",
+  "train_windows": 931,
+  "test_windows": 4965,
+  "seed": 7,
+  "models": {
+    "logistic": {
+      "labels": [
+        "fault",
+        "normal"
+      ],
+      "balanced_accuracy": 0.5,
+      "per_class_recall": {
+        "fault": 1.0,
+        "normal": 0.0
+      },
+      "normal_false_alarm_rate": 1.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          3725,
+          0
+        ],
+        [
+          1240,
+          0
+        ]
+      ]
+    },
+    "random_forest": {
+      "labels": [
+        "fault",
+        "normal"
+      ],
+      "balanced_accuracy": 0.5,
+      "per_class_recall": {
+        "fault": 1.0,
+        "normal": 0.0
+      },
+      "normal_false_alarm_rate": 1.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          3725,
+          0
+        ],
+        [
+          1240,
+          0
+        ]
+      ]
+    },
+    "supervised_snn": {
+      "labels": [
+        "fault",
+        "normal"
+      ],
+      "balanced_accuracy": 0.5,
+      "per_class_recall": {
+        "fault": 1.0,
+        "normal": 0.0
+      },
+      "normal_false_alarm_rate": 1.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          3725,
+          0
+        ],
+        [
+          1240,
+          0
+        ]
+      ],
+      "population_count": 34,
+      "synapse_count": 1216,
+      "timesteps": 8
+    }
+  }
+}

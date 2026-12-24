@@ -1,0 +1,70 @@
+{
+  "hypothesis": "Predictive multi-timescale surprise normal-dynamics memory",
+  "control": "95th-percentile normal residual",
+  "seed": 7,
+  "datasets": {
+    "cwru": {
+      "source_windows": 177,
+      "target_windows": 991,
+      "threshold": 2.5363002840095046,
+      "event_triggered_updates": 174,
+      "metrics": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.5,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.0
+        },
+        "normal_false_alarm_rate": 1.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            729,
+            0
+          ],
+          [
+            234,
+            0
+          ]
+        ]
+      },
+      "surprise_mean": 64.57890842747724,
+      "surprise_std": 33.79454475228993
+    },
+    "paderborn": {
+      "source_windows": 3724,
+      "target_windows": 4965,
+      "held_condition": "N15_M07_F10",
+      "threshold": 2.5983144832161638,
+      "event_triggered_updates": 3585,
+      "metrics": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.9836065573770492,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.9672131147540983
+        },
+        "normal_false_alarm_rate": 0.03278688524590164,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            3665,
+            0
+          ],
+          [
+            40,
+            1180
+          ]
+        ]
+      },
+      "surprise_mean": 8.935171079709258,
+      "surprise_std": 4.8293877722853695
+    }
+  }
+}

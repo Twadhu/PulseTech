@@ -18,6 +18,13 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff>=0.8"]
 studio = ["PySide6-Essentials>=6.8,<7"]
+industrial = [
+  "scipy>=1.11",
+  "scikit-learn>=1.4",
+  "PyWavelets>=1.6",
+  "torch>=2.2",
+  "snntorch>=0.9",
+]
 
 [project.scripts]
 machinepulse = "machinepulse.cli:main"
