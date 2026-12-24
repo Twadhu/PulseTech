@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venv-wsl/
+.cache/
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+artifacts/
+logs/
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/

@@ -1,0 +1,198 @@
+{
+  "dataset": "CWRU load-forward fused sparse SNN",
+  "seed": 7,
+  "variants": {
+    "0.0": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_recall": {
+        "ball": 1.0,
+        "inner_race": 1.0,
+        "normal": 1.0,
+        "outer_race": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          174,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          175,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          406
+        ]
+      ],
+      "population_count": 36,
+      "dense_synapse_count": 1280,
+      "active_synapse_count": 1280,
+      "sparsity": 0.0,
+      "timesteps": 8
+    },
+    "0.5": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 0.8891871921182266,
+      "per_class_recall": {
+        "ball": 1.0,
+        "inner_race": 0.84,
+        "normal": 1.0,
+        "outer_race": 0.7167487684729064
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          174,
+          0,
+          0,
+          0
+        ],
+        [
+          28,
+          147,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          59,
+          56,
+          0,
+          291
+        ]
+      ],
+      "population_count": 36,
+      "dense_synapse_count": 1280,
+      "active_synapse_count": 640,
+      "sparsity": 0.5,
+      "timesteps": 8
+    },
+    "0.75": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 0.6232183908045977,
+      "per_class_recall": {
+        "ball": 0.9770114942528736,
+        "inner_race": 0.8114285714285714,
+        "normal": 0.0,
+        "outer_race": 0.7044334975369458
+      },
+      "normal_false_alarm_rate": 1.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          170,
+          4,
+          0,
+          0
+        ],
+        [
+          30,
+          142,
+          0,
+          3
+        ],
+        [
+          236,
+          0,
+          0,
+          0
+        ],
+        [
+          63,
+          57,
+          0,
+          286
+        ]
+      ],
+      "population_count": 36,
+      "dense_synapse_count": 1280,
+      "active_synapse_count": 331,
+      "sparsity": 0.75,
+      "timesteps": 8
+    },
+    "0.9": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 0.7179967159277504,
+      "per_class_recall": {
+        "ball": 0.4425287356321839,
+        "inner_race": 0.7028571428571428,
+        "normal": 1.0,
+        "outer_race": 0.7266009852216748
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.16423841059602648,
+      "confusion_matrix": [
+        [
+          77,
+          3,
+          68,
+          26
+        ],
+        [
+          0,
+          123,
+          0,
+          52
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          2,
+          53,
+          56,
+          295
+        ]
+      ],
+      "population_count": 36,
+      "dense_synapse_count": 1280,
+      "active_synapse_count": 144,
+      "sparsity": 0.9,
+      "timesteps": 8
+    }
+  }
+}

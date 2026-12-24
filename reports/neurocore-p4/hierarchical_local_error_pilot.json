@@ -1,0 +1,105 @@
+{
+  "rule": "hierarchical local-error normality and fault-type circuits",
+  "variants": {
+    "history-1-signed-0": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.30277777777777776,
+        "balanced_accuracy": 0.269,
+        "false_positive_rate": 0.655,
+        "false_negative_rate": 0.26875
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.345,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "baseline_first_fusion": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.35555555555555557,
+        "balanced_accuracy": 0.5840000000000001,
+        "false_positive_rate": 0.93,
+        "false_negative_rate": 0.0125
+      }
+    },
+    "history-1-signed-1": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.5444444444444444,
+        "balanced_accuracy": 0.45599999999999996,
+        "false_positive_rate": 0.345,
+        "false_negative_rate": 0.41875
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.975,
+        "mechanical_resistance": 0.0,
+        "normal": 0.655,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.65
+      },
+      "baseline_first_fusion": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.5111111111111111,
+        "balanced_accuracy": 0.6559999999999999,
+        "false_positive_rate": 0.67,
+        "false_negative_rate": 0.08125
+      }
+    },
+    "history-4-signed-0": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.375,
+        "balanced_accuracy": 0.29100000000000004,
+        "false_positive_rate": 0.52,
+        "false_negative_rate": 0.25625
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.975,
+        "mechanical_resistance": 0.0,
+        "normal": 0.48,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "baseline_first_fusion": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.40555555555555556,
+        "balanced_accuracy": 0.598,
+        "false_positive_rate": 0.835,
+        "false_negative_rate": 0.025
+      }
+    },
+    "history-4-signed-1": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.6805555555555556,
+        "balanced_accuracy": 0.5129999999999999,
+        "false_positive_rate": 0.11,
+        "false_negative_rate": 0.3875
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.95,
+        "mechanical_resistance": 0.15,
+        "normal": 0.89,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.575
+      },
+      "baseline_first_fusion": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.6611111111111111,
+        "balanced_accuracy": 0.7259999999999999,
+        "false_positive_rate": 0.42,
+        "false_negative_rate": 0.1375
+      }
+    }
+  }
+}
