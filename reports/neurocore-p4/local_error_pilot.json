@@ -1,0 +1,141 @@
+{
+  "rule": "online local error-modulated Hebbian association feasibility pilot",
+  "variants": {
+    "history-1-signed-0-balanced-0": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.5055555555555555,
+        "balanced_accuracy": 0.446,
+        "false_positive_rate": 0.42,
+        "false_negative_rate": 0.38125
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.58,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.65
+      }
+    },
+    "history-1-signed-0-balanced-1": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.3,
+        "balanced_accuracy": 0.308,
+        "false_positive_rate": 0.71,
+        "false_negative_rate": 0.1875
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.29,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.25
+      }
+    },
+    "history-1-signed-1-balanced-0": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.36666666666666664,
+        "balanced_accuracy": 0.384,
+        "false_positive_rate": 0.655,
+        "false_negative_rate": 0.25
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.075,
+        "normal": 0.345,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.5
+      }
+    },
+    "history-1-signed-1-balanced-1": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.4777777777777778,
+        "balanced_accuracy": 0.624,
+        "false_positive_rate": 0.705,
+        "false_negative_rate": 0.09375
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.375,
+        "normal": 0.295,
+        "overheating": 0.75,
+        "vibration_abnormality": 0.7
+      }
+    },
+    "history-4-signed-0-balanced-0": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.3333333333333333,
+        "balanced_accuracy": 0.27599999999999997,
+        "false_positive_rate": 0.595,
+        "false_negative_rate": 0.25
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.975,
+        "mechanical_resistance": 0.0,
+        "normal": 0.405,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      }
+    },
+    "history-4-signed-0-balanced-1": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.3888888888888889,
+        "balanced_accuracy": 0.32799999999999996,
+        "false_positive_rate": 0.535,
+        "false_negative_rate": 0.275
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.975,
+        "mechanical_resistance": 0.0,
+        "normal": 0.465,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.2
+      }
+    },
+    "history-4-signed-1-balanced-0": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.49166666666666664,
+        "balanced_accuracy": 0.513,
+        "false_positive_rate": 0.535,
+        "false_negative_rate": 0.24375
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.975,
+        "mechanical_resistance": 0.125,
+        "normal": 0.465,
+        "overheating": 0.375,
+        "vibration_abnormality": 0.625
+      }
+    },
+    "history-4-signed-1-balanced-1": {
+      "metrics": {
+        "samples": 360,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.4305555555555556,
+        "balanced_accuracy": 0.487,
+        "false_positive_rate": 0.64,
+        "false_negative_rate": 0.10625
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.975,
+        "mechanical_resistance": 0.3,
+        "normal": 0.36,
+        "overheating": 0.275,
+        "vibration_abnormality": 0.525
+      }
+    }
+  }
+}

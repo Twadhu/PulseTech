@@ -23,7 +23,7 @@ class MachinePulseNeuroCoreAdapter:
 
     def __init__(
         self, labels: Sequence[str], *, seed: int = 0, architecture: str = "p2",
-        temporal_window: int = 4,
+        temporal_window: int = 4, temporal_config=None,
     ) -> None:
         self.labels = tuple(labels)
         if architecture not in {"p2", "p3"}:
@@ -33,7 +33,7 @@ class MachinePulseNeuroCoreAdapter:
         self.architecture = architecture
         if architecture == "p3":
             from neurocore.learning import TemporalPatternAssociator
-            self.associator = TemporalPatternAssociator(self.labels, seed=seed)
+            self.associator = TemporalPatternAssociator(self.labels, seed=seed, config=temporal_config)
         else:
             self.associator = SpikingPatternAssociator(self.labels, seed=seed)
         self.temporal_window = temporal_window
