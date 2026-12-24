@@ -1,0 +1,15 @@
+{
+  "environment": "CPU-only Windows Python",
+  "equipment_checkpoint_bytes": 2117,
+  "sensory_dimensions": 6,
+  "action_dimensions": 2,
+  "transition_matrix_float32_bytes": 192,
+  "fast_medium_slow_float32_bytes": 72,
+  "sensor_health_float32_bytes": 24,
+  "previous_state_float32_bytes": 24,
+  "previous_action_float32_bytes": 8,
+  "1000_observations_seconds": 0.5000774000072852,
+  "mean_observation_ms": 0.5000774000072852,
+  "equipment_count_measured": 100,
+  "energy_claim": "not_measured"
+}
