@@ -71,6 +71,12 @@
       "exists": true,
       "top_level_type": "dict",
       "top_level_size": 13
+    },
+    "p5_predictive_memory": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\p5-predictive-memory\\predictive_memory.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 4
     }
   },
   "status": {
@@ -80,14 +86,16 @@
     "PROMISING": [
       "CWRU fused forward/reverse/recording-level SNN; ANN equivalent benefit requires seed expansion",
       "CWRU 32-hidden population and continual target adaptation no-regression",
-      "CWRU 20dB noise resilience and 50% SNN sparsity require independent seed expansion"
+      "CWRU 20dB noise resilience and 50% SNN sparsity require independent seed expansion",
+      "Paderborn predictive normal-dynamics memory: 98.361% balanced accuracy"
     ],
     "EXPERIMENTAL": [],
     "FAILED": [
       "CWRU unseen 21-mil fault size",
       "NASA IMS 95-percentile threshold early warning",
       "CWRU-to-Paderborn binary transfer",
-      "Sparse SNN at 75/90% and Paderborn KI05 leave-one-bearing SNN"
+      "Sparse SNN at 75/90% and Paderborn KI05 leave-one-bearing SNN",
+      "P5 CWRU predictive normal-dynamics transfer"
     ]
   },
   "rules": [
