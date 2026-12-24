@@ -1,0 +1,28 @@
+{
+  "component": "Nengo 4.1 PES with 150 LIF neurons",
+  "training_seconds_including_inference": 12.902983399981167,
+  "metrics": {
+    "samples": 360,
+    "coverage": 1.0,
+    "diagnostic_accuracy": 0.0,
+    "balanced_accuracy": 0.0,
+    "false_positive_rate": 1.0,
+    "false_negative_rate": 0.0
+  },
+  "per_class_recall": {
+    "actuator_degradation": 0.0,
+    "mechanical_resistance": 0.0,
+    "normal": 0.0,
+    "overheating": 0.0,
+    "vibration_abnormality": 0.0
+  },
+  "baseline_first_fusion": {
+    "samples": 360,
+    "coverage": 1.0,
+    "diagnostic_accuracy": 0.3111111111111111,
+    "balanced_accuracy": 0.56,
+    "false_positive_rate": 1.0,
+    "false_negative_rate": 0.0
+  },
+  "scope": "one training/test seed; raw signatures without temporal history"
+}

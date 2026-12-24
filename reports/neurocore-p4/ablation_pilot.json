@@ -1,0 +1,195 @@
+{
+  "experiment": "one-factor-at-a-time P3 pilot; chronological subsets",
+  "seed": 0,
+  "training_seed": 1,
+  "test_seed": 11,
+  "stride": 3,
+  "epochs": 1,
+  "training_samples": 120,
+  "test_samples": 120,
+  "class_counts": {
+    "actuator_degradation": 13,
+    "mechanical_resistance": 13,
+    "normal": 68,
+    "overheating": 13,
+    "vibration_abnormality": 13
+  },
+  "baseline": {
+    "samples": 120,
+    "coverage": 0.5166666666666667,
+    "diagnostic_accuracy": 0.5967741935483871,
+    "balanced_accuracy": 0.5692307692307692,
+    "false_positive_rate": 0.36764705882352944,
+    "false_negative_rate": 0.28846153846153844
+  },
+  "variants": {
+    "p3_full": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.24166666666666667,
+        "balanced_accuracy": 0.24705882352941178,
+        "false_positive_rate": 0.7647058823529411,
+        "false_negative_rate": 0.15384615384615385
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.23529411764705882,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 18.60994059999939,
+      "mean_inference_ms": 17.97707166406326,
+      "balanced_recovery_vs_baseline": -0.32217194570135743,
+      "meets_joint_pilot_acceptance": false
+    },
+    "no_temporal_history": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 0.7,
+        "diagnostic_accuracy": 0.7142857142857143,
+        "balanced_accuracy": 0.41289592760180993,
+        "false_positive_rate": 0.07352941176470588,
+        "false_negative_rate": 0.6346153846153846
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.6923076923076923,
+        "mechanical_resistance": 0.0,
+        "normal": 0.6029411764705882,
+        "overheating": 0.38461538461538464,
+        "vibration_abnormality": 0.38461538461538464
+      },
+      "training_seconds": 7.970644799992442,
+      "mean_inference_ms": 4.877661663340405,
+      "balanced_recovery_vs_baseline": -0.15633484162895928,
+      "meets_joint_pilot_acceptance": false
+    },
+    "unsigned_encoding": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.20833333333333334,
+        "balanced_accuracy": 0.23529411764705882,
+        "false_positive_rate": 0.8235294117647058,
+        "false_negative_rate": 0.07692307692307693
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.17647058823529413,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 7.552977900020778,
+      "mean_inference_ms": 10.129920001296947,
+      "balanced_recovery_vs_baseline": -0.3339366515837104,
+      "meets_joint_pilot_acceptance": false
+    },
+    "no_self_recurrence": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.24166666666666667,
+        "balanced_accuracy": 0.24705882352941178,
+        "false_positive_rate": 0.7647058823529411,
+        "false_negative_rate": 0.15384615384615385
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.23529411764705882,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 16.027856900007464,
+      "mean_inference_ms": 11.488879997341428,
+      "balanced_recovery_vs_baseline": -0.32217194570135743,
+      "meets_joint_pilot_acceptance": false
+    },
+    "no_lateral_inhibition": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.23333333333333334,
+        "balanced_accuracy": 0.2316742081447964,
+        "false_positive_rate": 0.7647058823529411,
+        "false_negative_rate": 0.23076923076923078
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.9230769230769231,
+        "mechanical_resistance": 0.0,
+        "normal": 0.23529411764705882,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 13.564018599980045,
+      "mean_inference_ms": 15.183848332283864,
+      "balanced_recovery_vs_baseline": -0.3375565610859728,
+      "meets_joint_pilot_acceptance": false
+    },
+    "spike_count_readout": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.20833333333333334,
+        "balanced_accuracy": 0.23529411764705882,
+        "false_positive_rate": 0.8235294117647058,
+        "false_negative_rate": 0.09615384615384616
+      },
+      "per_class_recall": {
+        "actuator_degradation": 1.0,
+        "mechanical_resistance": 0.0,
+        "normal": 0.17647058823529413,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 31.6321437000297,
+      "mean_inference_ms": 15.320376661353901,
+      "balanced_recovery_vs_baseline": -0.3339366515837104,
+      "meets_joint_pilot_acceptance": false
+    },
+    "immediate_stdp": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.25,
+        "balanced_accuracy": 0.2375565610859728,
+        "false_positive_rate": 0.7352941176470589,
+        "false_negative_rate": 0.38461538461538464
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.6153846153846154,
+        "mechanical_resistance": 0.15384615384615385,
+        "normal": 0.2647058823529412,
+        "overheating": 0.15384615384615385,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 16.603043399984017,
+      "mean_inference_ms": 14.301019998674747,
+      "balanced_recovery_vs_baseline": -0.3316742081447964,
+      "meets_joint_pilot_acceptance": false
+    },
+    "train_every_trial": {
+      "metrics": {
+        "samples": 120,
+        "coverage": 1.0,
+        "diagnostic_accuracy": 0.23333333333333334,
+        "balanced_accuracy": 0.21923076923076926,
+        "false_positive_rate": 0.75,
+        "false_negative_rate": 0.23076923076923078
+      },
+      "per_class_recall": {
+        "actuator_degradation": 0.8461538461538461,
+        "mechanical_resistance": 0.0,
+        "normal": 0.25,
+        "overheating": 0.0,
+        "vibration_abnormality": 0.0
+      },
+      "training_seconds": 44.15238949999912,
+      "mean_inference_ms": 11.615192500660973,
+      "balanced_recovery_vs_baseline": -0.35,
+      "meets_joint_pilot_acceptance": false
+    }
+  }
+}

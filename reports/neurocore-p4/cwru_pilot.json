@@ -1,0 +1,74 @@
+{
+  "source": "CWRU Bearing Data Center recordings, NumPy mirror by Rigas et al.",
+  "mirror": "https://github.com/srigas/CWRU_Bearing_NumPy",
+  "original_source": "https://engineering.case.edu/bearingdatacenter",
+  "scope": "12 kHz drive-end, 0.007-inch seeded faults; four one-second windows per recording",
+  "split": "recording/load-disjoint: train 1797/1772 RPM, test 1750/1730 RPM; no random window split",
+  "train_samples": 32,
+  "test_samples": 32,
+  "train_recordings": [
+    "1772_B_7_DE12",
+    "1772_IR_7_DE12",
+    "1772_Normal",
+    "1772_OR@6_7_DE12",
+    "1797_B_7_DE12",
+    "1797_IR_7_DE12",
+    "1797_Normal",
+    "1797_OR@6_7_DE12"
+  ],
+  "test_recordings": [
+    "1730_B_7_DE12",
+    "1730_IR_7_DE12",
+    "1730_Normal",
+    "1730_OR@6_7_DE12",
+    "1750_B_7_DE12",
+    "1750_IR_7_DE12",
+    "1750_Normal",
+    "1750_OR@6_7_DE12"
+  ],
+  "nearest_centroid": {
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "per_class_recall": {
+      "normal": 1.0,
+      "inner_race": 1.0,
+      "ball": 1.0,
+      "outer_race": 1.0
+    },
+    "normal_false_alarm_rate": 0.0,
+    "fault_missed_as_normal_rate": 0.0
+  },
+  "neurocore": {
+    "p2": {
+      "accuracy": 0.25,
+      "balanced_accuracy": 0.25,
+      "per_class_recall": {
+        "normal": 0.0,
+        "inner_race": 1.0,
+        "ball": 0.0,
+        "outer_race": 0.0
+      },
+      "normal_false_alarm_rate": 1.0,
+      "fault_missed_as_normal_rate": 0.0,
+      "training_seconds": 0.4847081000334583,
+      "mean_inference_ms": 3.4941843714477727,
+      "p95_inference_ms": 5.695605016080663
+    },
+    "p3": {
+      "accuracy": 0.125,
+      "balanced_accuracy": 0.125,
+      "per_class_recall": {
+        "normal": 0.0,
+        "inner_race": 0.25,
+        "ball": 0.0,
+        "outer_race": 0.25
+      },
+      "normal_false_alarm_rate": 1.0,
+      "fault_missed_as_normal_rate": 0.16666666666666666,
+      "training_seconds": 7.745078000007197,
+      "mean_inference_ms": 10.807684378960403,
+      "p95_inference_ms": 15.594774988130666
+    }
+  },
+  "limitations": "Single pilot seed; seeded laboratory faults, not field degradation or compensatory control. Raw data are not committed."
+}
