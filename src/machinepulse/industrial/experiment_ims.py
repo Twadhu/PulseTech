@@ -64,6 +64,16 @@ def main():
     anomalous = raw > threshold
     first = int(np.flatnonzero(anomalous).min()) if np.any(anomalous) else len(raw)
 
+    normal_mean = float(raw[:normal_count].mean())
+    normal_std = max(float(raw[:normal_count].std()), 1e-12)
+    standardized = (raw - normal_mean) / normal_std
+    cusum_positive = np.zeros(len(raw))
+    for index in range(1, len(raw)):
+        cusum_positive[index] = max(0.0, cusum_positive[index - 1] + standardized[index] - 0.5)
+    cusum_threshold = 5.0
+    cusum_hits = np.flatnonzero(cusum_positive > cusum_threshold)
+    cusum_first = int(cusum_hits.min()) if cusum_hits.size else len(raw)
+
     progress = np.arange(len(raw), dtype=np.float64) / max(len(raw) - 1, 1)
     report = {
         "dataset": "NASA IMS 2nd test",
@@ -75,6 +85,9 @@ def main():
         "threshold_95_normal": threshold,
         "first_anomaly_index": first,
         "fraction_to_failure_at_first_anomaly": float(progress[first]) if first < len(raw) else None,
+        "cusum_threshold": cusum_threshold,
+        "first_cusum_index": cusum_first,
+        "fraction_to_failure_at_first_cusum": float(progress[cusum_first]) if cusum_first < len(raw) else None,
         "max_anomaly_score": float(raw.max()),
         "mean_first_half_anomaly_score": float(raw[:len(raw)//2].mean()),
         "mean_second_half_anomaly_score": float(raw[len(raw)//2:].mean()),

@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "initial_cwru": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-cwru\\cwru_benchmark.json",
+      "exists": true,
+      "top_level_type": "list",
+      "top_level_size": 6
+    },
+    "cwru_generalization": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-cwru-generalization\\cwr_generalization.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 4
+    },
+    "paderborn": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-paderborn\\paderborn_benchmark.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 8
+    },
+    "ims": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-ims\\ims_chronological.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 17
+    },
+    "continual": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-continual\\continual_adaptation.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 13
+    },
+    "quantization": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-quantization\\quantization.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 8
+    },
+    "paderborn_identity": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-paderborn-identity\\leave_one_bearing_time.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 5
+    },
+    "cross_dataset": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-cross-dataset\\cross_dataset.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 6
+    },
+    "calibration": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-calibration\\calibration.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 2
+    },
+    "sparse_snn": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-sparse-snn\\sparse_snn.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 3
+    },
+    "noise": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-noise\\noise_robustness.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 3
+    },
+    "replay": {
+      "path": "C:\\Users\\My PC\\NeuroLab\\worktrees\\MachinePulse-IndustrialLab\\reports\\industrial-continual\\continual_adaptation.json",
+      "exists": true,
+      "top_level_type": "dict",
+      "top_level_size": 13
+    }
+  },
+  "status": {
+    "PROVEN": [
+      "Paderborn held operating condition 100% for K001 versus KI01 in the prior single N15 fold"
+    ],
+    "PROMISING": [
+      "CWRU fused forward/reverse/recording-level SNN; ANN equivalent benefit requires seed expansion",
+      "CWRU 32-hidden population and continual target adaptation no-regression",
+      "CWRU 20dB noise resilience and 50% SNN sparsity require independent seed expansion"
+    ],
+    "EXPERIMENTAL": [],
+    "FAILED": [
+      "CWRU unseen 21-mil fault size",
+      "NASA IMS 95-percentile threshold early warning",
+      "CWRU-to-Paderborn binary transfer",
+      "Sparse SNN at 75/90% and Paderborn KI05 leave-one-bearing SNN"
+    ]
+  },
+  "rules": [
+    "Never mix P4 32-window metrics with this larger CWRU benchmark.",
+    "Forward and reverse RPM splits are separate experiments.",
+    "Paderborn held-condition and leave-one-bearing folds are separate.",
+    "NASA IMS chronological anomaly and RUL are not physical RUL validation."
+  ]
+}

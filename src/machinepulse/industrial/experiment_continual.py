@@ -30,16 +30,22 @@ def main():
     source = [window for window in windows if window.rpm in ("1797", "1772")]
     target = [window for window in windows if window.rpm in ("1730", "1750")]
     rng = np.random.default_rng(args.seed)
+    source_ids = np.arange(len(source))
+    rng.shuffle(source_ids)
+    source_holdout_count = max(1, int(len(source) * args.adapt_fraction))
+    source_holdout = [source[index] for index in source_ids[:source_holdout_count]]
+    source_replay = [source[index] for index in source_ids[source_holdout_count:]]
     target_ids = np.arange(len(target))
     rng.shuffle(target_ids)
     cut = max(1, int(len(target) * args.adapt_fraction))
     adaptation = [target[index] for index in target_ids[:cut]]
     test = [target[index] for index in target_ids[cut:]]
 
-    source_train = np.asarray([fused_features(window.signal) for window in source])
-    source_labels = label_windows(source)
+    source_train_windows = source_replay
+    source_train_features = np.asarray([fused_features(window.signal) for window in source_train_windows])
+    source_labels = label_windows(source_train_windows)
     base_prediction, base_resources = train_supervised_snn(
-        source_train,
+        source_train_features,
         source_labels,
         np.asarray([fused_features(window.signal) for window in test]),
         seed=args.seed,
@@ -47,11 +53,29 @@ def main():
         steps=8,
         epochs=10,
     )
-    adapted_train = source + adaptation
+    adapted_train = source_train_windows + adaptation
     adapted_prediction, adapted_resources = train_supervised_snn(
         np.asarray([fused_features(window.signal) for window in adapted_train]),
         label_windows(adapted_train),
         np.asarray([fused_features(window.signal) for window in test]),
+        seed=args.seed,
+        hidden_size=32,
+        steps=8,
+        epochs=10,
+    )
+    base_source_prediction, _ = train_supervised_snn(
+        source_train_features,
+        source_labels,
+        np.asarray([fused_features(window.signal) for window in source_holdout]),
+        seed=args.seed,
+        hidden_size=32,
+        steps=8,
+        epochs=10,
+    )
+    adapted_source_prediction, _ = train_supervised_snn(
+        np.asarray([fused_features(window.signal) for window in adapted_train]),
+        label_windows(adapted_train),
+        np.asarray([fused_features(window.signal) for window in source_holdout]),
         seed=args.seed,
         hidden_size=32,
         steps=8,
@@ -69,6 +93,9 @@ def main():
         "seed": args.seed,
         "base_snn": {**scores(y_test, base_prediction), **base_resources},
         "adapted_snn": {**scores(y_test, adapted_prediction), **adapted_resources},
+        "source_holdout_windows": len(source_holdout),
+        "base_source_holdout": scores(label_windows(source_holdout), base_source_prediction),
+        "adapted_source_holdout": scores(label_windows(source_holdout), adapted_source_prediction),
     }
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)

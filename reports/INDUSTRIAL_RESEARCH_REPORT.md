@@ -144,6 +144,59 @@ normal false alarms and missed faults. Weight memory estimates drop from
 the conventional ANN quantization toolchain only; it is not a claim about
 spiking hardware execution.
 
+Replay retained 99.342% source holdout balanced accuracy after target
+adaptation; target balanced accuracy was 99.829% before adaptation and 100%
+after adaptation. This is no-forgetting evidence for this RPM split, not a
+general continual-learning claim.
+
+## Overnight generalization and robustness audit
+
+### Paderborn leave-one-bearing-out
+
+- Held KA01 outer-race: random forest 99.980%, SNN 97.445%, logistic 66.516%.
+- Held KI01 inner-race: random forest 85.953%, SNN 74.123%, logistic 49.220%.
+- Held KI05 inner-race: random forest 81.059%, SNN 66.110%, logistic 46.778%.
+- Holding K001 normal alone has no normal class in training and is not a valid
+  binary leave-one-bearing fold. A multiclass or normal-included protocol is
+  required instead.
+
+### Cross-dataset and robustness
+
+CWRU-to-Paderborn binary transfer all predicted fault: logistic, random forest,
+and SNN measured 50.0% balanced accuracy and 100% normal false alarms. This is
+FAILED domain transfer, not a promising generalization result.
+
+In CWRU clean-trained fused tests, SNN remained 99.938% at 20dB proxy noise
+and 87.989% at 10dB proxy noise. Logistic fell to 93.653% and 64.443%.
+Sensor gain 0.8/1.2 retained SNN 97.192%/98.727% and logistic 95.286%/89.404%.
+
+Sparse SNN at 50% retained 88.919% balanced accuracy with 640 active synapses,
+down from 1280 dense and 100% dense accuracy. At 75/90%, false alarms or missed
+faults became unacceptable. This indicates 50% sparsity is experimental only.
+
+### NASA change-point
+
+The 95th-percentile threshold produced first anomaly at index 0. A baseline
+CUSUM rule trained from the declared first 196 records first crossed at index
+2 (0.2035% of chronological progress). It is too early and too close to the
+training window to be an early-warning claim.
+
+### CWRU calibration
+
+Across seeds 1/7/42, fused logistic balanced accuracy was 94.143% with 95%
+bootstrap intervals approximately 92.5-95.7% and ECE 3.082%.
+
+## STATUS SUMMARY
+
+- **PROVEN:** Paderborn K001/KI01 N15 held-condition split; CWRU load and
+  recording-disjoint split integrity; cache and checksum verification.
+- **PROMISING:** CWRU envelope/fused SNN, reverse-load SNN, 32-population,
+  50% sparsity, and 20dB noise resilience.
+- **EXPERIMENTAL:** Paderborn leave-one-bearing, calibration, continual replay,
+  and cross-dataset adaptation.
+- **FAILED:** CWRU unseen 21-mil severity, CWRU-to-Paderborn transfer, NASA
+  early warning/CUSUM gate, and Paderborn held-normal binary fold.
+
 ## Leakage audit
 
 - CWRU scaler/model fitting is performed on training RPM or recording partitions only.
