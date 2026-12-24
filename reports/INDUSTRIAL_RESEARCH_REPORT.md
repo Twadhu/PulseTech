@@ -59,13 +59,24 @@ The supervised 64-hidden-neuron SNN used 68 populations (64 hidden plus 4
 output), 2560 input-to-hidden plus hidden-to-output synapses, and 8 timesteps
 for the reported configuration.
 
-The first seed also showed:
+The first seed time result also showed:
 
 - linear SVM: 86.293%;
 - logistic regression: 83.762%;
 - nearest centroid: 78.880%;
 - supervised SNN missed-fault and normal false-alarm results are available in
   the benchmark JSON.
+
+## Dataset acquisition status
+
+- CWRU: cached outside Git from mirror commit
+  `b1179d28761048530daa4f04a5c1659eff529499`; 161 NumPy archives.
+- Paderborn: `K001.rar` and `KI01.rar` cached outside Git. Published MD5
+  verification passed for both: `af6dc58283d356cd438e7738a2d525b8` and
+  `03429a4ab5e3768b7395d1654e55bead`.
+- NASA IMS: official 1.061902801 GB archive download is in progress/cached outside
+  Git. It is not counted as verified until ZIP integrity and archive listing
+  succeed.
 
 These are promising relative to the P4 nearest-centroid 100% small-window
 history and P4 neural failures, but CWRU is a different split and the larger
