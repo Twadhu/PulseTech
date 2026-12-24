@@ -74,9 +74,10 @@ The first seed time result also showed:
 - Paderborn: `K001.rar` and `KI01.rar` cached outside Git. Published MD5
   verification passed for both: `af6dc58283d356cd438e7738a2d525b8` and
   `03429a4ab5e3768b7395d1654e55bead`.
-- NASA IMS: official 1.061902801 GB archive download is in progress/cached outside
-  Git. It is not counted as verified until ZIP integrity and archive listing
-  succeed.
+- NASA IMS: official 1.061902801 GB archive verified outside Git. SHA-256:
+  `6CB42C263B0281C725ABF99F4B9FCF49915C949F31DBD2333877DC2E06CE9EC2`;
+  ZIP listing succeeded and contains `1st_test.rar`, `2nd_test.rar`,
+  `3rd_test.rar`, and the NASA IMS README PDF.
 
 These are promising relative to the P4 nearest-centroid 100% small-window
 history and P4 neural failures, but CWRU is a different split and the larger
