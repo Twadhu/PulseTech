@@ -20,11 +20,6 @@ def test_dc_motor_steady_state_matches_closed_form():
         thermal_capacitance_j_per_c=100.0,
     )
     twin = DCMotorTwin(parameters)
-    current, omega = twin.steady_state(
-        voltage_v=12.0,
-        load_torque_nm=0.05,
-        fault=DCMotorFault(),
-    )
     state = DCMotorState(0.0, 0.0, 0.0, 25.0)
     for _ in range(10000):
         state = twin.step_rk4(
@@ -33,6 +28,12 @@ def test_dc_motor_steady_state_matches_closed_form():
             voltage_v=12.0,
             fault=DCMotorFault(load_torque_nm=0.05),
         )
+    current, omega = twin.steady_state(
+        voltage_v=12.0,
+        load_torque_nm=0.05,
+        fault=DCMotorFault(),
+        temperature_c=state.temperature_c,
+    )
     assert abs(state.current_a - current) < 0.05
     assert abs(state.angular_velocity_rad_s - omega) < 1.0
 
