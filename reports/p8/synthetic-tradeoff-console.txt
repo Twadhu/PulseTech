@@ -1,0 +1,171 @@
+{
+  "configuration": {
+    "seeds": [
+      1,
+      7,
+      42
+    ],
+    "length": 256,
+    "candidates": [
+      "p8_aux_tradeoff"
+    ],
+    "expanded": true,
+    "thresholds": "normal source calibration only; frozen p95",
+    "physical_prediction": "P7 with monitor-authorized normal-only adaptation",
+    "auxiliary_intervals": "coverage applies to auxiliary detection predictor",
+    "test_labels_used_for_training_calibration_or_thresholds": false,
+    "energy": "not_measured"
+  },
+  "aggregates": {
+    "p8_aux_tradeoff": {
+      "false_alarm_rate": 0.2002941773179144,
+      "missed_deviation_rate": 0.43599634613930055,
+      "calibration_coverage_error": 0.1001676673959571,
+      "h8_rmse": 0.12172640211547685,
+      "update_frequency": 0.3043449286951886,
+      "unseen_rmse": 0.05907749856590211,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.0362507849636087,
+      "pooled_false_alarm_rate": 0.2001795332136445,
+      "pooled_missed_deviation_rate": 0.4360236220472441,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.2002941773179144,
+          "std": 0.13239881683632287,
+          "min": 0.07258064516129033,
+          "max": 0.33692722371967654,
+          "descriptive_95_interval": [
+            0.05047081193787001,
+            0.3501175426979588
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.43599634613930055,
+          "std": 0.12185576685994752,
+          "min": 0.3303834808259587,
+          "max": 0.5693215339233039,
+          "descriptive_95_interval": [
+            0.2981035649334586,
+            0.5738891273451425
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.1001676673959571,
+          "std": 0.06465435112163433,
+          "min": 0.03489208633093521,
+          "max": 0.16418234442836466,
+          "descriptive_95_interval": [
+            0.027004381628219026,
+            0.17333095316369518
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.12172640211547685,
+          "std": 0.03687185540496647,
+          "min": 0.09437291371906781,
+          "max": 0.1636586541911801,
+          "descriptive_95_interval": [
+            0.08000196985406327,
+            0.16345083437689042
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.3043449286951886,
+          "std": 0.008182351314498631,
+          "min": 0.2967479674796748,
+          "max": 0.3130081300813008,
+          "descriptive_95_interval": [
+            0.29508572653649,
+            0.31360413085388716
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.05907749856590211,
+          "std": 0.01798373983335303,
+          "min": 0.04762944981049406,
+          "max": 0.0798055735021746,
+          "descriptive_95_interval": [
+            0.038726981179609876,
+            0.07942801595219434
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.0362507849636087,
+          "std": 0.008920393800906722,
+          "min": 0.029446976245033594,
+          "max": 0.046350044454142925,
+          "descriptive_95_interval": [
+            0.02615640910963601,
+            0.04634516081758139
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.2002941773179144,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.43599634613930055,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.1001676673959571,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.12172640211547685,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.3043449286951886,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.05907749856590211,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    }
+  }
+}
+Saved C:\Users\My PC\OneDrive\Documents\kimi\Workspaces\PulseTech\.worktrees\PulseTech-P8\reports\p8\synthetic-tradeoff.json

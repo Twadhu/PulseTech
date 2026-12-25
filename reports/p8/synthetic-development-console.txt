@@ -1,0 +1,1221 @@
+{
+  "configuration": {
+    "seeds": [
+      1,
+      7,
+      42
+    ],
+    "length": 256,
+    "candidates": [
+      "p8_global_rms",
+      "p8_global_robust",
+      "p8_entity_robust",
+      "p8_unsigned_sequential",
+      "p8_signed_cusum",
+      "p8_aux_conservative",
+      "p8_aux_sensitive",
+      "p8_aux_conformal"
+    ],
+    "expanded": true,
+    "thresholds": "normal source calibration only; frozen p95",
+    "physical_prediction": "P7 with monitor-authorized normal-only adaptation",
+    "auxiliary_intervals": "coverage applies to auxiliary detection predictor",
+    "test_labels_used_for_training_calibration_or_thresholds": false,
+    "energy": "not_measured"
+  },
+  "aggregates": {
+    "p8_global_rms": {
+      "false_alarm_rate": 0.37097981818006165,
+      "missed_deviation_rate": 0.4665159740040612,
+      "calibration_coverage_error": 0.2497505241620224,
+      "h8_rmse": 0.13100634707200307,
+      "update_frequency": 0.2582633613221378,
+      "unseen_rmse": 0.05935143483921442,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.06124002915697958,
+      "pooled_false_alarm_rate": 0.37073608617594256,
+      "pooled_missed_deviation_rate": 0.46653543307086615,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.37097981818006165,
+          "std": 0.23814972097233447,
+          "min": 0.09946236559139784,
+          "max": 0.5444743935309974,
+          "descriptive_95_interval": [
+            0.10148803937887096,
+            0.6404715969812523
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.4665159740040612,
+          "std": 0.13238033966916907,
+          "min": 0.34513274336283184,
+          "max": 0.6076696165191741,
+          "descriptive_95_interval": [
+            0.31671351750697985,
+            0.6163184305011425
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.2497505241620224,
+          "std": 0.17743843829844808,
+          "min": 0.05071942446043165,
+          "max": 0.3913892908827785,
+          "descriptive_95_interval": [
+            0.04896002913427863,
+            0.4505410191897662
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.13100634707200307,
+          "std": 0.04045459660604669,
+          "min": 0.09337441729042618,
+          "max": 0.173790056584341,
+          "descriptive_95_interval": [
+            0.08522766148070386,
+            0.17678503266330226
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.2582633613221378,
+          "std": 0.0494929060336127,
+          "min": 0.2032520325203252,
+          "max": 0.29918032786885246,
+          "descriptive_95_interval": [
+            0.20225686578403082,
+            0.3142698568602448
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.05935143483921442,
+          "std": 0.015747188804102235,
+          "min": 0.046828786440348866,
+          "max": 0.07703035129975178,
+          "descriptive_95_interval": [
+            0.04153181319695898,
+            0.07717105648146987
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.37097981818006165,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4665159740040612,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2497505241620224,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.13100634707200307,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.2582633613221378,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.05935143483921442,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_global_robust": {
+      "false_alarm_rate": 0.3691997797292989,
+      "missed_deviation_rate": 0.4960144990778075,
+      "calibration_coverage_error": 0.285200192957067,
+      "h8_rmse": 0.13240032257195403,
+      "update_frequency": 0.2555422275534231,
+      "unseen_rmse": 0.06039131629987781,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.06124002915697958,
+      "pooled_false_alarm_rate": 0.36894075403949733,
+      "pooled_missed_deviation_rate": 0.49606299212598426,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.3691997797292989,
+          "std": 0.25215674769413154,
+          "min": 0.08064516129032258,
+          "max": 0.5471698113207547,
+          "descriptive_95_interval": [
+            0.08385755805729161,
+            0.6545420014013061
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.4960144990778075,
+          "std": 0.18636606579456982,
+          "min": 0.3392330383480826,
+          "max": 0.7020648967551623,
+          "descriptive_95_interval": [
+            0.28512144249936694,
+            0.7069075556562481
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.285200192957067,
+          "std": 0.12159431778985523,
+          "min": 0.1499999999999999,
+          "max": 0.38560057887120114,
+          "descriptive_95_interval": [
+            0.14760326922557943,
+            0.4227971166885546
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.13240032257195403,
+          "std": 0.042444107704072226,
+          "min": 0.09360935472425722,
+          "max": 0.17773704565036283,
+          "descriptive_95_interval": [
+            0.08437029323537326,
+            0.1804303519085348
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.2555422275534231,
+          "std": 0.05011020109631561,
+          "min": 0.1991869918699187,
+          "max": 0.29508196721311475,
+          "descriptive_95_interval": [
+            0.19883719689289908,
+            0.3122472582139471
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.06039131629987781,
+          "std": 0.01574178281174018,
+          "min": 0.04869042067744617,
+          "max": 0.07828836144464466,
+          "descriptive_95_interval": [
+            0.04257781211386749,
+            0.07820482048588813
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.3691997797292989,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4960144990778075,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.285200192957067,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.13240032257195403,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.2555422275534231,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.06039131629987781,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_entity_robust": {
+      "false_alarm_rate": 0.36291771729994493,
+      "missed_deviation_rate": 0.5481605604137939,
+      "calibration_coverage_error": 0.2886272086321019,
+      "h8_rmse": 0.13122808903243757,
+      "update_frequency": 0.2772224443555911,
+      "unseen_rmse": 0.06162965432644698,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.06124002915697958,
+      "pooled_false_alarm_rate": 0.362657091561939,
+      "pooled_missed_deviation_rate": 0.5482283464566929,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.36291771729994493,
+          "std": 0.2536866396449944,
+          "min": 0.07258064516129033,
+          "max": 0.5417789757412399,
+          "descriptive_95_interval": [
+            0.0758442599098007,
+            0.6499911746900892
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.5481605604137939,
+          "std": 0.20221161934096385,
+          "min": 0.3893805309734513,
+          "max": 0.775811209439528,
+          "descriptive_95_interval": [
+            0.3193365720086337,
+            0.7769845488189542
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.2886272086321019,
+          "std": 0.12750399480917649,
+          "min": 0.15287769784172656,
+          "max": 0.4058610709117221,
+          "descriptive_95_interval": [
+            0.14434285580947373,
+            0.4329115614547301
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.13122808903243757,
+          "std": 0.040486676587852294,
+          "min": 0.09360935472425722,
+          "max": 0.17407480427064984,
+          "descriptive_95_interval": [
+            0.0854131015243215,
+            0.17704307654055365
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.2772224443555911,
+          "std": 0.0174734123594001,
+          "min": 0.2601626016260163,
+          "max": 0.29508196721311475,
+          "descriptive_95_interval": [
+            0.2574494168700436,
+            0.29699547184113867
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.06162965432644698,
+          "std": 0.018004633414051622,
+          "min": 0.04869042067744617,
+          "max": 0.08219178685279452,
+          "descriptive_95_interval": [
+            0.04125549362785104,
+            0.08200381502504292
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.36291771729994493,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.5481605604137939,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2886272086321019,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.13122808903243757,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.2772224443555911,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.06162965432644698,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_unsigned_sequential": {
+      "false_alarm_rate": 0.4518785806065173,
+      "missed_deviation_rate": 0.4723516782740745,
+      "calibration_coverage_error": 0.2886272086321019,
+      "h8_rmse": 0.13223300763431975,
+      "update_frequency": 0.23930427828868453,
+      "unseen_rmse": 0.06009687379003529,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.06124002915697958,
+      "pooled_false_alarm_rate": 0.45152603231597843,
+      "pooled_missed_deviation_rate": 0.47244094488188976,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.4518785806065173,
+          "std": 0.34014580415742873,
+          "min": 0.05913978494623656,
+          "max": 0.6522911051212938,
+          "descriptive_95_interval": [
+            0.06696736828225142,
+            0.8367897929307833
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.4723516782740745,
+          "std": 0.2952980228719293,
+          "min": 0.23303834808259588,
+          "max": 0.8023598820058997,
+          "descriptive_95_interval": [
+            0.13819050800138005,
+            0.806512848546769
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.2886272086321019,
+          "std": 0.12750399480917649,
+          "min": 0.15287769784172656,
+          "max": 0.4058610709117221,
+          "descriptive_95_interval": [
+            0.14434285580947373,
+            0.4329115614547301
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.13223300763431975,
+          "std": 0.04305275542017357,
+          "min": 0.09350972804428667,
+          "max": 0.17859317447459155,
+          "descriptive_95_interval": [
+            0.08351422856918278,
+            0.18095178669945672
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.23930427828868453,
+          "std": 0.09505213519678585,
+          "min": 0.13008130081300814,
+          "max": 0.30327868852459017,
+          "descriptive_95_interval": [
+            0.13174266163657503,
+            0.346865894940794
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.06009687379003529,
+          "std": 0.014894724712807289,
+          "min": 0.04856596258714169,
+          "max": 0.07691363652654758,
+          "descriptive_95_interval": [
+            0.043241906078043756,
+            0.07695184150202683
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.4518785806065173,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4723516782740745,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2886272086321019,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.13223300763431975,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.23930427828868453,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.06009687379003529,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_signed_cusum": {
+      "false_alarm_rate": 0.44200745828865123,
+      "missed_deviation_rate": 0.4713974853525568,
+      "calibration_coverage_error": 0.2886272086321019,
+      "h8_rmse": 0.130464455220452,
+      "update_frequency": 0.25285441379003953,
+      "unseen_rmse": 0.05923824314922204,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.06124002915697958,
+      "pooled_false_alarm_rate": 0.44165170556552963,
+      "pooled_missed_deviation_rate": 0.4714566929133858,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.44200745828865123,
+          "std": 0.3523037718936388,
+          "min": 0.0456989247311828,
+          "max": 0.7196765498652291,
+          "descriptive_95_interval": [
+            0.04333821031159796,
+            0.8406767062657046
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.4713974853525568,
+          "std": 0.4221061726017215,
+          "min": 0.08259587020648967,
+          "max": 0.9203539823008849,
+          "descriptive_95_interval": [
+            -0.006260614908728035,
+            0.9490555856138416
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.2886272086321019,
+          "std": 0.12750399480917649,
+          "min": 0.15287769784172656,
+          "max": 0.4058610709117221,
+          "descriptive_95_interval": [
+            0.14434285580947373,
+            0.4329115614547301
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.130464455220452,
+          "std": 0.04328781693062126,
+          "min": 0.09350972804428667,
+          "max": 0.1780896523321496,
+          "descriptive_95_interval": [
+            0.08147967901570216,
+            0.17944923142520183
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.25285441379003953,
+          "std": 0.07834055027366196,
+          "min": 0.16260162601626016,
+          "max": 0.30327868852459017,
+          "descriptive_95_interval": [
+            0.16420373572367372,
+            0.3415050918564053
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.05923824314922204,
+          "std": 0.015293326429657387,
+          "min": 0.04856596258714169,
+          "max": 0.07675890861539925,
+          "descriptive_95_interval": [
+            0.04193221513252572,
+            0.07654427116591836
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.44200745828865123,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4713974853525568,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2886272086321019,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.130464455220452,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.25285441379003953,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.05923824314922204,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_aux_conservative": {
+      "false_alarm_rate": 0.03862466065752737,
+      "missed_deviation_rate": 0.7047325641607466,
+      "calibration_coverage_error": 0.021152328498995326,
+      "h8_rmse": 0.11063765894323152,
+      "update_frequency": 0.3205939846283709,
+      "unseen_rmse": 0.05597382722624391,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.02684278657972258,
+      "pooled_false_alarm_rate": 0.03859964093357271,
+      "pooled_missed_deviation_rate": 0.7047244094488189,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.03862466065752737,
+          "std": 0.03148502774929878,
+          "min": 0.010752688172043012,
+          "max": 0.07277628032345014,
+          "descriptive_95_interval": [
+            0.002995997734386413,
+            0.07425332358066833
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.7047325641607466,
+          "std": 0.09025615980268177,
+          "min": 0.6106194690265486,
+          "max": 0.7905604719764012,
+          "descriptive_95_interval": [
+            0.6025981045708702,
+            0.806867023750623
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.021152328498995326,
+          "std": 0.02110087430477354,
+          "min": 0.0006512301013024135,
+          "max": 0.04280575539568354,
+          "descriptive_95_interval": [
+            -0.0027255586025996988,
+            0.045030215600590354
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.11063765894323152,
+          "std": 0.019891035416799867,
+          "min": 0.09446122563970562,
+          "max": 0.13284662430513092,
+          "descriptive_95_interval": [
+            0.08812883342462595,
+            0.1331464844618371
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.3205939846283709,
+          "std": 0.023373795725271145,
+          "min": 0.29918032786885246,
+          "max": 0.34552845528455284,
+          "descriptive_95_interval": [
+            0.2941440448105924,
+            0.3470439244461494
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.05597382722624391,
+          "std": 0.012873831721162125,
+          "min": 0.04803785958237641,
+          "max": 0.07082762091016846,
+          "descriptive_95_interval": [
+            0.04140571521520271,
+            0.0705419392372851
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.02684278657972258,
+          "std": 0.005164704420817169,
+          "min": 0.02372743599850585,
+          "max": 0.032804450383201164,
+          "descriptive_95_interval": [
+            0.02099837334394104,
+            0.03268719981550412
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.03862466065752737,
+          "target": 0.05,
+          "pass": true
+        },
+        "missed_deviation_rate": {
+          "value": 0.7047325641607466,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.021152328498995326,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.11063765894323152,
+          "target": 0.11714182897,
+          "pass": true
+        },
+        "update_frequency": {
+          "value": 0.3205939846283709,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.05597382722624391,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_aux_sensitive": {
+      "false_alarm_rate": 0.09070467302360181,
+      "missed_deviation_rate": 0.5688793469596737,
+      "calibration_coverage_error": 0.015987459773756412,
+      "h8_rmse": 0.1115636466389226,
+      "update_frequency": 0.3219601048469501,
+      "unseen_rmse": 0.05594562166714188,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.02684278657972258,
+      "pooled_false_alarm_rate": 0.09066427289048475,
+      "pooled_missed_deviation_rate": 0.5688976377952756,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.09070467302360181,
+          "std": 0.09220124343233596,
+          "min": 0.029649595687331536,
+          "max": 0.1967654986522911,
+          "descriptive_95_interval": [
+            -0.013630855898341857,
+            0.1950402019455455
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.5688793469596737,
+          "std": 0.09575739385340627,
+          "min": 0.4837758112094395,
+          "max": 0.672566371681416,
+          "descriptive_95_interval": [
+            0.4605196550080779,
+            0.6772390389112695
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.015987459773756412,
+          "std": 0.012922189182289413,
+          "min": 0.004285714285714337,
+          "max": 0.02985611510791375,
+          "descriptive_95_interval": [
+            0.001364626144044848,
+            0.030610293403467978
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.1115636466389226,
+          "std": 0.02224083137764518,
+          "min": 0.09350972804428667,
+          "max": 0.13640820998687164,
+          "descriptive_95_interval": [
+            0.08639577667246894,
+            0.13673151660537625
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.3219601048469501,
+          "std": 0.021544658075793508,
+          "min": 0.30327868852459017,
+          "max": 0.34552845528455284,
+          "descriptive_95_interval": [
+            0.29758002913322074,
+            0.34634018056067944
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.05594562166714188,
+          "std": 0.012410832818569665,
+          "min": 0.04856596258714169,
+          "max": 0.07027425965300253,
+          "descriptive_95_interval": [
+            0.041901442236551345,
+            0.06998980109773241
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.02684278657972258,
+          "std": 0.005164704420817169,
+          "min": 0.02372743599850585,
+          "max": 0.032804450383201164,
+          "descriptive_95_interval": [
+            0.02099837334394104,
+            0.03268719981550412
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.09070467302360181,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.5688793469596737,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.015987459773756412,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.1115636466389226,
+          "target": 0.11714182897,
+          "pass": true
+        },
+        "update_frequency": {
+          "value": 0.3219601048469501,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.05594562166714188,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_aux_conformal": {
+      "false_alarm_rate": 0.03862466065752737,
+      "missed_deviation_rate": 0.7047325641607466,
+      "calibration_coverage_error": 0.022598857031802717,
+      "h8_rmse": 0.11063765894323152,
+      "update_frequency": 0.3205939846283709,
+      "unseen_rmse": 0.05597382722624391,
+      "retention_rmse": 0.03552276952388817,
+      "novel_physical_rmse": 0.06124002915697958,
+      "novel_auxiliary_rmse": 0.02684278657972258,
+      "pooled_false_alarm_rate": 0.03859964093357271,
+      "pooled_missed_deviation_rate": 0.7047244094488189,
+      "seeds": [
+        1,
+        7,
+        42
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.03862466065752737,
+          "std": 0.03148502774929878,
+          "min": 0.010752688172043012,
+          "max": 0.07277628032345014,
+          "descriptive_95_interval": [
+            0.002995997734386413,
+            0.07425332358066833
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.7047325641607466,
+          "std": 0.09025615980268177,
+          "min": 0.6106194690265486,
+          "max": 0.7905604719764012,
+          "descriptive_95_interval": [
+            0.6025981045708702,
+            0.806867023750623
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.022598857031802717,
+          "std": 0.01677470253815472,
+          "min": 0.006439942112879793,
+          "max": 0.0399280575539569,
+          "descriptive_95_interval": [
+            0.0036164941408828415,
+            0.041581219922722595
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.11063765894323152,
+          "std": 0.019891035416799867,
+          "min": 0.09446122563970562,
+          "max": 0.13284662430513092,
+          "descriptive_95_interval": [
+            0.08812883342462595,
+            0.1331464844618371
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.3205939846283709,
+          "std": 0.023373795725271145,
+          "min": 0.29918032786885246,
+          "max": 0.34552845528455284,
+          "descriptive_95_interval": [
+            0.2941440448105924,
+            0.3470439244461494
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.05597382722624391,
+          "std": 0.012873831721162125,
+          "min": 0.04803785958237641,
+          "max": 0.07082762091016846,
+          "descriptive_95_interval": [
+            0.04140571521520271,
+            0.0705419392372851
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.03552276952388817,
+          "std": 0.006357988738496656,
+          "min": 0.028459493457463892,
+          "max": 0.040788368112003086,
+          "descriptive_95_interval": [
+            0.02832802796492389,
+            0.042717511082852454
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.06124002915697958,
+          "std": 0.016518524862755325,
+          "min": 0.04762468728678487,
+          "max": 0.07961612751155613,
+          "descriptive_95_interval": [
+            0.042547558595770044,
+            0.07993249971818911
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.02684278657972258,
+          "std": 0.005164704420817169,
+          "min": 0.02372743599850585,
+          "max": 0.032804450383201164,
+          "descriptive_95_interval": [
+            0.02099837334394104,
+            0.03268719981550412
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.03862466065752737,
+          "target": 0.05,
+          "pass": true
+        },
+        "missed_deviation_rate": {
+          "value": 0.7047325641607466,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.022598857031802717,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.11063765894323152,
+          "target": 0.11714182897,
+          "pass": true
+        },
+        "update_frequency": {
+          "value": 0.3205939846283709,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.05597382722624391,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.03552276952388817,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    }
+  }
+}
+Saved C:\Users\My PC\OneDrive\Documents\kimi\Workspaces\PulseTech\.worktrees\PulseTech-P8\reports\p8\synthetic_development.json

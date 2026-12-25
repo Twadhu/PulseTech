@@ -1,0 +1,40 @@
+seed=1
+  p7_ewma                    FA=0.1294 miss=0.6893 coverage_error=n/a
+  raw_error                  FA=0.5553 miss=0.3935 coverage_error=n/a
+  global_rms                 FA=0.5526 miss=0.3905 coverage_error=0.3986251808972503
+  global_robust              FA=0.5553 miss=0.3935 coverage_error=0.41599131693198255
+  entity_rms                 FA=0.5714 miss=0.4142 coverage_error=0.41164978292329957
+  entity_robust              FA=0.5580 miss=0.4290 coverage_error=0.44927641099855276
+  entity_robust_max          FA=0.5391 miss=0.4349 coverage_error=n/a
+  entity_robust_cusum        FA=0.6173 miss=0.3698 coverage_error=n/a
+  entity_robust_timescales   FA=0.6927 miss=0.3521 coverage_error=n/a
+  entity_signed_timescales   FA=0.6631 miss=0.3521 coverage_error=n/a
+  entity_signed_cusum        FA=0.5768 miss=0.3964 coverage_error=n/a
+  entity_robust_health       FA=0.5526 miss=0.4320 coverage_error=n/a
+seed=7
+  p7_ewma                    FA=0.0054 miss=0.9469 coverage_error=n/a
+  raw_error                  FA=0.0968 miss=0.5988 coverage_error=n/a
+  global_rms                 FA=0.1102 miss=0.5988 coverage_error=0.05647482014388483
+  global_robust              FA=0.0887 miss=0.6726 coverage_error=0.19316546762589926
+  entity_rms                 FA=0.0914 miss=0.6254 coverage_error=0.059352517985611475
+  entity_robust              FA=0.0753 miss=0.7729 coverage_error=0.19172661870503593
+  entity_robust_max          FA=0.0968 miss=0.7345 coverage_error=n/a
+  entity_robust_cusum        FA=0.0430 miss=0.9027 coverage_error=n/a
+  entity_robust_timescales   FA=0.0672 miss=0.6696 coverage_error=n/a
+  entity_signed_timescales   FA=0.0591 miss=0.7876 coverage_error=n/a
+  entity_signed_cusum        FA=0.0457 miss=0.9174 coverage_error=n/a
+  entity_robust_health       FA=0.0806 miss=0.7404 coverage_error=n/a
+seed=42
+  p7_ewma                    FA=0.2102 miss=0.5575 coverage_error=n/a
+  raw_error                  FA=0.4501 miss=0.3953 coverage_error=n/a
+  global_rms                 FA=0.4744 miss=0.4130 coverage_error=0.3114285714285714
+  global_robust              FA=0.4825 miss=0.3982 coverage_error=0.3671428571428571
+  entity_rms                 FA=0.5067 miss=0.3864 coverage_error=0.31714285714285706
+  entity_robust              FA=0.4960 miss=0.3805 coverage_error=0.3471428571428571
+  entity_robust_max          FA=0.4852 miss=0.3776 coverage_error=n/a
+  entity_robust_cusum        FA=0.7547 miss=0.2360 coverage_error=n/a
+  entity_robust_timescales   FA=0.7547 miss=0.1711 coverage_error=n/a
+  entity_signed_timescales   FA=0.6819 miss=0.2006 coverage_error=n/a
+  entity_signed_cusum        FA=0.7251 miss=0.2419 coverage_error=n/a
+  entity_robust_health       FA=0.5040 miss=0.3599 coverage_error=n/a
+Saved C:\Users\My PC\OneDrive\Documents\kimi\Workspaces\PulseTech\.worktrees\PulseTech-P8\reports\p8\calibration_forensics.json

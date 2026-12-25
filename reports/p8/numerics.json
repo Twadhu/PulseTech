@@ -1,0 +1,49 @@
+{
+  "schema": "machinepulse.p8-numerical-verification",
+  "version": 1,
+  "configuration": {
+    "steps": 2000,
+    "observation_envelope": [
+      -3.0,
+      3.0
+    ],
+    "action_envelope": [
+      -1.0,
+      1.0
+    ],
+    "health": "binary with deterministic single-channel dropout bursts",
+    "learning": "declared normal probe stream; monitor/event authorization remains active",
+    "source": "P8 auxiliary conservative model, synthetic seed 1",
+    "host_driver": "C:/Users/My PC/OneDrive/Documents/Kimi/Workspaces/PulseTech/.worktrees/NeuroCore-P8/build/p8/p8_host_driver.exe",
+    "cross_compiled_firmware": false,
+    "physical_hardware_execution": false,
+    "energy": "not_measured"
+  },
+  "python": {
+    "float32_max_abs_prediction_error": 1.4088385871802167e-07,
+    "q16_max_abs_prediction_error": 0.0001378840495648223,
+    "q16_short_256_max_abs_prediction_error": 6.537583897786581e-05,
+    "q16_saturations": 0,
+    "q16_int64_overflows": 0,
+    "q16_update_decision_mismatches": 0,
+    "q16_target_pass_short_256": true,
+    "q16_target_pass_full_run": true
+  },
+  "host_c": {
+    "float64_max_abs_prediction_error_vs_scalar_python": 0.0,
+    "float64_max_abs_auxiliary_error_vs_scalar_python": 0.0,
+    "float64_max_abs_evidence_error_vs_scalar_python": 0.0,
+    "q16_max_abs_prediction_error_vs_python_q16": 0.0,
+    "q16_max_abs_auxiliary_error_vs_python_q16": 0.0,
+    "q16_max_abs_evidence_error_vs_python_q16": 0.0,
+    "float64_target_pass_1e-12": true,
+    "q16_python_c_exact_prediction_match": true,
+    "summary": {
+      "steps": 2000,
+      "q16_saturations": 0,
+      "q16_int64_overflows": 0,
+      "double_state_bytes": 680,
+      "q16_state_bytes": 368
+    }
+  }
+}

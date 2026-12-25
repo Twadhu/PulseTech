@@ -1,0 +1,27 @@
+{
+  "decision": "Redesign",
+  "candidates_recomputed": 9,
+  "state_and_leakage": {
+    "rollout_initialization_max_abs_squared_error_difference": 0.0,
+    "fault_episode_calibration_rejected": true,
+    "fault_segment_learning_requests": 22,
+    "fault_segment_learning_authorizations": 0,
+    "fault_segment_shared_weights_unchanged": true,
+    "fault_segment_adapter_weights_and_variance_unchanged": true,
+    "fault_segment_monitor_calibration_unchanged": true,
+    "json_checkpoint_next_step_exact_match": true,
+    "transient_session_state_may_change_during_faults": true
+  },
+  "random_model_q16_stress": {
+    "steps": 2000,
+    "max_abs_prediction_error": 0.06667607853931654,
+    "target": 0.005,
+    "target_pass": false,
+    "first_update_decision_mismatch_zero_based_step": 1705,
+    "saturations": 0,
+    "int64_overflows": 0,
+    "finite_state": true,
+    "interpretation": "Deliberate adverse random-model probe; failure is retained and not generalized to the trained conservative probe."
+  },
+  "output": "C:\\Users\\My PC\\OneDrive\\Documents\\kimi\\Workspaces\\PulseTech\\.worktrees\\PulseTech-P8\\reports\\p8\\independent_audit.json"
+}

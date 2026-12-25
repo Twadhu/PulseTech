@@ -1,0 +1,22 @@
+Conservative per-seed table:
+1009 0.0309139785 0.7236255572 0.0273531493 0.1253946482 0.2774451098 0.0353705791 0.0252404886
+20011 0.0684563758 0.7344213650 0.0024485451 0.0666815117 0.3120000000 0.0483714029 0.0188333645
+30017 0.0147453083 0.8429629630 0.0365629420 0.0800861909 0.2825651303 0.0407320356 0.0206825684
+40009 0.0388739946 0.8154761905 0.0223404255 0.1199501600 0.2854291417 0.0299128951 0.0233822183
+50021 0.0509383378 0.7359050445 0.0121698787 0.0786072921 0.3193612774 0.0803490303 0.0237472637
+Conservative expanded means:
+extended_normal {'false_alarm_rate': 0.13436526907874208, 'missed_deviation_rate': None, 'calibration_coverage_error': 0.044223095088329244}
+legitimate_transition {'false_alarm_rate': 0.005222100484048102, 'missed_deviation_rate': None, 'calibration_coverage_error': 0.045744592493784306}
+sensor_bias {'false_alarm_rate': 0.0, 'missed_deviation_rate': 0.9955276705276705, 'calibration_coverage_error': 0.048615872138374795}
+sensor_drift {'false_alarm_rate': 0.0, 'missed_deviation_rate': 0.9906832779623477, 'calibration_coverage_error': 0.04604036438039383}
+gradual_deviation {'false_alarm_rate': 0.045721887005519296, 'missed_deviation_rate': 0.8403627516036275, 'calibration_coverage_error': 0.029343809606470716}
+combined_disturbance {'false_alarm_rate': 0.0, 'missed_deviation_rate': 0.9742750511754202, 'calibration_coverage_error': 0.037394933015439766}
+low_noise {'false_alarm_rate': 0.0, 'missed_deviation_rate': None, 'calibration_coverage_error': 0.050000000000000044}
+high_noise {'false_alarm_rate': 0.16464236076817765, 'missed_deviation_rate': None, 'calibration_coverage_error': 0.07707900452505274}
+variable_action_delay {'false_alarm_rate': 0.0, 'missed_deviation_rate': None, 'calibration_coverage_error': 0.050000000000000044}
+Conservative matched-false-alarm means:
+{'requested_false_alarm': 0.01, 'mean_observed_false_alarm': 0.01073250499500741, 'mean_missed_deviation_rate': 0.8661172187192795, 'note': 'Post-hoc descriptive operating point, not threshold tuning or candidate selection.'}
+{'requested_false_alarm': 0.025, 'mean_observed_false_alarm': 0.025489699363142604, 'mean_missed_deviation_rate': 0.8090935859697902, 'note': 'Post-hoc descriptive operating point, not threshold tuning or candidate selection.'}
+{'requested_false_alarm': 0.05, 'mean_observed_false_alarm': 0.05097939872628521, 'mean_missed_deviation_rate': 0.7301061450532969, 'note': 'Post-hoc descriptive operating point, not threshold tuning or candidate selection.'}
+{'requested_false_alarm': 0.1, 'mean_observed_false_alarm': 0.10061723432819447, 'mean_missed_deviation_rate': 0.5620214382225716, 'note': 'Post-hoc descriptive operating point, not threshold tuning or candidate selection.'}
+Saved C:\Users\My PC\OneDrive\Documents\kimi\Workspaces\PulseTech\.worktrees\PulseTech-P8\reports\p8\test_results.json

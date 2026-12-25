@@ -1,0 +1,719 @@
+{
+  "schema": "machinepulse.p8-independent-audit",
+  "version": 1,
+  "decision": "Redesign",
+  "decision_basis": "No candidate passed every frozen primary criterion; no unstable/leaking candidate was advanced.",
+  "final_aggregates_recomputed": {
+    "p8_global_rms": {
+      "false_alarm_rate": {
+        "value": 0.34132093108834183,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.4572559970002839,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.2476575199779112,
+        "target": 0.1,
+        "pass": false
+      },
+      "h8_rmse": {
+        "value": 0.1354738669296947,
+        "target": 0.11714182897,
+        "pass": false
+      },
+      "update_frequency": {
+        "value": 0.21422067608270434,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.08269073908712168,
+        "target": 0.0615401838,
+        "pass": false
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7344,
+      "max_expanded_combined_bytes": 11296,
+      "max_prediction_macs": 34
+    },
+    "p8_global_robust": {
+      "false_alarm_rate": {
+        "value": 0.3464050399126582,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.45847207252102623,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.2936848170217846,
+        "target": 0.1,
+        "pass": false
+      },
+      "h8_rmse": {
+        "value": 0.1346479035197335,
+        "target": 0.11714182897,
+        "pass": false
+      },
+      "update_frequency": {
+        "value": 0.21102866011464044,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.07989889330787067,
+        "target": 0.0615401838,
+        "pass": false
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7344,
+      "max_expanded_combined_bytes": 11296,
+      "max_prediction_macs": 34
+    },
+    "p8_entity_robust": {
+      "false_alarm_rate": {
+        "value": 0.3552587091705182,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.4560919967389075,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.2935394478008124,
+        "target": 0.1,
+        "pass": false
+      },
+      "h8_rmse": {
+        "value": 0.1359554505805271,
+        "target": 0.11714182897,
+        "pass": false
+      },
+      "update_frequency": {
+        "value": 0.20743265213060855,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.08142617067213229,
+        "target": 0.0615401838,
+        "pass": false
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7376,
+      "max_expanded_combined_bytes": 11328,
+      "max_prediction_macs": 34
+    },
+    "p8_unsigned_sequential": {
+      "false_alarm_rate": {
+        "value": 0.4148143039367449,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.37978533178597773,
+        "target": 0.4,
+        "pass": true
+      },
+      "calibration_coverage_error": {
+        "value": 0.2935394478008124,
+        "target": 0.1,
+        "pass": false
+      },
+      "h8_rmse": {
+        "value": 0.135120691525009,
+        "target": 0.11714182897,
+        "pass": false
+      },
+      "update_frequency": {
+        "value": 0.20264144096576384,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.08219409194475699,
+        "target": 0.0615401838,
+        "pass": false
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7376,
+      "max_expanded_combined_bytes": 11328,
+      "max_prediction_macs": 34
+    },
+    "p8_signed_cusum": {
+      "false_alarm_rate": {
+        "value": 0.40382198310161954,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.38929990951441035,
+        "target": 0.4,
+        "pass": true
+      },
+      "calibration_coverage_error": {
+        "value": 0.2935394478008124,
+        "target": 0.1,
+        "pass": false
+      },
+      "h8_rmse": {
+        "value": 0.12549460844607158,
+        "target": 0.11714182897,
+        "pass": false
+      },
+      "update_frequency": {
+        "value": 0.22181511286045144,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.07146471711265408,
+        "target": 0.0615401838,
+        "pass": false
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7376,
+      "max_expanded_combined_bytes": 11328,
+      "max_prediction_macs": 34
+    },
+    "p8_aux_conservative": {
+      "false_alarm_rate": {
+        "value": 0.04078559901684402,
+        "target": 0.05,
+        "pass": true
+      },
+      "missed_deviation_rate": {
+        "value": 0.7704782240282481,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.02017498811871967,
+        "target": 0.1,
+        "pass": true
+      },
+      "h8_rmse": {
+        "value": 0.09414396055387213,
+        "target": 0.11714182897,
+        "pass": true
+      },
+      "update_frequency": {
+        "value": 0.29536013184052734,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.046947188591220504,
+        "target": 0.0615401838,
+        "pass": true
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7344,
+      "max_expanded_combined_bytes": 11296,
+      "max_prediction_macs": 34
+    },
+    "p8_aux_sensitive": {
+      "false_alarm_rate": {
+        "value": 0.08639261599861164,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.6781014965418837,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.01620542988509781,
+        "target": 0.1,
+        "pass": true
+      },
+      "h8_rmse": {
+        "value": 0.09439539861080691,
+        "target": 0.11714182897,
+        "pass": true
+      },
+      "update_frequency": {
+        "value": 0.2869776967107868,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.04726331122354798,
+        "target": 0.0615401838,
+        "pass": true
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7376,
+      "max_expanded_combined_bytes": 11328,
+      "max_prediction_macs": 34
+    },
+    "p8_aux_conformal": {
+      "false_alarm_rate": {
+        "value": 0.04078559901684402,
+        "target": 0.05,
+        "pass": true
+      },
+      "missed_deviation_rate": {
+        "value": 0.7704782240282481,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.01834399000009692,
+        "target": 0.1,
+        "pass": true
+      },
+      "h8_rmse": {
+        "value": 0.09414396055387213,
+        "target": 0.11714182897,
+        "pass": true
+      },
+      "update_frequency": {
+        "value": 0.29536013184052734,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.046947188591220504,
+        "target": 0.0615401838,
+        "pass": true
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7344,
+      "max_expanded_combined_bytes": 11296,
+      "max_prediction_macs": 34
+    },
+    "p8_aux_tradeoff": {
+      "false_alarm_rate": {
+        "value": 0.2256532156007136,
+        "target": 0.05,
+        "pass": false
+      },
+      "missed_deviation_rate": {
+        "value": 0.4117793630777502,
+        "target": 0.4,
+        "pass": false
+      },
+      "calibration_coverage_error": {
+        "value": 0.09201346636635288,
+        "target": 0.1,
+        "pass": true
+      },
+      "h8_rmse": {
+        "value": 0.12419794649147298,
+        "target": 0.11714182897,
+        "pass": false
+      },
+      "update_frequency": {
+        "value": 0.2378015432061728,
+        "target": 0.4,
+        "pass": true
+      },
+      "unseen_rmse": {
+        "value": 0.07437897476708215,
+        "target": 0.0615401838,
+        "pass": false
+      },
+      "retention_rmse": {
+        "value": 0.022377180703795074,
+        "target": 0.0390750465,
+        "pass": true
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "max_reference_combined_bytes": 7376,
+      "max_expanded_combined_bytes": 11328,
+      "max_prediction_macs": 34
+    }
+  },
+  "conservative_expanded_means": {
+    "extended_normal": {
+      "false_alarm_rate": 0.13436526907874208,
+      "missed_deviation_rate": null,
+      "calibration_coverage_error": 0.044223095088329244
+    },
+    "legitimate_transition": {
+      "false_alarm_rate": 0.005222100484048102,
+      "missed_deviation_rate": null,
+      "calibration_coverage_error": 0.045744592493784306
+    },
+    "sensor_bias": {
+      "false_alarm_rate": 0.0,
+      "missed_deviation_rate": 0.9955276705276705,
+      "calibration_coverage_error": 0.048615872138374795
+    },
+    "sensor_drift": {
+      "false_alarm_rate": 0.0,
+      "missed_deviation_rate": 0.9906832779623477,
+      "calibration_coverage_error": 0.04604036438039383
+    },
+    "gradual_deviation": {
+      "false_alarm_rate": 0.045721887005519296,
+      "missed_deviation_rate": 0.8403627516036275,
+      "calibration_coverage_error": 0.029343809606470716
+    },
+    "combined_disturbance": {
+      "false_alarm_rate": 0.0,
+      "missed_deviation_rate": 0.9742750511754202,
+      "calibration_coverage_error": 0.037394933015439766
+    },
+    "low_noise": {
+      "false_alarm_rate": 0.0,
+      "missed_deviation_rate": null,
+      "calibration_coverage_error": 0.050000000000000044
+    },
+    "high_noise": {
+      "false_alarm_rate": 0.16464236076817765,
+      "missed_deviation_rate": null,
+      "calibration_coverage_error": 0.07707900452505274
+    },
+    "variable_action_delay": {
+      "false_alarm_rate": 0.0,
+      "missed_deviation_rate": null,
+      "calibration_coverage_error": 0.050000000000000044
+    }
+  },
+  "matched_false_alarm_means": {
+    "p8_global_rms": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8655030107215405,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8384849972550116,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.8073117809977182,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.7600958756550652,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_global_robust": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8586749880247208,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8304678185003758,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.8022659465542235,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.7592136018233732,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_entity_robust": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8586736652733981,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8310590883416455,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.8028589813742272,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.7609834548859454,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_unsigned_sequential": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8462164577813583,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.828101420320716,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.7981063385019088,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.7505848972699163,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_signed_cusum": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8622689334511815,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8388152703338351,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.8019824486253933,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.7419927770047765,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_aux_conservative": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8661172187192795,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8090935859697902,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.7301061450532969,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.5620214382225716,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_aux_sensitive": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8652146744603204,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8307663678498287,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.7689927678948627,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.5908300135570914,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_aux_conformal": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8661172187192795,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8090935859697902,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.7301061450532969,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.5620214382225716,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ],
+    "p8_aux_tradeoff": [
+      {
+        "requested_false_alarm": 0.01,
+        "mean_observed_false_alarm": 0.01073250499500741,
+        "mean_missed_deviation_rate": 0.8471088936461071,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.025,
+        "mean_observed_false_alarm": 0.025489699363142604,
+        "mean_missed_deviation_rate": 0.8263144042154849,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.05,
+        "mean_observed_false_alarm": 0.05097939872628521,
+        "mean_missed_deviation_rate": 0.7969167742476337,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      },
+      {
+        "requested_false_alarm": 0.1,
+        "mean_observed_false_alarm": 0.10061723432819447,
+        "mean_missed_deviation_rate": 0.7214963842448741,
+        "note": "Post-hoc descriptive operating point, not threshold tuning or candidate selection."
+      }
+    ]
+  },
+  "state_and_leakage": {
+    "rollout_initialization_max_abs_squared_error_difference": 0.0,
+    "fault_episode_calibration_rejected": true,
+    "fault_segment_learning_requests": 22,
+    "fault_segment_learning_authorizations": 0,
+    "fault_segment_shared_weights_unchanged": true,
+    "fault_segment_adapter_weights_and_variance_unchanged": true,
+    "fault_segment_monitor_calibration_unchanged": true,
+    "json_checkpoint_next_step_exact_match": true,
+    "transient_session_state_may_change_during_faults": true
+  },
+  "real_and_numerical": {
+    "recording_disjoint_source_target": true,
+    "cwru_independent_bearing_validation": null,
+    "paderborn_independent_bearing_validation": false,
+    "cached_real_health_masks": "target_episode constructs all-ones masks; corrected missing-health filter does not alter cached values",
+    "context_only_reproduction_confirmed": true,
+    "passive_data_causal_evidence": false,
+    "trained_float64_host_contract_pass": true,
+    "trained_q16_contract_pass": true,
+    "cross_compiled_firmware": false,
+    "physical_hardware_execution": false,
+    "energy": "not_measured"
+  },
+  "random_model_q16_stress": {
+    "steps": 2000,
+    "max_abs_prediction_error": 0.06667607853931654,
+    "target": 0.005,
+    "target_pass": false,
+    "first_update_decision_mismatch_zero_based_step": 1705,
+    "saturations": 0,
+    "int64_overflows": 0,
+    "finite_state": true,
+    "interpretation": "Deliberate adverse random-model probe; failure is retained and not generalized to the trained conservative probe."
+  },
+  "corrected_findings": [
+    {
+      "finding": "Real-data interval coverage included missing channels and all-missing samples could enter counts.",
+      "impact_on_cached_results": "None: cached real target episodes use all-ones health masks.",
+      "correction": "Filter coverage to healthy channels and abstain all-missing samples; regression added and real artifacts regenerated."
+    }
+  ],
+  "unsupported_claims_explicitly_rejected": [
+    "independent-bearing validation",
+    "causal action effects from passive recordings",
+    "cross-compiled firmware",
+    "physical MCU/FPGA execution",
+    "physical-device latency or energy",
+    "medical or physical safety"
+  ]
+}
