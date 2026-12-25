@@ -1,0 +1,242 @@
+{
+  "schema": "machinepulse.p8-1-physics-development-probe",
+  "setting": "physics-informed position/velocity Euler consistency; observation/action inputs only",
+  "results": [
+    {
+      "seed": 1,
+      "alpha": 1.0,
+      "novel": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.08571428571428572,
+        "missed": null
+      },
+      "deviation": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.07878787878787878,
+        "missed": 0.8705035971223022
+      },
+      "extended_normal": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.07881773399014778,
+        "missed": null
+      },
+      "legitimate_transition": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.14835164835164835,
+        "missed": null
+      },
+      "sensor_bias": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.029411764705882353,
+        "missed": 0.9285714285714286
+      },
+      "sensor_drift": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.056818181818181816,
+        "missed": 0.9126984126984127
+      },
+      "gradual_deviation": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.09420289855072464,
+        "missed": 0.8421052631578947
+      },
+      "combined_disturbance": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.10256410256410256,
+        "missed": 0.8859649122807017
+      },
+      "low_noise": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.0,
+        "missed": null
+      },
+      "high_noise": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.7718446601941747,
+        "missed": null
+      },
+      "variable_action_delay": {
+        "threshold": 1.6621524392393783,
+        "false_alarm": 0.04,
+        "missed": null
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.2,
+      "novel": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.2357142857142857,
+        "missed": null
+      },
+      "deviation": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.3212121212121212,
+        "missed": 0.5107913669064749
+      },
+      "extended_normal": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.3842364532019704,
+        "missed": null
+      },
+      "legitimate_transition": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.2692307692307692,
+        "missed": null
+      },
+      "sensor_bias": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.13725490196078433,
+        "missed": 0.5408163265306123
+      },
+      "sensor_drift": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.125,
+        "missed": 0.4603174603174603
+      },
+      "gradual_deviation": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.2318840579710145,
+        "missed": 0.42105263157894735
+      },
+      "combined_disturbance": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.10256410256410256,
+        "missed": 0.8070175438596491
+      },
+      "low_noise": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.045,
+        "missed": null
+      },
+      "high_noise": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.7184466019417476,
+        "missed": null
+      },
+      "variable_action_delay": {
+        "threshold": 0.3366795358294768,
+        "false_alarm": 0.22,
+        "missed": null
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.1,
+      "novel": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.29285714285714287,
+        "missed": null
+      },
+      "deviation": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.3575757575757576,
+        "missed": 0.45323741007194246
+      },
+      "extended_normal": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.5221674876847291,
+        "missed": null
+      },
+      "legitimate_transition": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.2802197802197802,
+        "missed": null
+      },
+      "sensor_bias": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.27450980392156865,
+        "missed": 0.3673469387755102
+      },
+      "sensor_drift": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.19318181818181818,
+        "missed": 0.25396825396825395
+      },
+      "gradual_deviation": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.21014492753623187,
+        "missed": 0.2982456140350877
+      },
+      "combined_disturbance": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.15384615384615385,
+        "missed": 0.6491228070175439
+      },
+      "low_noise": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.29,
+        "missed": null
+      },
+      "high_noise": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.7281553398058253,
+        "missed": null
+      },
+      "variable_action_delay": {
+        "threshold": 0.20350012174891918,
+        "false_alarm": 0.37,
+        "missed": null
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.05,
+      "novel": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.29285714285714287,
+        "missed": null
+      },
+      "deviation": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.34545454545454546,
+        "missed": 0.4676258992805755
+      },
+      "extended_normal": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.5435139573070608,
+        "missed": null
+      },
+      "legitimate_transition": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.3076923076923077,
+        "missed": null
+      },
+      "sensor_bias": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.38235294117647056,
+        "missed": 0.22448979591836735
+      },
+      "sensor_drift": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.125,
+        "missed": 0.21428571428571427
+      },
+      "gradual_deviation": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.1956521739130435,
+        "missed": 0.3157894736842105
+      },
+      "combined_disturbance": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.11538461538461539,
+        "missed": 0.6403508771929824
+      },
+      "low_noise": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.36,
+        "missed": null
+      },
+      "high_noise": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.6941747572815534,
+        "missed": null
+      },
+      "variable_action_delay": {
+        "threshold": 0.12962350826927685,
+        "false_alarm": 0.38,
+        "missed": null
+      }
+    }
+  ]
+}
