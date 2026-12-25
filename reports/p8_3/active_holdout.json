@@ -1,0 +1,4188 @@
+{
+  "schema": "machinepulse.p8-3-active-intelligence",
+  "configuration": {
+    "seeds": [
+      9103,
+      10103,
+      11117
+    ],
+    "length": 128,
+    "modes": [
+      "passive",
+      "multisine",
+      "optimized"
+    ],
+    "fixed_multisine_frequencies_rad_per_sample": [
+      0.11,
+      0.31
+    ],
+    "optimized_objective": "maximum Schur-projected spring-degradation information",
+    "optimized_frequency_grid": [
+      0.07,
+      0.11,
+      0.17,
+      0.23,
+      0.31,
+      0.41
+    ],
+    "drive_rms": "exactly matched to paired passive episode",
+    "nominal_position_limit": 2.5,
+    "nominal_velocity_limit": 3.5,
+    "forgetting": 0.9,
+    "sensor_ewma_alpha": 0.1,
+    "information_gate": "normal calibration q10 per entity",
+    "alarm_threshold": "normal calibration p95 of maximum normalized component",
+    "abstained_faults_count_as_missed": true,
+    "simulated_measurements_only": true,
+    "labels_used_for_inference": false
+  },
+  "structural": {
+    "parameters": [
+      "context_delta",
+      "degradation_delta",
+      "sensor_bias"
+    ],
+    "null_direction": [
+      1.0,
+      -0.5,
+      0.0
+    ],
+    "active_observation_only": {
+      "singular_values": [
+        2.305278768982035,
+        1.9952744840343817,
+        4.9640641094918e-17
+      ],
+      "rank": 2,
+      "minimum_singular_value": 4.9640641094918e-17,
+      "condition_number": null
+    },
+    "active_plus_load": {
+      "singular_values": [
+        11.351549977754999,
+        2.2829481640245493,
+        1.7960766276151439
+      ],
+      "rank": 3,
+      "minimum_singular_value": 1.7960766276151439,
+      "condition_number": 6.320192470199753
+    },
+    "active_plus_load_reference": {
+      "singular_values": [
+        11.538295153884869,
+        11.351052836113839,
+        1.8212015053109356
+      ],
+      "rank": 3,
+      "minimum_singular_value": 1.8212015053109356,
+      "condition_number": 6.335540092755922
+    },
+    "conclusion": "Excitation changes magnitudes but not the exact context/degradation nullspace. Independent load information is required in a fixed-context episode; an independent reference is additionally required for direct primary/reference sensor consistency."
+  },
+  "sensor_selection": {
+    "configurations": {
+      "primary_only": {
+        "singular_values": [
+          2.0444615598426714,
+          0.8224910318777079,
+          5.146518513579333e-16
+        ],
+        "rank": 2,
+        "minimum_singular_value": 5.146518513579333e-16,
+        "condition_number": null,
+        "direct_primary_reference_consistency": false,
+        "additional_channels": 0
+      },
+      "load_only": {
+        "singular_values": [
+          200.0011482448622,
+          1.9498863704642946,
+          0.7713354951695054
+        ],
+        "rank": 3,
+        "minimum_singular_value": 0.7713354951695054,
+        "condition_number": 259.29203245198875,
+        "direct_primary_reference_consistency": false,
+        "additional_channels": 1
+      },
+      "reference_only": {
+        "singular_values": [
+          666.66858666905,
+          1.5153572854475534,
+          1.6468859243453868e-14
+        ],
+        "rank": 2,
+        "minimum_singular_value": 1.6468859243453868e-14,
+        "condition_number": null,
+        "direct_primary_reference_consistency": true,
+        "additional_channels": 2
+      },
+      "load_and_reference": {
+        "singular_values": [
+          666.668586669152,
+          200.00114820294806,
+          1.3553689789905792
+        ],
+        "rank": 3,
+        "minimum_singular_value": 1.3553689789905792,
+        "condition_number": 491.87239563772386,
+        "direct_primary_reference_consistency": true,
+        "additional_channels": 3
+      }
+    },
+    "minimum_all_three_causes_and_sensor_consistency": "load_and_reference",
+    "unscored_candidates": {
+      "current_voltage_torque_power": "No electrical or torque physics in this simulator.",
+      "vibration_temperature": "No vibration or thermal physics in this simulator.",
+      "shaft_speed": "Velocity reference is evaluated; a separate shaft-speed sensor is not modeled."
+    },
+    "scope": "Local linear cause analysis with the stated synthetic noise; not a hardware purchase recommendation.",
+    "nominal_dynamic_conditioning_check": {
+      "singular_values": [
+        0.2645481730871109,
+        0.15428927692123914,
+        0.10011940818348611,
+        0.0002992026015300893
+      ],
+      "rank": 4,
+      "minimum_singular_value": 0.0002992026015300893,
+      "condition_number": 884.1773825970783
+    }
+  },
+  "results": [
+    {
+      "seed": 9103,
+      "configurations": {
+        "P8_3_profile_passive": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.13114754098360656,
+              "missed": null,
+              "diagnostic_coverage": 0.8142076502732241,
+              "insufficient_excitation": 0.20218579234972678,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy_or_ambiguous": 88,
+                "insufficient_excitation": 37,
+                "insufficient_information": 34,
+                "physical_degradation": 8,
+                "sensor_abnormality": 13
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.08955223880597014,
+              "missed": 0.9252873563218391,
+              "diagnostic_coverage": 0.8266666666666667,
+              "insufficient_excitation": 0.17066666666666666,
+              "event_miss": 0.3333333333333333,
+              "mean_detection_latency_samples": 26.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 215,
+                "insufficient_excitation": 64,
+                "insufficient_information": 65,
+                "physical_degradation": 5,
+                "sensor_abnormality": 26
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.06060606060606061,
+              "missed": null,
+              "diagnostic_coverage": 0.8142292490118577,
+              "insufficient_excitation": 0.155467720685112,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 454,
+                "insufficient_excitation": 118,
+                "insufficient_information": 141,
+                "physical_degradation": 8,
+                "sensor_abnormality": 38
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.12,
+              "missed": null,
+              "diagnostic_coverage": 0.78,
+              "insufficient_excitation": 0.164,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 7,
+                "healthy_or_ambiguous": 124,
+                "insufficient_excitation": 41,
+                "insufficient_information": 55,
+                "physical_degradation": 8,
+                "sensor_abnormality": 15
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.0661764705882353,
+              "missed": 0.40350877192982454,
+              "diagnostic_coverage": 0.812,
+              "insufficient_excitation": 0.168,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 6,
+                "healthy_or_ambiguous": 84,
+                "insufficient_excitation": 42,
+                "insufficient_information": 47,
+                "physical_degradation": 4,
+                "sensor_abnormality": 67
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.08163265306122448,
+              "missed": 0.25,
+              "diagnostic_coverage": 0.808,
+              "insufficient_excitation": 0.088,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 2.0,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "combined_disturbance": 6,
+                "healthy_or_ambiguous": 58,
+                "insufficient_excitation": 22,
+                "insufficient_information": 48,
+                "physical_degradation": 19,
+                "sensor_abnormality": 97
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.06060606060606061,
+              "missed": 0.7714285714285715,
+              "diagnostic_coverage": 0.856,
+              "insufficient_excitation": 0.14933333333333335,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 22.0,
+              "normal_episode_alarm_rate": 0.3333333333333333,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 207,
+                "insufficient_excitation": 56,
+                "insufficient_information": 54,
+                "physical_degradation": 44,
+                "sensor_abnormality": 13
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.06363636363636363,
+              "missed": 0.42857142857142855,
+              "diagnostic_coverage": 0.764,
+              "insufficient_excitation": 0.12,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 74,
+                "insufficient_excitation": 30,
+                "insufficient_information": 59,
+                "physical_degradation": 5,
+                "sensor_abnormality": 82
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 1.3988023707667275e-07,
+              "entity-b": 1.063373028867276e-07,
+              "global": 1.364642855217202e-07
+            },
+            "physical": 1.0769918908730076,
+            "sensor": 0.9081470602304808,
+            "overall": 1.0305632103455338
+          }
+        },
+        "P8_2_D_passive": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.11475409836065574,
+              "missed": null,
+              "normal_abstention": 0.18032786885245902,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.819672131147541,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy": 105,
+                "insufficient_evidence": 33,
+                "physical_or_context_deviation": 24,
+                "sensor_abnormality": 18
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.09950248756218906,
+              "missed": 0.8505747126436781,
+              "normal_abstention": 0.17412935323383086,
+              "fault_abstention": 0.16666666666666666,
+              "diagnostic_coverage": 0.8293333333333334,
+              "diagnosis_counts": {
+                "combined_disturbance": 10,
+                "healthy": 230,
+                "insufficient_evidence": 64,
+                "physical_or_context_deviation": 35,
+                "sensor_abnormality": 36
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.08959156785243742,
+              "missed": null,
+              "normal_abstention": 0.1857707509881423,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8142292490118577,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 17,
+                "healthy": 467,
+                "insufficient_evidence": 141,
+                "physical_or_context_deviation": 83,
+                "sensor_abnormality": 50
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.124,
+              "missed": null,
+              "normal_abstention": 0.212,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.788,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 6,
+                "healthy": 161,
+                "insufficient_evidence": 53,
+                "physical_or_context_deviation": 5,
+                "sensor_abnormality": 24
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.09558823529411764,
+              "missed": 0.4298245614035088,
+              "normal_abstention": 0.18382352941176472,
+              "fault_abstention": 0.17543859649122806,
+              "diagnostic_coverage": 0.8200000000000001,
+              "diagnosis_counts": {
+                "healthy": 122,
+                "insufficient_evidence": 45,
+                "physical_or_context_deviation": 5,
+                "sensor_abnormality": 78
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.01020408163265306,
+              "missed": 0.3157894736842105,
+              "normal_abstention": 0.23469387755102042,
+              "fault_abstention": 0.15789473684210525,
+              "diagnostic_coverage": 0.812,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy": 95,
+                "insufficient_evidence": 47,
+                "physical_or_context_deviation": 3,
+                "sensor_abnormality": 104
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.0,
+              "missed": 0.8523809523809524,
+              "normal_abstention": 0.13333333333333333,
+              "fault_abstention": 0.1523809523809524,
+              "diagnostic_coverage": 0.856,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 5,
+                "healthy": 226,
+                "insufficient_evidence": 54,
+                "physical_or_context_deviation": 64,
+                "sensor_abnormality": 25
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.03636363636363636,
+              "missed": 0.42142857142857143,
+              "normal_abstention": 0.2636363636363636,
+              "fault_abstention": 0.20714285714285716,
+              "diagnostic_coverage": 0.768,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 14,
+                "healthy": 95,
+                "insufficient_evidence": 58,
+                "physical_or_context_deviation": 12,
+                "sensor_abnormality": 70
+              }
+            }
+          }
+        },
+        "P8_3_profile_multisine": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.17486338797814208,
+              "missed": null,
+              "diagnostic_coverage": 0.7978142076502732,
+              "insufficient_excitation": 0.3005464480874317,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy_or_ambiguous": 59,
+                "insufficient_excitation": 55,
+                "insufficient_information": 37,
+                "physical_degradation": 16,
+                "sensor_abnormality": 13
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.12437810945273632,
+              "missed": 0.9195402298850575,
+              "diagnostic_coverage": 0.824,
+              "insufficient_excitation": 0.20266666666666666,
+              "event_miss": 0.3333333333333333,
+              "mean_detection_latency_samples": 26.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 194,
+                "insufficient_excitation": 76,
+                "insufficient_information": 66,
+                "physical_degradation": 11,
+                "sensor_abnormality": 28
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.06324110671936758,
+              "missed": null,
+              "diagnostic_coverage": 0.8142292490118577,
+              "insufficient_excitation": 0.15678524374176547,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 451,
+                "insufficient_excitation": 119,
+                "insufficient_information": 141,
+                "physical_degradation": 9,
+                "sensor_abnormality": 38
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.204,
+              "missed": null,
+              "diagnostic_coverage": 0.772,
+              "insufficient_excitation": 0.192,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 94,
+                "insufficient_excitation": 48,
+                "insufficient_information": 57,
+                "physical_degradation": 29,
+                "sensor_abnormality": 21
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.07352941176470588,
+              "missed": 0.43859649122807015,
+              "diagnostic_coverage": 0.796,
+              "insufficient_excitation": 0.16,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 85,
+                "insufficient_excitation": 40,
+                "insufficient_information": 51,
+                "physical_degradation": 1,
+                "sensor_abnormality": 73
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.061224489795918366,
+              "missed": 0.3223684210526316,
+              "diagnostic_coverage": 0.8,
+              "insufficient_excitation": 0.12,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.5,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 61,
+                "insufficient_excitation": 30,
+                "insufficient_information": 50,
+                "physical_degradation": 6,
+                "sensor_abnormality": 103
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.8476190476190476,
+              "diagnostic_coverage": 0.8533333333333334,
+              "insufficient_excitation": 0.152,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 17.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 213,
+                "insufficient_excitation": 57,
+                "insufficient_information": 55,
+                "physical_degradation": 36,
+                "sensor_abnormality": 14
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.01818181818181818,
+              "missed": 0.42857142857142855,
+              "diagnostic_coverage": 0.764,
+              "insufficient_excitation": 0.14,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 74,
+                "insufficient_excitation": 35,
+                "insufficient_information": 59,
+                "sensor_abnormality": 82
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 5.0427978950051685e-06,
+              "entity-b": 6.04584745799927e-07,
+              "global": 6.527787449417399e-07
+            },
+            "physical": 0.7733431454084156,
+            "sensor": 0.9081470602304811,
+            "overall": 1.0293311709288875
+          }
+        },
+        "P8_3_profile_optimized": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.24043715846994534,
+              "missed": null,
+              "diagnostic_coverage": 0.7868852459016393,
+              "insufficient_excitation": 0.2786885245901639,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 49,
+                "insufficient_excitation": 51,
+                "insufficient_information": 39,
+                "physical_degradation": 28,
+                "sensor_abnormality": 16
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.12935323383084577,
+              "missed": 0.7298850574712644,
+              "diagnostic_coverage": 0.8266666666666667,
+              "insufficient_excitation": 0.17866666666666667,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 6.666666666666667,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 7,
+                "healthy_or_ambiguous": 170,
+                "insufficient_excitation": 67,
+                "insufficient_information": 65,
+                "physical_degradation": 47,
+                "sensor_abnormality": 19
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.13965744400527008,
+              "missed": null,
+              "diagnostic_coverage": 0.8142292490118577,
+              "insufficient_excitation": 0.15678524374176547,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 5,
+                "healthy_or_ambiguous": 393,
+                "insufficient_excitation": 119,
+                "insufficient_information": 141,
+                "physical_degradation": 68,
+                "sensor_abnormality": 33
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.192,
+              "missed": null,
+              "diagnostic_coverage": 0.78,
+              "insufficient_excitation": 0.176,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 103,
+                "insufficient_excitation": 44,
+                "insufficient_information": 55,
+                "physical_degradation": 26,
+                "sensor_abnormality": 22
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.0661764705882353,
+              "missed": 0.43859649122807015,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.132,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 98,
+                "insufficient_excitation": 33,
+                "insufficient_information": 46,
+                "sensor_abnormality": 73
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.01020408163265306,
+              "missed": 0.3223684210526316,
+              "diagnostic_coverage": 0.804,
+              "insufficient_excitation": 0.136,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.5,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 63,
+                "insufficient_excitation": 34,
+                "insufficient_information": 49,
+                "physical_degradation": 1,
+                "sensor_abnormality": 103
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.012121212121212121,
+              "missed": 0.919047619047619,
+              "diagnostic_coverage": 0.8533333333333334,
+              "insufficient_excitation": 0.152,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 27.666666666666668,
+              "normal_episode_alarm_rate": 0.3333333333333333,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 244,
+                "insufficient_excitation": 57,
+                "insufficient_information": 55,
+                "physical_degradation": 5,
+                "sensor_abnormality": 14
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.02727272727272727,
+              "missed": 0.42857142857142855,
+              "diagnostic_coverage": 0.764,
+              "insufficient_excitation": 0.144,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 72,
+                "insufficient_excitation": 36,
+                "insufficient_information": 59,
+                "physical_degradation": 1,
+                "sensor_abnormality": 81
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 2.4285129245349425e-07,
+              "entity-b": 3.773640837697462e-07,
+              "global": 2.626114604886709e-07
+            },
+            "physical": 0.9753968927412586,
+            "sensor": 0.9081470602304811,
+            "overall": 1.0305632103455336
+          }
+        },
+        "P8_2_D_optimized": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.11475409836065574,
+              "missed": null,
+              "normal_abstention": 0.18032786885245902,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.819672131147541,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy": 105,
+                "insufficient_evidence": 33,
+                "physical_or_context_deviation": 24,
+                "sensor_abnormality": 18
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.09950248756218906,
+              "missed": 0.8505747126436781,
+              "normal_abstention": 0.17412935323383086,
+              "fault_abstention": 0.16666666666666666,
+              "diagnostic_coverage": 0.8293333333333334,
+              "diagnosis_counts": {
+                "combined_disturbance": 12,
+                "healthy": 208,
+                "insufficient_evidence": 64,
+                "physical_or_context_deviation": 57,
+                "sensor_abnormality": 34
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.08959156785243742,
+              "missed": null,
+              "normal_abstention": 0.1857707509881423,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8142292490118577,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 13,
+                "healthy": 510,
+                "insufficient_evidence": 141,
+                "physical_or_context_deviation": 40,
+                "sensor_abnormality": 54
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.124,
+              "missed": null,
+              "normal_abstention": 0.212,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.788,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 6,
+                "healthy": 160,
+                "insufficient_evidence": 53,
+                "physical_or_context_deviation": 6,
+                "sensor_abnormality": 24
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.09558823529411764,
+              "missed": 0.4298245614035088,
+              "normal_abstention": 0.18382352941176472,
+              "fault_abstention": 0.17543859649122806,
+              "diagnostic_coverage": 0.8200000000000001,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy": 123,
+                "insufficient_evidence": 45,
+                "physical_or_context_deviation": 4,
+                "sensor_abnormality": 77
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.01020408163265306,
+              "missed": 0.3157894736842105,
+              "normal_abstention": 0.23469387755102042,
+              "fault_abstention": 0.15789473684210525,
+              "diagnostic_coverage": 0.812,
+              "diagnosis_counts": {
+                "combined_disturbance": 2,
+                "healthy": 92,
+                "insufficient_evidence": 47,
+                "physical_or_context_deviation": 6,
+                "sensor_abnormality": 103
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.0,
+              "missed": 0.8523809523809524,
+              "normal_abstention": 0.13333333333333333,
+              "fault_abstention": 0.1523809523809524,
+              "diagnostic_coverage": 0.856,
+              "diagnosis_counts": {
+                "combined_disturbance": 7,
+                "healthy": 248,
+                "insufficient_evidence": 54,
+                "physical_or_context_deviation": 43,
+                "sensor_abnormality": 23
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.03636363636363636,
+              "missed": 0.42142857142857143,
+              "normal_abstention": 0.2636363636363636,
+              "fault_abstention": 0.20714285714285716,
+              "diagnostic_coverage": 0.768,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 14,
+                "healthy": 93,
+                "insufficient_evidence": 58,
+                "physical_or_context_deviation": 14,
+                "sensor_abnormality": 70
+              }
+            }
+          }
+        }
+      },
+      "identification": {
+        "passive": {
+          "normalized_parameter_rmse": 4.429126621040985,
+          "parameters_at_optimization_boundaries": 3,
+          "mean_jacobian_condition_number": 781.0245578091789,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.999999999999969,
+                "spring": 3.7782621952987134,
+                "damping": 1.9140199781209728,
+                "gain": 3.955423420756577
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.020272334348122912,
+              "jacobian_singular_values": [
+                0.06168429964543651,
+                0.044554100506637426,
+                0.020733890927228014,
+                0.00019260204203292895
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 320.2681497784453
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 4.999999977012241,
+                "spring": 1.9018135961244558,
+                "damping": 1.0717915507640932,
+                "gain": 3.5411579297829916
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.020619043575906895,
+              "jacobian_singular_values": [
+                0.07019289220745221,
+                0.041995514234888315,
+                0.02704150572736634,
+                0.0002245184467218232
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 312.63752815117556
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 2.54598717742653,
+                "spring": 3.1235376601057863,
+                "damping": 1.9999999999999998,
+                "gain": -1.1381879006983573
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.01903063252589838,
+              "jacobian_singular_values": [
+                0.022267669349555857,
+                0.009551953416162903,
+                0.004709649365387961,
+                1.302074966212464e-05
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 1710.1679954979156
+            }
+          }
+        },
+        "multisine": {
+          "normalized_parameter_rmse": 3.3617799156358954,
+          "parameters_at_optimization_boundaries": 3,
+          "mean_jacobian_condition_number": 445.2850435259186,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 0.1000000019141358,
+                "spring": 0.5818842945146069,
+                "damping": 0.2934318527258152,
+                "gain": 0.4365706331992866
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.020236846998311506,
+              "jacobian_singular_values": [
+                0.35616406561291364,
+                0.1840629972527878,
+                0.15820198377518768,
+                0.005436318970282726
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 65.51566741389912
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 4.99994802201581,
+                "spring": 2.2055831804601107,
+                "damping": 1.295796121879182,
+                "gain": 3.0167156461200535
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.020875804997548656,
+              "jacobian_singular_values": [
+                0.05588866940656174,
+                0.032438657829702656,
+                0.024453600319664173,
+                0.00015370260439734156
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 363.61563049434176
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 0.1000000710619801,
+                "spring": 2.796208344283556,
+                "damping": 1.9999999929307442,
+                "gain": -0.4568087815561241
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.018542930952616683,
+              "jacobian_singular_values": [
+                0.1251604509500887,
+                0.0448801142332946,
+                0.026245857090596052,
+                0.0001380359117523136
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 906.7238326695149
+            }
+          }
+        },
+        "optimized": {
+          "normalized_parameter_rmse": 3.379398650495905,
+          "parameters_at_optimization_boundaries": 2,
+          "mean_jacobian_condition_number": 292.0457661181968,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.999999999999992,
+                "spring": 4.18833327906784,
+                "damping": 1.874210029836374,
+                "gain": 3.393796197724285
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.02029337115651448,
+              "jacobian_singular_values": [
+                0.06288565644185927,
+                0.04718845119473551,
+                0.026987349526994543,
+                0.0001814786945178184
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 346.5181221902876
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 4.99998508244593,
+                "spring": 1.9799514357221728,
+                "damping": 1.0098335457586118,
+                "gain": 3.2279134420606366
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.020868831664224964,
+              "jacobian_singular_values": [
+                0.07306838716659719,
+                0.05393101542912666,
+                0.031087449793074616,
+                0.0002732149871771055
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 267.4391618174015
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 0.10000000045445087,
+                "spring": 0.885572829404723,
+                "damping": 0.27599122911593565,
+                "gain": -0.42949363045201516
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.019613126693063566,
+              "jacobian_singular_values": [
+                0.13783962886867263,
+                0.05802553227525329,
+                0.027676031684068576,
+                0.0005257442265843013
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 262.18001434690126
+            }
+          }
+        }
+      },
+      "information": {
+        "passive": {
+          "entity-a": {
+            "samples": 172,
+            "fault_information_per_sample": 3.5889456031248615e-06,
+            "fault_direction_rms": 0.1741202326420608,
+            "singular_values": [
+              2.3271129195092044,
+              0.7545304181822894,
+              0.3746097660178637,
+              0.003431517049625009
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.003431517049625009,
+            "condition_number": 678.1586353369592
+          },
+          "entity-b": {
+            "samples": 178,
+            "fault_information_per_sample": 1.5757916571743593e-06,
+            "fault_direction_rms": 0.06239661542228548,
+            "singular_values": [
+              0.9688320062835089,
+              0.8304014295027677,
+              0.39055769969251536,
+              0.0024546396246272824
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.0024546396246272824,
+            "condition_number": 394.694193218126
+          },
+          "entity-c": {
+            "samples": 81,
+            "fault_information_per_sample": 2.184247199258492e-06,
+            "fault_direction_rms": 0.16009547622158826,
+            "singular_values": [
+              1.5200295510915391,
+              0.7604381330552933,
+              0.3649466524918154,
+              0.003192929398905452
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.003192929398905452,
+            "condition_number": 476.0611216811155
+          }
+        },
+        "multisine": {
+          "entity-a": {
+            "samples": 172,
+            "fault_information_per_sample": 9.327620661823915e-05,
+            "fault_direction_rms": 0.15252849809578758,
+            "singular_values": [
+              5.457628340244496,
+              3.331143414257721,
+              2.764650265607099,
+              0.09138435706404162
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.09138435706404162,
+            "condition_number": 59.721691059442726
+          },
+          "entity-b": {
+            "samples": 178,
+            "fault_information_per_sample": 2.6911731789580405e-06,
+            "fault_direction_rms": 0.10485656341711927,
+            "singular_values": [
+              1.5240504693125096,
+              0.6505760841149099,
+              0.52401777826504,
+              0.0032766622565081212
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.0032766622565081212,
+            "condition_number": 465.1228445304162
+          },
+          "entity-c": {
+            "samples": 81,
+            "fault_information_per_sample": 0.0001344206176425172,
+            "fault_direction_rms": 0.363445745998617,
+            "singular_values": [
+              7.304713373704482,
+              2.8306321287624523,
+              2.4046722512561614,
+              0.041281583766241754
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.041281583766241754,
+            "condition_number": 176.94847695446103
+          }
+        },
+        "optimized": {
+          "entity-a": {
+            "samples": 172,
+            "fault_information_per_sample": 2.1992514891476725e-06,
+            "fault_direction_rms": 0.15455579087268528,
+            "singular_values": [
+              2.0502131220627335,
+              0.7301992831022516,
+              0.370759979334404,
+              0.002790112573409016
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.002790112573409016,
+            "condition_number": 734.8137640044185
+          },
+          "entity-b": {
+            "samples": 178,
+            "fault_information_per_sample": 3.8682210845712055e-06,
+            "fault_direction_rms": 0.1131297858334199,
+            "singular_values": [
+              1.6140562000954388,
+              0.6640219798906533,
+              0.3870233114447918,
+              0.003913744426728692
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.003913744426728692,
+            "condition_number": 412.4071538939373
+          },
+          "entity-c": {
+            "samples": 81,
+            "fault_information_per_sample": 3.494624079251647e-05,
+            "fault_direction_rms": 0.12506364927144864,
+            "singular_values": [
+              2.3387145141141668,
+              1.7765894639410278,
+              1.1741329020284865,
+              0.03774476278624133
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.03774476278624133,
+            "condition_number": 61.96129850805876
+          }
+        }
+      },
+      "excitation": {
+        "passive": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 0.0,
+          "maximum_absolute_drive": 1.0825488424440943,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        },
+        "multisine": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 3.3306690738754696e-16,
+          "maximum_absolute_drive": 0.981483517334468,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        },
+        "optimized": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 3.3306690738754696e-16,
+          "maximum_absolute_drive": 0.9930780966500403,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        }
+      }
+    },
+    {
+      "seed": 10103,
+      "configurations": {
+        "P8_3_profile_passive": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.0273224043715847,
+              "missed": null,
+              "diagnostic_coverage": 0.8360655737704918,
+              "insufficient_excitation": 0.19672131147540983,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 0.3333333333333333,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 112,
+                "insufficient_excitation": 36,
+                "insufficient_information": 30,
+                "sensor_abnormality": 5
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.18407960199004975,
+              "missed": 0.6666666666666666,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.13866666666666666,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy_or_ambiguous": 159,
+                "insufficient_excitation": 52,
+                "insufficient_information": 69,
+                "sensor_abnormality": 92
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.09354413702239789,
+              "missed": null,
+              "diagnostic_coverage": 0.8221343873517787,
+              "insufficient_excitation": 0.16205533596837945,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 430,
+                "insufficient_excitation": 123,
+                "insufficient_information": 135,
+                "sensor_abnormality": 71
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.116,
+              "missed": null,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.188,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 2,
+                "healthy_or_ambiguous": 128,
+                "insufficient_excitation": 47,
+                "insufficient_information": 46,
+                "physical_degradation": 5,
+                "sensor_abnormality": 22
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.16911764705882354,
+              "missed": 0.4473684210526316,
+              "diagnostic_coverage": 0.836,
+              "insufficient_excitation": 0.092,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 100,
+                "insufficient_excitation": 23,
+                "insufficient_information": 41,
+                "sensor_abnormality": 86
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.09183673469387756,
+              "missed": 0.29605263157894735,
+              "diagnostic_coverage": 0.832,
+              "insufficient_excitation": 0.108,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 3.0,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "combined_disturbance": 9,
+                "healthy_or_ambiguous": 65,
+                "insufficient_excitation": 27,
+                "insufficient_information": 42,
+                "physical_degradation": 9,
+                "sensor_abnormality": 98
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.15151515151515152,
+              "missed": 0.7666666666666667,
+              "diagnostic_coverage": 0.8613333333333333,
+              "insufficient_excitation": 0.12533333333333332,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 4.333333333333333,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 5,
+                "healthy_or_ambiguous": 202,
+                "insufficient_excitation": 47,
+                "insufficient_information": 52,
+                "physical_degradation": 18,
+                "sensor_abnormality": 51
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.07272727272727272,
+              "missed": 0.4357142857142857,
+              "diagnostic_coverage": 0.8,
+              "insufficient_excitation": 0.088,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 4.0,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 91,
+                "insufficient_excitation": 22,
+                "insufficient_information": 50,
+                "sensor_abnormality": 87
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 8.059398474494217e-08,
+              "entity-b": 9.67962558692803e-07,
+              "global": 8.359049519304773e-08
+            },
+            "physical": 1.6875329141510256,
+            "sensor": 0.8615166661867716,
+            "overall": 1.0299828081969997
+          }
+        },
+        "P8_2_D_passive": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.060109289617486336,
+              "missed": null,
+              "normal_abstention": 0.16393442622950818,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8360655737704918,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 1,
+                "healthy": 138,
+                "insufficient_evidence": 30,
+                "physical_or_context_deviation": 4,
+                "sensor_abnormality": 9
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.22388059701492538,
+              "missed": 0.5862068965517241,
+              "normal_abstention": 0.17412935323383086,
+              "fault_abstention": 0.19540229885057472,
+              "diagnostic_coverage": 0.8160000000000001,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 17,
+                "healthy": 142,
+                "insufficient_evidence": 69,
+                "physical_or_context_deviation": 48,
+                "sensor_abnormality": 98
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.16205533596837945,
+              "missed": null,
+              "normal_abstention": 0.17786561264822134,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8221343873517787,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 6,
+                "combined_disturbance": 25,
+                "healthy": 424,
+                "insufficient_evidence": 135,
+                "physical_or_context_deviation": 77,
+                "sensor_abnormality": 92
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.176,
+              "missed": null,
+              "normal_abstention": 0.18,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8200000000000001,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 2,
+                "combined_disturbance": 18,
+                "healthy": 124,
+                "insufficient_evidence": 45,
+                "physical_or_context_deviation": 37,
+                "sensor_abnormality": 24
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.23529411764705882,
+              "missed": 0.43859649122807015,
+              "normal_abstention": 0.19117647058823528,
+              "fault_abstention": 0.13157894736842105,
+              "diagnostic_coverage": 0.836,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 5,
+                "healthy": 101,
+                "insufficient_evidence": 41,
+                "physical_or_context_deviation": 13,
+                "sensor_abnormality": 89
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.08163265306122448,
+              "missed": 0.32894736842105265,
+              "normal_abstention": 0.15306122448979592,
+              "fault_abstention": 0.17763157894736842,
+              "diagnostic_coverage": 0.832,
+              "diagnosis_counts": {
+                "combined_disturbance": 16,
+                "healthy": 90,
+                "insufficient_evidence": 42,
+                "physical_or_context_deviation": 8,
+                "sensor_abnormality": 94
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.7142857142857143,
+              "normal_abstention": 0.1393939393939394,
+              "fault_abstention": 0.1380952380952381,
+              "diagnostic_coverage": 0.8613333333333333,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 3,
+                "combined_disturbance": 25,
+                "healthy": 167,
+                "insufficient_evidence": 52,
+                "physical_or_context_deviation": 79,
+                "sensor_abnormality": 49
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.12727272727272726,
+              "missed": 0.4142857142857143,
+              "normal_abstention": 0.21818181818181817,
+              "fault_abstention": 0.18571428571428572,
+              "diagnostic_coverage": 0.8,
+              "diagnosis_counts": {
+                "combined_disturbance": 35,
+                "healthy": 90,
+                "insufficient_evidence": 50,
+                "physical_or_context_deviation": 14,
+                "sensor_abnormality": 61
+              }
+            }
+          }
+        },
+        "P8_3_profile_multisine": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.0273224043715847,
+              "missed": null,
+              "diagnostic_coverage": 0.8360655737704918,
+              "insufficient_excitation": 0.1912568306010929,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 0.3333333333333333,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 113,
+                "insufficient_excitation": 35,
+                "insufficient_information": 30,
+                "sensor_abnormality": 5
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.18407960199004975,
+              "missed": 0.6666666666666666,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.12533333333333332,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 164,
+                "insufficient_excitation": 47,
+                "insufficient_information": 69,
+                "sensor_abnormality": 95
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.09749670619235837,
+              "missed": null,
+              "diagnostic_coverage": 0.8221343873517787,
+              "insufficient_excitation": 0.152832674571805,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 434,
+                "insufficient_excitation": 116,
+                "insufficient_information": 135,
+                "physical_degradation": 3,
+                "sensor_abnormality": 70
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.096,
+              "missed": null,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.176,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 136,
+                "insufficient_excitation": 44,
+                "insufficient_information": 46,
+                "sensor_abnormality": 24
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.18382352941176472,
+              "missed": 0.4473684210526316,
+              "diagnostic_coverage": 0.836,
+              "insufficient_excitation": 0.092,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 98,
+                "insufficient_excitation": 23,
+                "insufficient_information": 41,
+                "physical_degradation": 2,
+                "sensor_abnormality": 86
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.061224489795918366,
+              "missed": 0.3355263157894737,
+              "diagnostic_coverage": 0.832,
+              "insufficient_excitation": 0.116,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 4.5,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 72,
+                "insufficient_excitation": 29,
+                "insufficient_information": 42,
+                "sensor_abnormality": 107
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.07878787878787878,
+              "missed": 0.780952380952381,
+              "diagnostic_coverage": 0.8613333333333333,
+              "insufficient_excitation": 0.12533333333333332,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 13.666666666666666,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 217,
+                "insufficient_excitation": 47,
+                "insufficient_information": 52,
+                "physical_degradation": 4,
+                "sensor_abnormality": 55
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.07272727272727272,
+              "missed": 0.44285714285714284,
+              "diagnostic_coverage": 0.8,
+              "insufficient_excitation": 0.092,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 11.0,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 91,
+                "insufficient_excitation": 23,
+                "insufficient_information": 50,
+                "sensor_abnormality": 86
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 5.652867005080664e-08,
+              "entity-b": 3.043859017842766e-06,
+              "global": 1.1013286007055535e-07
+            },
+            "physical": 2.2162175195941565,
+            "sensor": 0.8615166661867715,
+            "overall": 1.0301622134673922
+          }
+        },
+        "P8_3_profile_optimized": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.0273224043715847,
+              "missed": null,
+              "diagnostic_coverage": 0.8360655737704918,
+              "insufficient_excitation": 0.1912568306010929,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 0.3333333333333333,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 113,
+                "insufficient_excitation": 35,
+                "insufficient_information": 30,
+                "sensor_abnormality": 5
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.208955223880597,
+              "missed": 0.5344827586206896,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.12,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 10,
+                "healthy_or_ambiguous": 138,
+                "insufficient_excitation": 45,
+                "insufficient_information": 69,
+                "physical_degradation": 18,
+                "sensor_abnormality": 95
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.152832674571805,
+              "missed": null,
+              "diagnostic_coverage": 0.8221343873517787,
+              "insufficient_excitation": 0.14756258234519104,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 6,
+                "healthy_or_ambiguous": 396,
+                "insufficient_excitation": 112,
+                "insufficient_information": 135,
+                "physical_degradation": 27,
+                "sensor_abnormality": 83
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.168,
+              "missed": null,
+              "diagnostic_coverage": 0.816,
+              "insufficient_excitation": 0.172,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 5,
+                "healthy_or_ambiguous": 119,
+                "insufficient_excitation": 43,
+                "insufficient_information": 46,
+                "physical_degradation": 9,
+                "sensor_abnormality": 28
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.19117647058823528,
+              "missed": 0.43859649122807015,
+              "diagnostic_coverage": 0.836,
+              "insufficient_excitation": 0.092,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 5.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 96,
+                "insufficient_excitation": 23,
+                "insufficient_information": 41,
+                "sensor_abnormality": 90
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.09183673469387756,
+              "missed": 0.3355263157894737,
+              "diagnostic_coverage": 0.832,
+              "insufficient_excitation": 0.096,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 4.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 6,
+                "healthy_or_ambiguous": 74,
+                "insufficient_excitation": 24,
+                "insufficient_information": 42,
+                "physical_degradation": 2,
+                "sensor_abnormality": 102
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.7476190476190476,
+              "diagnostic_coverage": 0.8613333333333333,
+              "insufficient_excitation": 0.12533333333333332,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 13.666666666666666,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 205,
+                "insufficient_excitation": 47,
+                "insufficient_information": 52,
+                "physical_degradation": 6,
+                "sensor_abnormality": 65
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.11818181818181818,
+              "missed": 0.4142857142857143,
+              "diagnostic_coverage": 0.8,
+              "insufficient_excitation": 0.084,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 3.0,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 84,
+                "insufficient_excitation": 21,
+                "insufficient_information": 50,
+                "physical_degradation": 4,
+                "sensor_abnormality": 91
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 5.414184117528975e-08,
+              "entity-b": 5.88435115700392e-07,
+              "global": 7.426499006937817e-08
+            },
+            "physical": 1.5160203673409194,
+            "sensor": 0.8615166661867717,
+            "overall": 1.0194253806422429
+          }
+        },
+        "P8_2_D_optimized": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.060109289617486336,
+              "missed": null,
+              "normal_abstention": 0.16393442622950818,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8360655737704918,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 5,
+                "healthy": 130,
+                "insufficient_evidence": 30,
+                "physical_or_context_deviation": 12,
+                "sensor_abnormality": 5
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.22388059701492538,
+              "missed": 0.5862068965517241,
+              "normal_abstention": 0.17412935323383086,
+              "fault_abstention": 0.19540229885057472,
+              "diagnostic_coverage": 0.8160000000000001,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 41,
+                "healthy": 144,
+                "insufficient_evidence": 69,
+                "physical_or_context_deviation": 46,
+                "sensor_abnormality": 74
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.17786561264822134,
+              "missed": null,
+              "normal_abstention": 0.17786561264822134,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8221343873517787,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 5,
+                "combined_disturbance": 32,
+                "healthy": 393,
+                "insufficient_evidence": 135,
+                "physical_or_context_deviation": 109,
+                "sensor_abnormality": 85
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.176,
+              "missed": null,
+              "normal_abstention": 0.18,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8200000000000001,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 2,
+                "combined_disturbance": 13,
+                "healthy": 130,
+                "insufficient_evidence": 45,
+                "physical_or_context_deviation": 31,
+                "sensor_abnormality": 29
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.23529411764705882,
+              "missed": 0.43859649122807015,
+              "normal_abstention": 0.19117647058823528,
+              "fault_abstention": 0.13157894736842105,
+              "diagnostic_coverage": 0.836,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 5,
+                "healthy": 103,
+                "insufficient_evidence": 41,
+                "physical_or_context_deviation": 11,
+                "sensor_abnormality": 89
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.08163265306122448,
+              "missed": 0.32894736842105265,
+              "normal_abstention": 0.15306122448979592,
+              "fault_abstention": 0.17763157894736842,
+              "diagnostic_coverage": 0.832,
+              "diagnosis_counts": {
+                "combined_disturbance": 8,
+                "healthy": 97,
+                "insufficient_evidence": 42,
+                "physical_or_context_deviation": 1,
+                "sensor_abnormality": 102
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.21212121212121213,
+              "missed": 0.6619047619047619,
+              "normal_abstention": 0.1393939393939394,
+              "fault_abstention": 0.1380952380952381,
+              "diagnostic_coverage": 0.8613333333333333,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 3,
+                "combined_disturbance": 33,
+                "healthy": 139,
+                "insufficient_evidence": 52,
+                "physical_or_context_deviation": 107,
+                "sensor_abnormality": 41
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.12727272727272726,
+              "missed": 0.4142857142857143,
+              "normal_abstention": 0.21818181818181817,
+              "fault_abstention": 0.18571428571428572,
+              "diagnostic_coverage": 0.8,
+              "diagnosis_counts": {
+                "combined_disturbance": 32,
+                "healthy": 100,
+                "insufficient_evidence": 50,
+                "physical_or_context_deviation": 4,
+                "sensor_abnormality": 64
+              }
+            }
+          }
+        }
+      },
+      "identification": {
+        "passive": {
+          "normalized_parameter_rmse": 3.7817087442079704,
+          "parameters_at_optimization_boundaries": 2,
+          "mean_jacobian_condition_number": 333.3504422697843,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.999327986126791,
+                "spring": 3.4704251773812005,
+                "damping": 1.570833963282206,
+                "gain": 3.535400111573032
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.020524346503894904,
+              "jacobian_singular_values": [
+                0.06094825441031337,
+                0.043016282869154085,
+                0.020844623226989975,
+                0.00016881418490356144
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 361.03751853039665
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 0.10000002623197703,
+                "spring": 0.26578856688689845,
+                "damping": 0.06694735605722246,
+                "gain": 0.4926074365253127
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.020626500561480254,
+              "jacobian_singular_values": [
+                0.3926946451285149,
+                0.20748408293787401,
+                0.17751579876660942,
+                0.008777763980312757
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 44.73743495601746
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 1.4871333260000008,
+                "spring": 3.3349519065148616,
+                "damping": 1.9999999999999996,
+                "gain": -2.0515026378290524
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.015290262951405745,
+              "jacobian_singular_values": [
+                0.048730303199382416,
+                0.03873266031063054,
+                0.011877544237526053,
+                8.199939520883766e-05
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 594.2763733229389
+            }
+          }
+        },
+        "multisine": {
+          "normalized_parameter_rmse": 3.05060701034428,
+          "parameters_at_optimization_boundaries": 2,
+          "mean_jacobian_condition_number": 272.89064647191907,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.318780406170533,
+                "spring": 3.9594222228352907,
+                "damping": 1.999999999999995,
+                "gain": 2.8058173070951917
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.02048057592608362,
+              "jacobian_singular_values": [
+                0.06464166452317907,
+                0.025525453910664252,
+                0.02196523172127771,
+                0.00013222271426915986
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 488.8847190929005
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 0.31530744363153035,
+                "spring": 0.34306123962952717,
+                "damping": 0.0496756491485591,
+                "gain": 0.5836884546644712
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.02066036815302025,
+              "jacobian_singular_values": [
+                0.30621372626079674,
+                0.22488405191143382,
+                0.14860905814137415,
+                0.006051395723923388
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 50.60216522449879
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 0.10000000578582897,
+                "spring": 0.9507047029506782,
+                "damping": 0.46817616412510815,
+                "gain": -0.4309451891006333
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.015310860969915916,
+              "jacobian_singular_values": [
+                0.15178181594743467,
+                0.07926911668968985,
+                0.04056616971719982,
+                0.0005436602467634289
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 279.1850550983578
+            }
+          }
+        },
+        "optimized": {
+          "normalized_parameter_rmse": 3.5338111010455666,
+          "parameters_at_optimization_boundaries": 2,
+          "mean_jacobian_condition_number": 401.9361641617522,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.999999999999996,
+                "spring": 3.725473797689096,
+                "damping": 1.3090154590546954,
+                "gain": 3.145604099984686
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.02055822546208012,
+              "jacobian_singular_values": [
+                0.06126044722577678,
+                0.04388481001397797,
+                0.023866882163743622,
+                0.00019529685230933004
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 313.67862052761893
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 0.21714911983063673,
+                "spring": 0.31023656564730606,
+                "damping": 0.047483549469944146,
+                "gain": 0.5186383272230615
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.02066049653941213,
+              "jacobian_singular_values": [
+                0.4925984698498906,
+                0.3192481148361874,
+                0.22849921258204833,
+                0.012395243177489197
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 39.74092825742142
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 0.15249195508550667,
+                "spring": 1.0702148875961346,
+                "damping": 1.9999999999999996,
+                "gain": -0.43398485795829134
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.01465498620549635,
+              "jacobian_singular_values": [
+                0.17559084797776336,
+                0.061559391367091106,
+                0.02457473244187254,
+                0.00020599850487915103
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 852.3889437002161
+            }
+          }
+        }
+      },
+      "information": {
+        "passive": {
+          "entity-a": {
+            "samples": 177,
+            "fault_information_per_sample": 2.8374428505435533e-06,
+            "fault_direction_rms": 0.15609672980501615,
+            "singular_values": [
+              2.1379257897881514,
+              0.8094475011767761,
+              0.36686966909582513,
+              0.00322084072515159
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.00322084072515159,
+            "condition_number": 663.7787994584952
+          },
+          "entity-b": {
+            "samples": 165,
+            "fault_information_per_sample": 5.357936608450506e-05,
+            "fault_direction_rms": 0.06643879289699439,
+            "singular_values": [
+              3.1035107530615904,
+              2.6100798681960082,
+              1.0771688724624362,
+              0.07242494636717722
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.07242494636717722,
+            "condition_number": 42.851405609988724
+          },
+          "entity-c": {
+            "samples": 94,
+            "fault_information_per_sample": 1.1122252925637787e-05,
+            "fault_direction_rms": 0.3417561233177442,
+            "singular_values": [
+              3.647105103098299,
+              1.1804041850231473,
+              0.5668999358429286,
+              0.008444246774142242
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.008444246774142242,
+            "condition_number": 431.90413551938957
+          }
+        },
+        "multisine": {
+          "entity-a": {
+            "samples": 177,
+            "fault_information_per_sample": 1.424016826254538e-06,
+            "fault_direction_rms": 0.1333319789515692,
+            "singular_values": [
+              1.830369071877769,
+              0.9683768269794973,
+              0.48041969635337356,
+              0.002561005706054004
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.002561005706054004,
+            "condition_number": 714.7071431941479
+          },
+          "entity-b": {
+            "samples": 165,
+            "fault_information_per_sample": 4.591984012086567e-05,
+            "fault_direction_rms": 0.09693560048709066,
+            "singular_values": [
+              4.339918193303287,
+              2.698925406875429,
+              1.5367040651243948,
+              0.058286672868872735
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.058286672868872735,
+            "condition_number": 74.45815620779696
+          },
+          "entity-c": {
+            "samples": 94,
+            "fault_information_per_sample": 6.239987120286706e-05,
+            "fault_direction_rms": 0.20978879588280971,
+            "singular_values": [
+              4.160510163960101,
+              2.6642775559727685,
+              1.9579455882188714,
+              0.05173221125019203
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.05173221125019203,
+            "condition_number": 80.42397692684473
+          }
+        },
+        "optimized": {
+          "entity-a": {
+            "samples": 177,
+            "fault_information_per_sample": 2.1313136766354605e-06,
+            "fault_direction_rms": 0.15530975716757223,
+            "singular_values": [
+              2.101277598388353,
+              0.8063346764257157,
+              0.41490169453969994,
+              0.002883054597785086
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.002883054597785086,
+            "condition_number": 728.8372547653676
+          },
+          "entity-b": {
+            "samples": 165,
+            "fault_information_per_sample": 5.9102001623550284e-05,
+            "fault_direction_rms": 0.09148578535953986,
+            "singular_values": [
+              3.4263172202128205,
+              2.2807081916668976,
+              1.5414701627039853,
+              0.07021873205512003
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.07021873205512003,
+            "condition_number": 48.794917252610645
+          },
+          "entity-c": {
+            "samples": 94,
+            "fault_information_per_sample": 7.571886750224259e-05,
+            "fault_direction_rms": 0.26978794107668713,
+            "singular_values": [
+              6.508610735616674,
+              2.824805813974197,
+              1.8770749684165677,
+              0.033578052393884304
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.033578052393884304,
+            "condition_number": 193.8352665386308
+          }
+        }
+      },
+      "excitation": {
+        "passive": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 0.0,
+          "maximum_absolute_drive": 1.0980461040048264,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        },
+        "multisine": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 4.440892098500626e-16,
+          "maximum_absolute_drive": 1.0525007896289176,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        },
+        "optimized": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 3.3306690738754696e-16,
+          "maximum_absolute_drive": 1.0603791516302206,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        }
+      }
+    },
+    {
+      "seed": 11117,
+      "configurations": {
+        "P8_3_profile_passive": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.1912568306010929,
+              "missed": null,
+              "diagnostic_coverage": 0.7868852459016393,
+              "insufficient_excitation": 0.18579234972677597,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 75,
+                "insufficient_excitation": 34,
+                "insufficient_information": 39,
+                "physical_degradation": 21,
+                "sensor_abnormality": 14
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.16417910447761194,
+              "missed": 0.9770114942528736,
+              "diagnostic_coverage": 0.8186666666666667,
+              "insufficient_excitation": 0.15733333333333333,
+              "event_miss": 0.3333333333333333,
+              "mean_detection_latency_samples": 44.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 6,
+                "healthy_or_ambiguous": 211,
+                "insufficient_excitation": 59,
+                "insufficient_information": 68,
+                "physical_degradation": 10,
+                "sensor_abnormality": 21
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.1422924901185771,
+              "missed": null,
+              "diagnostic_coverage": 0.8379446640316206,
+              "insufficient_excitation": 0.15942028985507245,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 9,
+                "healthy_or_ambiguous": 407,
+                "insufficient_excitation": 121,
+                "insufficient_information": 123,
+                "physical_degradation": 18,
+                "sensor_abnormality": 81
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.248,
+              "missed": null,
+              "diagnostic_coverage": 0.812,
+              "insufficient_excitation": 0.148,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 104,
+                "insufficient_excitation": 37,
+                "insufficient_information": 47,
+                "physical_degradation": 10,
+                "sensor_abnormality": 51
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.11764705882352941,
+              "missed": 0.3508771929824561,
+              "diagnostic_coverage": 0.844,
+              "insufficient_excitation": 0.1,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 0.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 96,
+                "insufficient_excitation": 25,
+                "insufficient_information": 39,
+                "physical_degradation": 8,
+                "sensor_abnormality": 82
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.02040816326530612,
+              "missed": 0.4144736842105263,
+              "diagnostic_coverage": 0.844,
+              "insufficient_excitation": 0.112,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 9.5,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "combined_disturbance": 4,
+                "healthy_or_ambiguous": 92,
+                "insufficient_excitation": 28,
+                "insufficient_information": 39,
+                "physical_degradation": 2,
+                "sensor_abnormality": 85
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.09090909090909091,
+              "missed": 0.8523809523809524,
+              "diagnostic_coverage": 0.8266666666666667,
+              "insufficient_excitation": 0.176,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 27.0,
+              "normal_episode_alarm_rate": 0.6666666666666666,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 198,
+                "insufficient_excitation": 66,
+                "insufficient_information": 65,
+                "physical_degradation": 12,
+                "sensor_abnormality": 34
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.20909090909090908,
+              "missed": 0.44285714285714284,
+              "diagnostic_coverage": 0.852,
+              "insufficient_excitation": 0.12,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 9.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 2,
+                "healthy_or_ambiguous": 82,
+                "insufficient_excitation": 30,
+                "insufficient_information": 37,
+                "physical_degradation": 19,
+                "sensor_abnormality": 80
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 6.294631276302504e-07,
+              "entity-b": 4.717027352052483e-08,
+              "global": 5.742778997220452e-08
+            },
+            "physical": 0.7904143421423471,
+            "sensor": 0.9047888881382644,
+            "overall": 1.0351568694456719
+          }
+        },
+        "P8_2_D_passive": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.10382513661202186,
+              "missed": null,
+              "normal_abstention": 0.20765027322404372,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.7923497267759563,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 3,
+                "healthy": 121,
+                "insufficient_evidence": 38,
+                "physical_or_context_deviation": 5,
+                "sensor_abnormality": 16
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.13930348258706468,
+              "missed": 0.9367816091954023,
+              "normal_abstention": 0.1691542288557214,
+              "fault_abstention": 0.19540229885057472,
+              "diagnostic_coverage": 0.8186666666666667,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 2,
+                "combined_disturbance": 4,
+                "healthy": 242,
+                "insufficient_evidence": 68,
+                "physical_or_context_deviation": 27,
+                "sensor_abnormality": 32
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.1844532279314888,
+              "missed": null,
+              "normal_abstention": 0.16205533596837945,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8379446640316206,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 5,
+                "combined_disturbance": 7,
+                "healthy": 475,
+                "insufficient_evidence": 123,
+                "physical_or_context_deviation": 21,
+                "sensor_abnormality": 128
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.272,
+              "missed": null,
+              "normal_abstention": 0.188,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.812,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 5,
+                "healthy": 126,
+                "insufficient_evidence": 47,
+                "physical_or_context_deviation": 9,
+                "sensor_abnormality": 62
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.0661764705882353,
+              "missed": 0.3508771929824561,
+              "normal_abstention": 0.17647058823529413,
+              "fault_abstention": 0.13157894736842105,
+              "diagnostic_coverage": 0.844,
+              "diagnosis_counts": {
+                "healthy": 128,
+                "insufficient_evidence": 39,
+                "sensor_abnormality": 83
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.01020408163265306,
+              "missed": 0.4144736842105263,
+              "normal_abstention": 0.14285714285714285,
+              "fault_abstention": 0.1513157894736842,
+              "diagnostic_coverage": 0.852,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy": 122,
+                "insufficient_evidence": 37,
+                "physical_or_context_deviation": 1,
+                "sensor_abnormality": 89
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.8047619047619048,
+              "normal_abstention": 0.19393939393939394,
+              "fault_abstention": 0.14285714285714285,
+              "diagnostic_coverage": 0.8346666666666667,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 12,
+                "healthy": 232,
+                "insufficient_evidence": 62,
+                "physical_or_context_deviation": 22,
+                "sensor_abnormality": 46
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.44285714285714284,
+              "normal_abstention": 0.17272727272727273,
+              "fault_abstention": 0.12857142857142856,
+              "diagnostic_coverage": 0.852,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 2,
+                "combined_disturbance": 15,
+                "healthy": 117,
+                "insufficient_evidence": 37,
+                "physical_or_context_deviation": 6,
+                "sensor_abnormality": 73
+              }
+            }
+          }
+        },
+        "P8_3_profile_multisine": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.13114754098360656,
+              "missed": null,
+              "diagnostic_coverage": 0.7868852459016393,
+              "insufficient_excitation": 0.1912568306010929,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 85,
+                "insufficient_excitation": 35,
+                "insufficient_information": 39,
+                "physical_degradation": 10,
+                "sensor_abnormality": 14
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.14925373134328357,
+              "missed": 0.9827586206896551,
+              "diagnostic_coverage": 0.8186666666666667,
+              "insufficient_excitation": 0.16266666666666665,
+              "event_miss": 0.6666666666666666,
+              "mean_detection_latency_samples": 55.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 2,
+                "healthy_or_ambiguous": 213,
+                "insufficient_excitation": 61,
+                "insufficient_information": 68,
+                "physical_degradation": 11,
+                "sensor_abnormality": 20
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.12121212121212122,
+              "missed": null,
+              "diagnostic_coverage": 0.8326745718050066,
+              "insufficient_excitation": 0.1673254281949934,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 413,
+                "insufficient_excitation": 127,
+                "insufficient_information": 127,
+                "physical_degradation": 7,
+                "sensor_abnormality": 85
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.28,
+              "missed": null,
+              "diagnostic_coverage": 0.812,
+              "insufficient_excitation": 0.14,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy_or_ambiguous": 98,
+                "insufficient_excitation": 35,
+                "insufficient_information": 47,
+                "physical_degradation": 23,
+                "sensor_abnormality": 46
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.1323529411764706,
+              "missed": 0.35964912280701755,
+              "diagnostic_coverage": 0.844,
+              "insufficient_excitation": 0.108,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 4.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 93,
+                "insufficient_excitation": 27,
+                "insufficient_information": 39,
+                "physical_degradation": 10,
+                "sensor_abnormality": 81
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.030612244897959183,
+              "missed": 0.4144736842105263,
+              "diagnostic_coverage": 0.84,
+              "insufficient_excitation": 0.092,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 9.5,
+              "normal_episode_alarm_rate": 0.5,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 95,
+                "insufficient_excitation": 23,
+                "insufficient_information": 40,
+                "physical_degradation": 3,
+                "sensor_abnormality": 89
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.030303030303030304,
+              "missed": 0.9047619047619048,
+              "diagnostic_coverage": 0.824,
+              "insufficient_excitation": 0.2,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 36.0,
+              "normal_episode_alarm_rate": 0.3333333333333333,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 209,
+                "insufficient_excitation": 75,
+                "insufficient_information": 66,
+                "physical_degradation": 1,
+                "sensor_abnormality": 24
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.06363636363636363,
+              "missed": 0.4642857142857143,
+              "diagnostic_coverage": 0.848,
+              "insufficient_excitation": 0.104,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 13.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 104,
+                "insufficient_excitation": 26,
+                "insufficient_information": 38,
+                "physical_degradation": 1,
+                "sensor_abnormality": 81
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 3.830343487144783e-07,
+              "entity-b": 5.31754795774636e-07,
+              "global": 3.8759563117662933e-07
+            },
+            "physical": 1.0739346239832082,
+            "sensor": 0.9047888881382644,
+            "overall": 1.0471532595015642
+          }
+        },
+        "P8_3_profile_optimized": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.08196721311475409,
+              "missed": null,
+              "diagnostic_coverage": 0.7759562841530054,
+              "insufficient_excitation": 0.21311475409836064,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 88,
+                "insufficient_excitation": 39,
+                "insufficient_information": 41,
+                "physical_degradation": 1,
+                "sensor_abnormality": 14
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.20398009950248755,
+              "missed": 0.8850574712643678,
+              "diagnostic_coverage": 0.8186666666666667,
+              "insufficient_excitation": 0.17333333333333334,
+              "event_miss": 0.3333333333333333,
+              "mean_detection_latency_samples": 3.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy_or_ambiguous": 181,
+                "insufficient_excitation": 65,
+                "insufficient_information": 68,
+                "physical_degradation": 39,
+                "sensor_abnormality": 19
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.24242424242424243,
+              "missed": null,
+              "diagnostic_coverage": 0.8379446640316206,
+              "insufficient_excitation": 0.15151515151515152,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 15,
+                "healthy_or_ambiguous": 337,
+                "insufficient_excitation": 115,
+                "insufficient_information": 123,
+                "physical_degradation": 99,
+                "sensor_abnormality": 70
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.24,
+              "missed": null,
+              "diagnostic_coverage": 0.812,
+              "insufficient_excitation": 0.168,
+              "event_miss": null,
+              "mean_detection_latency_samples": null,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 101,
+                "insufficient_excitation": 42,
+                "insufficient_information": 47,
+                "physical_degradation": 13,
+                "sensor_abnormality": 47
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.11764705882352941,
+              "missed": 0.35964912280701755,
+              "diagnostic_coverage": 0.844,
+              "insufficient_excitation": 0.108,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 4.5,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 13,
+                "healthy_or_ambiguous": 95,
+                "insufficient_excitation": 27,
+                "insufficient_information": 39,
+                "physical_degradation": 8,
+                "sensor_abnormality": 68
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.0,
+              "missed": 0.4144736842105263,
+              "diagnostic_coverage": 0.828,
+              "insufficient_excitation": 0.148,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 9.5,
+              "normal_episode_alarm_rate": 0.0,
+              "diagnosis_counts": {
+                "combined_disturbance": 3,
+                "healthy_or_ambiguous": 81,
+                "insufficient_excitation": 37,
+                "insufficient_information": 43,
+                "sensor_abnormality": 86
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.06060606060606061,
+              "missed": 0.8428571428571429,
+              "diagnostic_coverage": 0.8266666666666667,
+              "insufficient_excitation": 0.19733333333333333,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 17.333333333333332,
+              "normal_episode_alarm_rate": 0.6666666666666666,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 193,
+                "insufficient_excitation": 74,
+                "insufficient_information": 65,
+                "physical_degradation": 19,
+                "sensor_abnormality": 24
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.14545454545454545,
+              "missed": 0.4642857142857143,
+              "diagnostic_coverage": 0.848,
+              "insufficient_excitation": 0.128,
+              "event_miss": 0.0,
+              "mean_detection_latency_samples": 13.0,
+              "normal_episode_alarm_rate": 1.0,
+              "diagnosis_counts": {
+                "healthy_or_ambiguous": 89,
+                "insufficient_excitation": 32,
+                "insufficient_information": 38,
+                "physical_degradation": 10,
+                "sensor_abnormality": 81
+              }
+            }
+          },
+          "thresholds": {
+            "information": {
+              "entity-a": 1.7024647478580549e-06,
+              "entity-b": 4.6761791545196775e-08,
+              "global": 9.081168896862839e-08
+            },
+            "physical": 1.046509325901897,
+            "sensor": 0.9047888881382646,
+            "overall": 1.047153259501564
+          }
+        },
+        "P8_2_D_optimized": {
+          "metrics": {
+            "novel": {
+              "count": 183,
+              "false_alarm": 0.10382513661202186,
+              "missed": null,
+              "normal_abstention": 0.20765027322404372,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.7923497267759563,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "healthy": 96,
+                "insufficient_evidence": 38,
+                "physical_or_context_deviation": 32,
+                "sensor_abnormality": 16
+              }
+            },
+            "deviation": {
+              "count": 375,
+              "false_alarm": 0.14925373134328357,
+              "missed": 0.9195402298850575,
+              "normal_abstention": 0.1691542288557214,
+              "fault_abstention": 0.19540229885057472,
+              "diagnostic_coverage": 0.8186666666666667,
+              "diagnosis_counts": {
+                "combined_disturbance": 17,
+                "healthy": 197,
+                "insufficient_evidence": 68,
+                "physical_or_context_deviation": 74,
+                "sensor_abnormality": 19
+              }
+            },
+            "extended_normal": {
+              "count": 759,
+              "false_alarm": 0.1844532279314888,
+              "missed": null,
+              "normal_abstention": 0.16205533596837945,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.8379446640316206,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 5,
+                "combined_disturbance": 23,
+                "healthy": 397,
+                "insufficient_evidence": 123,
+                "physical_or_context_deviation": 99,
+                "sensor_abnormality": 112
+              }
+            },
+            "legitimate_transition": {
+              "count": 250,
+              "false_alarm": 0.272,
+              "missed": null,
+              "normal_abstention": 0.188,
+              "fault_abstention": null,
+              "diagnostic_coverage": 0.812,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 9,
+                "healthy": 118,
+                "insufficient_evidence": 47,
+                "physical_or_context_deviation": 17,
+                "sensor_abnormality": 58
+              }
+            },
+            "sensor_bias": {
+              "count": 250,
+              "false_alarm": 0.0661764705882353,
+              "missed": 0.3508771929824561,
+              "normal_abstention": 0.17647058823529413,
+              "fault_abstention": 0.13157894736842105,
+              "diagnostic_coverage": 0.844,
+              "diagnosis_counts": {
+                "healthy": 128,
+                "insufficient_evidence": 39,
+                "sensor_abnormality": 83
+              }
+            },
+            "sensor_drift": {
+              "count": 250,
+              "false_alarm": 0.01020408163265306,
+              "missed": 0.4144736842105263,
+              "normal_abstention": 0.14285714285714285,
+              "fault_abstention": 0.1513157894736842,
+              "diagnostic_coverage": 0.852,
+              "diagnosis_counts": {
+                "combined_disturbance": 1,
+                "healthy": 119,
+                "insufficient_evidence": 37,
+                "physical_or_context_deviation": 4,
+                "sensor_abnormality": 89
+              }
+            },
+            "gradual_deviation": {
+              "count": 375,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.8047619047619048,
+              "normal_abstention": 0.19393939393939394,
+              "fault_abstention": 0.14285714285714285,
+              "diagnostic_coverage": 0.8346666666666667,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 1,
+                "combined_disturbance": 9,
+                "healthy": 208,
+                "insufficient_evidence": 62,
+                "physical_or_context_deviation": 46,
+                "sensor_abnormality": 49
+              }
+            },
+            "combined_disturbance": {
+              "count": 250,
+              "false_alarm": 0.10909090909090909,
+              "missed": 0.44285714285714284,
+              "normal_abstention": 0.17272727272727273,
+              "fault_abstention": 0.12857142857142856,
+              "diagnostic_coverage": 0.852,
+              "diagnosis_counts": {
+                "ambiguous_deviation": 2,
+                "combined_disturbance": 11,
+                "healthy": 113,
+                "insufficient_evidence": 37,
+                "physical_or_context_deviation": 10,
+                "sensor_abnormality": 77
+              }
+            }
+          }
+        }
+      },
+      "identification": {
+        "passive": {
+          "normalized_parameter_rmse": 3.8681294097772927,
+          "parameters_at_optimization_boundaries": 3,
+          "mean_jacobian_condition_number": 396.5662529329834,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.3915431006006544,
+                "spring": 3.385139462293033,
+                "damping": 1.9999999899802305,
+                "gain": 3.8212244750405797
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.020826054723638,
+              "jacobian_singular_values": [
+                0.06952640957676318,
+                0.053916029133634844,
+                0.019266880740296453,
+                0.0002033850520159724
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 341.8462118410898
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 4.9999999999999645,
+                "spring": 2.204427964823012,
+                "damping": 1.159252838798336,
+                "gain": 2.895256592747788
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.021209179375719932,
+              "jacobian_singular_values": [
+                0.07301750367371056,
+                0.0517459709830726,
+                0.037415730149027895,
+                0.0003244047815461491
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 225.08146558660772
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 3.2056179264518194,
+                "spring": 4.999991774618821,
+                "damping": 0.8858322553544961,
+                "gain": -2.3160804916753914
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.016225219816776163,
+              "jacobian_singular_values": [
+                0.028893973318418836,
+                0.028300515363957435,
+                0.00921614777422353,
+                4.639581731187397e-05
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 622.7710813712526
+            }
+          }
+        },
+        "multisine": {
+          "normalized_parameter_rmse": 3.65162198974119,
+          "parameters_at_optimization_boundaries": 3,
+          "mean_jacobian_condition_number": 543.659152317411,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.999993443558283,
+                "spring": 3.7013571817936897,
+                "damping": 1.8695328530951825,
+                "gain": 3.180806270062956
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.020950824148606086,
+              "jacobian_singular_values": [
+                0.048788506604012516,
+                0.03046079130933133,
+                0.024380142081098215,
+                0.00010583347587688106
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 460.99314229053107
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 0.10000000000014311,
+                "spring": 0.2786399537537955,
+                "damping": 0.18580265699829016,
+                "gain": 0.4494861497344013
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.021162819042454317,
+              "jacobian_singular_values": [
+                0.41143927125411184,
+                0.2612864575112251,
+                0.21017899513236288,
+                0.009516816865311225
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 43.232866312034126
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 3.8779660615315406,
+                "spring": 4.999998151077287,
+                "damping": 1.3480451507303195,
+                "gain": -1.6464167518746624
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.016360785107659818,
+              "jacobian_singular_values": [
+                0.028645448226000406,
+                0.015753972328206415,
+                0.009465316718560421,
+                2.5423040962544904e-05
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 1126.751448349668
+            }
+          }
+        },
+        "optimized": {
+          "normalized_parameter_rmse": 4.24771156927569,
+          "parameters_at_optimization_boundaries": 2,
+          "mean_jacobian_condition_number": 388.53204241784283,
+          "per_entity": {
+            "entity-a": {
+              "parameters": {
+                "mass": 4.9996936749272205,
+                "spring": 3.902114795219141,
+                "damping": 1.78033003726606,
+                "gain": 3.646343579422028
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.020936796247679666,
+              "jacobian_singular_values": [
+                0.06225844950053117,
+                0.05122323652901943,
+                0.025807475363221775,
+                0.00017903780150594026
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 347.73913093691283
+            },
+            "entity-b": {
+              "parameters": {
+                "mass": 4.999996663876975,
+                "spring": 1.8693268627007906,
+                "damping": 1.0725552171966641,
+                "gain": 3.2703913627470094
+              },
+              "selected_delay_from_normal_fit": 2,
+              "normal_fit_rmse": 0.02125064417280018,
+              "jacobian_singular_values": [
+                0.0747301218929253,
+                0.05204434838646504,
+                0.03374790125953384,
+                0.0003026497526212396
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 246.9194877765145
+            },
+            "entity-c": {
+              "parameters": {
+                "mass": 0.7809007987656248,
+                "spring": 1.7103958220131397,
+                "damping": 1.9999999999954545,
+                "gain": -0.3789925220744337
+              },
+              "selected_delay_from_normal_fit": 1,
+              "normal_fit_rmse": 0.016021164006662682,
+              "jacobian_singular_values": [
+                0.10113528264433673,
+                0.038801918764868146,
+                0.017425981483377012,
+                0.00017713897078323285
+              ],
+              "jacobian_rank": 4,
+              "jacobian_condition_number": 570.9375085401011
+            }
+          }
+        }
+      },
+      "information": {
+        "passive": {
+          "entity-a": {
+            "samples": 188,
+            "fault_information_per_sample": 3.960544078978088e-06,
+            "fault_direction_rms": 0.18297397202859986,
+            "singular_values": [
+              2.5869421563457626,
+              1.0489424847035747,
+              0.4687312283004187,
+              0.004041458841730141
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.004041458841730141,
+            "condition_number": 640.1010767780818
+          },
+          "entity-b": {
+            "samples": 172,
+            "fault_information_per_sample": 1.3424873182600925e-06,
+            "fault_direction_rms": 0.0758192403000395,
+            "singular_values": [
+              1.038892154526108,
+              0.6772244594642317,
+              0.3559278554733635,
+              0.0023398899308190906
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.0023398899308190906,
+            "condition_number": 443.9918907478005
+          },
+          "entity-c": {
+            "samples": 81,
+            "fault_information_per_sample": 3.941503858999817e-06,
+            "fault_direction_rms": 0.23092984639247133,
+            "singular_values": [
+              2.135340654911605,
+              0.540973582842623,
+              0.1740643810795966,
+              0.0037595438535853293
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.0037595438535853293,
+            "condition_number": 567.9786532813588
+          }
+        },
+        "multisine": {
+          "entity-a": {
+            "samples": 188,
+            "fault_information_per_sample": 1.5878634085076647e-06,
+            "fault_direction_rms": 0.13633637916788896,
+            "singular_values": [
+              2.009579216329299,
+              0.7894851419461453,
+              0.4735140993315456,
+              0.002499233614100321
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.002499233614100321,
+            "condition_number": 804.0781802035386
+          },
+          "entity-b": {
+            "samples": 172,
+            "fault_information_per_sample": 9.80739205897923e-05,
+            "fault_direction_rms": 0.08217104744964467,
+            "singular_values": [
+              5.054031907414561,
+              3.175182809616988,
+              1.5474295653143375,
+              0.09553782715176945
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.09553782715176945,
+            "condition_number": 52.900846273024705
+          },
+          "entity-c": {
+            "samples": 81,
+            "fault_information_per_sample": 2.0038442520528055e-06,
+            "fault_direction_rms": 0.15846298531001113,
+            "singular_values": [
+              1.4555549086532928,
+              0.3960168194822107,
+              0.343460602436365,
+              0.002454984996044643
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.002454984996044643,
+            "condition_number": 592.8976800259126
+          }
+        },
+        "optimized": {
+          "entity-a": {
+            "samples": 188,
+            "fault_information_per_sample": 3.0938438281998986e-06,
+            "fault_direction_rms": 0.1881331677428932,
+            "singular_values": [
+              2.644942713331694,
+              0.7879862944340763,
+              0.4294071909646492,
+              0.0033937903997028787
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.0033937903997028787,
+            "condition_number": 779.3476914671144
+          },
+          "entity-b": {
+            "samples": 172,
+            "fault_information_per_sample": 5.142174226556955e-06,
+            "fault_direction_rms": 0.11321895449885112,
+            "singular_values": [
+              1.5391373731559415,
+              0.6242165027376091,
+              0.5095287978884041,
+              0.004454050251148139
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.004454050251148139,
+            "condition_number": 345.5590499364464
+          },
+          "entity-c": {
+            "samples": 81,
+            "fault_information_per_sample": 2.2401547223528638e-05,
+            "fault_direction_rms": 0.2825633025006703,
+            "singular_values": [
+              3.51546934705634,
+              1.822855627994991,
+              1.327659840293667,
+              0.015242126244788958
+            ],
+            "rank": 4,
+            "minimum_singular_value": 0.015242126244788958,
+            "condition_number": 230.6416631510465
+          }
+        }
+      },
+      "excitation": {
+        "passive": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 0.0,
+          "maximum_absolute_drive": 1.0447842633278706,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        },
+        "multisine": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 2.220446049250313e-16,
+          "maximum_absolute_drive": 1.0138296332463144,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        },
+        "optimized": {
+          "episodes": 31,
+          "mean_energy_ratio_to_paired_passive": 1.0,
+          "maximum_energy_ratio_error": 2.220446049250313e-16,
+          "maximum_absolute_drive": 1.035472178646685,
+          "duration_samples": [
+            64,
+            128,
+            256
+          ]
+        }
+      }
+    }
+  ],
+  "aggregates": {
+    "P8_3_profile_passive": {
+      "novel": {
+        "false_alarm": {
+          "mean": 0.11657559198542805,
+          "std": 0.0829329867965917
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8123861566484517,
+          "std": 0.024640709031819124
+        },
+        "insufficient_excitation": {
+          "mean": 0.1948998178506375,
+          "std": 0.008347132413398609
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.7777777777777777,
+          "std": 0.3849001794597505
+        }
+      },
+      "deviation": {
+        "false_alarm": {
+          "mean": 0.14593698175787728,
+          "std": 0.04983409353670554
+        },
+        "missed": {
+          "mean": 0.8563218390804597,
+          "std": 0.1662698407067751
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8204444444444444,
+          "std": 0.005551109331909707
+        },
+        "insufficient_excitation": {
+          "mean": 0.15555555555555556,
+          "std": 0.01607390339557789
+        },
+        "event_miss": {
+          "mean": 0.2222222222222222,
+          "std": 0.19245008972987526
+        },
+        "mean_detection_latency_samples": {
+          "mean": 23.5,
+          "std": 22.15287791687572
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "extended_normal": {
+        "false_alarm": {
+          "mean": 0.09881422924901186,
+          "std": 0.04109742809086225
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8247694334650856,
+          "std": 0.012075298273928472
+        },
+        "insufficient_excitation": {
+          "mean": 0.15898111550285463,
+          "std": 0.0033156936474619
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "legitimate_transition": {
+        "false_alarm": {
+          "mean": 0.16133333333333333,
+          "std": 0.07508217720160579
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8026666666666668,
+          "std": 0.01973153144926497
+        },
+        "insufficient_excitation": {
+          "mean": 0.16666666666666666,
+          "std": 0.020132891827388668
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "sensor_bias": {
+        "false_alarm": {
+          "mean": 0.1176470588235294,
+          "std": 0.05147058823529412
+        },
+        "missed": {
+          "mean": 0.40058479532163743,
+          "std": 0.04831202234461494
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8306666666666667,
+          "std": 0.016653327995729016
+        },
+        "insufficient_excitation": {
+          "mean": 0.12,
+          "std": 0.04176122603564221
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 3.5,
+          "std": 2.598076211353316
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "sensor_drift": {
+        "false_alarm": {
+          "mean": 0.06462585034013606,
+          "std": 0.038632029563267174
+        },
+        "missed": {
+          "mean": 0.3201754385964912,
+          "std": 0.08484886895681187
+        },
+        "diagnostic_coverage": {
+          "mean": 0.828,
+          "std": 0.018330302779823317
+        },
+        "insufficient_excitation": {
+          "mean": 0.10266666666666667,
+          "std": 0.012858201014657277
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 4.833333333333333,
+          "std": 4.072263907623539
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.5,
+          "std": 0.0
+        }
+      },
+      "gradual_deviation": {
+        "false_alarm": {
+          "mean": 0.10101010101010101,
+          "std": 0.04628864338339233
+        },
+        "missed": {
+          "mean": 0.7968253968253968,
+          "std": 0.048171399699979384
+        },
+        "diagnostic_coverage": {
+          "mean": 0.848,
+          "std": 0.018666666666666647
+        },
+        "insufficient_excitation": {
+          "mean": 0.15022222222222223,
+          "std": 0.025345026541125783
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 17.777777777777775,
+          "std": 11.908602555078192
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.6666666666666666,
+          "std": 0.33333333333333337
+        }
+      },
+      "combined_disturbance": {
+        "false_alarm": {
+          "mean": 0.11515151515151516,
+          "std": 0.0814807858166591
+        },
+        "missed": {
+          "mean": 0.4357142857142857,
+          "std": 0.007142857142857145
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8053333333333333,
+          "std": 0.044241760061432135
+        },
+        "insufficient_excitation": {
+          "mean": 0.10933333333333332,
+          "std": 0.018475208614068026
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 4.5,
+          "std": 4.769696007084728
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.8333333333333334,
+          "std": 0.28867513459481287
+        }
+      }
+    },
+    "P8_2_D_passive": {
+      "novel": {
+        "false_alarm": {
+          "mean": 0.09289617486338797,
+          "std": 0.02891531487502285
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8160291438979964,
+          "std": 0.022084436526379154
+        }
+      },
+      "deviation": {
+        "false_alarm": {
+          "mean": 0.15422885572139303,
+          "std": 0.06351813599404829
+        },
+        "missed": {
+          "mean": 0.7911877394636014,
+          "std": 0.1826766726320516
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8213333333333334,
+          "std": 0.007055336829505574
+        }
+      },
+      "extended_normal": {
+        "false_alarm": {
+          "mean": 0.1453667105841019,
+          "std": 0.049583931884744054
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8247694334650856,
+          "std": 0.012075298273928472
+        }
+      },
+      "legitimate_transition": {
+        "false_alarm": {
+          "mean": 0.19066666666666668,
+          "std": 0.07508217720160582
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8066666666666666,
+          "std": 0.016653327995729078
+        }
+      },
+      "sensor_bias": {
+        "false_alarm": {
+          "mean": 0.1323529411764706,
+          "std": 0.09035445387826845
+        },
+        "missed": {
+          "mean": 0.4064327485380117,
+          "std": 0.04831202234461494
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8333333333333334,
+          "std": 0.012220201853215524
+        }
+      },
+      "sensor_drift": {
+        "false_alarm": {
+          "mean": 0.03401360544217687,
+          "std": 0.041239304942116126
+        },
+        "missed": {
+          "mean": 0.3530701754385965,
+          "std": 0.05358241983715183
+        },
+        "diagnostic_coverage": {
+          "mean": 0.832,
+          "std": 0.019999999999999962
+        }
+      },
+      "gradual_deviation": {
+        "false_alarm": {
+          "mean": 0.07272727272727272,
+          "std": 0.06298366572977736
+        },
+        "missed": {
+          "mean": 0.7904761904761904,
+          "std": 0.07014723744122014
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8506666666666667,
+          "std": 0.014110673659011128
+        }
+      },
+      "combined_disturbance": {
+        "false_alarm": {
+          "mean": 0.0909090909090909,
+          "std": 0.04810456929208346
+        },
+        "missed": {
+          "mean": 0.4261904761904762,
+          "std": 0.014869042853329498
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8066666666666666,
+          "std": 0.04239496825489236
+        }
+      }
+    },
+    "P8_3_profile_multisine": {
+      "novel": {
+        "false_alarm": {
+          "mean": 0.11111111111111112,
+          "std": 0.07578376707728496
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8069216757741348,
+          "std": 0.02582412910520554
+        },
+        "insufficient_excitation": {
+          "mean": 0.22768670309653916,
+          "std": 0.06309839007536894
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.7777777777777777,
+          "std": 0.3849001794597505
+        }
+      },
+      "deviation": {
+        "false_alarm": {
+          "mean": 0.15257048092868988,
+          "std": 0.029988625738018446
+        },
+        "missed": {
+          "mean": 0.8563218390804598,
+          "std": 0.16726014035465803
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8195555555555556,
+          "std": 0.004073400617738524
+        },
+        "insufficient_excitation": {
+          "mean": 0.16355555555555554,
+          "std": 0.03867432874276816
+        },
+        "event_miss": {
+          "mean": 0.3333333333333333,
+          "std": 0.3333333333333333
+        },
+        "mean_detection_latency_samples": {
+          "mean": 27.166666666666668,
+          "std": 27.506059938372367
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "extended_normal": {
+        "false_alarm": {
+          "mean": 0.09398331137461573,
+          "std": 0.029144769473934233
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8230127360562142,
+          "std": 0.009253977824200931
+        },
+        "insufficient_excitation": {
+          "mean": 0.15898111550285463,
+          "std": 0.007491753231985943
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "legitimate_transition": {
+        "false_alarm": {
+          "mean": 0.19333333333333336,
+          "std": 0.09246260505379099
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8000000000000002,
+          "std": 0.024331050121192865
+        },
+        "insufficient_excitation": {
+          "mean": 0.16933333333333334,
+          "std": 0.026633312473917564
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "sensor_bias": {
+        "false_alarm": {
+          "mean": 0.12990196078431374,
+          "std": 0.055187893378420116
+        },
+        "missed": {
+          "mean": 0.4152046783625731,
+          "std": 0.048312022344614916
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8253333333333334,
+          "std": 0.025716402029314505
+        },
+        "insufficient_excitation": {
+          "mean": 0.12,
+          "std": 0.03555277766926236
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 4.833333333333333,
+          "std": 0.28867513459481287
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "sensor_drift": {
+        "false_alarm": {
+          "mean": 0.05102040816326531,
+          "std": 0.01767398783233548
+        },
+        "missed": {
+          "mean": 0.3574561403508772,
+          "std": 0.04981498548947609
+        },
+        "diagnostic_coverage": {
+          "mean": 0.824,
+          "std": 0.02116601048851668
+        },
+        "insufficient_excitation": {
+          "mean": 0.10933333333333332,
+          "std": 0.01514375558880073
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 6.5,
+          "std": 2.6457513110645907
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.5,
+          "std": 0.0
+        }
+      },
+      "gradual_deviation": {
+        "false_alarm": {
+          "mean": 0.07272727272727272,
+          "std": 0.03974205166243636
+        },
+        "missed": {
+          "mean": 0.8444444444444444,
+          "std": 0.06196578189188297
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8462222222222221,
+          "std": 0.019656306122218668
+        },
+        "insufficient_excitation": {
+          "mean": 0.15911111111111112,
+          "std": 0.03783786071785381
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 22.222222222222218,
+          "std": 12.04774452535196
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.7777777777777778,
+          "std": 0.3849001794597505
+        }
+      },
+      "combined_disturbance": {
+        "false_alarm": {
+          "mean": 0.051515151515151514,
+          "std": 0.029223184124221074
+        },
+        "missed": {
+          "mean": 0.44523809523809527,
+          "std": 0.017975796274454187
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8039999999999999,
+          "std": 0.042142615011410936
+        },
+        "insufficient_excitation": {
+          "mean": 0.112,
+          "std": 0.0249799919935936
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 8.0,
+          "std": 7.0
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.8333333333333334,
+          "std": 0.28867513459481287
+        }
+      }
+    },
+    "P8_3_profile_optimized": {
+      "novel": {
+        "false_alarm": {
+          "mean": 0.11657559198542804,
+          "std": 0.11069227398352273
+        },
+        "diagnostic_coverage": {
+          "mean": 0.7996357012750455,
+          "std": 0.03201893594034056
+        },
+        "insufficient_excitation": {
+          "mean": 0.22768670309653916,
+          "std": 0.045500896163194145
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.7777777777777777,
+          "std": 0.3849001794597505
+        }
+      },
+      "deviation": {
+        "false_alarm": {
+          "mean": 0.18076285240464343,
+          "std": 0.04459147482503732
+        },
+        "missed": {
+          "mean": 0.7164750957854406,
+          "std": 0.17567164708800004
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8204444444444444,
+          "std": 0.005551109331909707
+        },
+        "insufficient_excitation": {
+          "mean": 0.15733333333333333,
+          "std": 0.032441400161590514
+        },
+        "event_miss": {
+          "mean": 0.1111111111111111,
+          "std": 0.19245008972987526
+        },
+        "mean_detection_latency_samples": {
+          "mean": 3.2222222222222228,
+          "std": 3.3388842669592713
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "extended_normal": {
+        "false_alarm": {
+          "mean": 0.17830478700043917,
+          "std": 0.05591846830881689
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8247694334650856,
+          "std": 0.012075298273928472
+        },
+        "insufficient_excitation": {
+          "mean": 0.15195432586736934,
+          "std": 0.004626988912100453
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "legitimate_transition": {
+        "false_alarm": {
+          "mean": 0.19999999999999998,
+          "std": 0.03666060555964671
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8026666666666668,
+          "std": 0.01973153144926497
+        },
+        "insufficient_excitation": {
+          "mean": 0.17200000000000001,
+          "std": 0.00399999999999999
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "sensor_bias": {
+        "false_alarm": {
+          "mean": 0.125,
+          "std": 0.0628235569508642
+        },
+        "missed": {
+          "mean": 0.41228070175438597,
+          "std": 0.04558028440970728
+        },
+        "diagnostic_coverage": {
+          "mean": 0.832,
+          "std": 0.01442220510185597
+        },
+        "insufficient_excitation": {
+          "mean": 0.11066666666666668,
+          "std": 0.02013289182738867
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 4.833333333333333,
+          "std": 0.28867513459481287
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        }
+      },
+      "sensor_drift": {
+        "false_alarm": {
+          "mean": 0.034013605442176874,
+          "std": 0.05033553941139028
+        },
+        "missed": {
+          "mean": 0.3574561403508772,
+          "std": 0.04981498548947609
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8213333333333334,
+          "std": 0.015143755588800678
+        },
+        "insufficient_excitation": {
+          "mean": 0.12666666666666668,
+          "std": 0.02722743714221618
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 6.5,
+          "std": 2.6457513110645907
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.5,
+          "std": 0.5
+        }
+      },
+      "gradual_deviation": {
+        "false_alarm": {
+          "mean": 0.06060606060606061,
+          "std": 0.04848484848484848
+        },
+        "missed": {
+          "mean": 0.8365079365079365,
+          "std": 0.08589047148234082
+        },
+        "diagnostic_coverage": {
+          "mean": 0.847111111111111,
+          "std": 0.01815162476147745
+        },
+        "insufficient_excitation": {
+          "mean": 0.15822222222222224,
+          "std": 0.036401058185676925
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 19.555555555555557,
+          "std": 7.259731655075393
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.6666666666666666,
+          "std": 0.33333333333333337
+        }
+      },
+      "combined_disturbance": {
+        "false_alarm": {
+          "mean": 0.09696969696969697,
+          "std": 0.06188053895958223
+        },
+        "missed": {
+          "mean": 0.4357142857142857,
+          "std": 0.02575393768188564
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8039999999999999,
+          "std": 0.042142615011410936
+        },
+        "insufficient_excitation": {
+          "mean": 0.11866666666666666,
+          "std": 0.031069813860616108
+        },
+        "event_miss": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "mean_detection_latency_samples": {
+          "mean": 5.333333333333333,
+          "std": 6.8068592855540455
+        },
+        "normal_episode_alarm_rate": {
+          "mean": 0.8333333333333334,
+          "std": 0.28867513459481287
+        }
+      }
+    },
+    "P8_2_D_optimized": {
+      "novel": {
+        "false_alarm": {
+          "mean": 0.09289617486338797,
+          "std": 0.02891531487502285
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8160291438979964,
+          "std": 0.022084436526379154
+        }
+      },
+      "deviation": {
+        "false_alarm": {
+          "mean": 0.15754560530679934,
+          "std": 0.0626022755826762
+        },
+        "missed": {
+          "mean": 0.7854406130268199,
+          "std": 0.17595344832498136
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8213333333333334,
+          "std": 0.007055336829505574
+        }
+      },
+      "extended_normal": {
+        "false_alarm": {
+          "mean": 0.15063680281071587,
+          "std": 0.0529692335428185
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8247694334650856,
+          "std": 0.012075298273928472
+        }
+      },
+      "legitimate_transition": {
+        "false_alarm": {
+          "mean": 0.19066666666666668,
+          "std": 0.07508217720160582
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8066666666666666,
+          "std": 0.016653327995729078
+        }
+      },
+      "sensor_bias": {
+        "false_alarm": {
+          "mean": 0.1323529411764706,
+          "std": 0.09035445387826845
+        },
+        "missed": {
+          "mean": 0.4064327485380117,
+          "std": 0.04831202234461494
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8333333333333334,
+          "std": 0.012220201853215524
+        }
+      },
+      "sensor_drift": {
+        "false_alarm": {
+          "mean": 0.03401360544217687,
+          "std": 0.041239304942116126
+        },
+        "missed": {
+          "mean": 0.3530701754385965,
+          "std": 0.05358241983715183
+        },
+        "diagnostic_coverage": {
+          "mean": 0.832,
+          "std": 0.019999999999999962
+        }
+      },
+      "gradual_deviation": {
+        "false_alarm": {
+          "mean": 0.10707070707070708,
+          "std": 0.10607503509353597
+        },
+        "missed": {
+          "mean": 0.7730158730158729,
+          "std": 0.09912695235553014
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8506666666666667,
+          "std": 0.014110673659011128
+        }
+      },
+      "combined_disturbance": {
+        "false_alarm": {
+          "mean": 0.0909090909090909,
+          "std": 0.04810456929208346
+        },
+        "missed": {
+          "mean": 0.4261904761904762,
+          "std": 0.014869042853329498
+        },
+        "diagnostic_coverage": {
+          "mean": 0.8066666666666666,
+          "std": 0.04239496825489236
+        }
+      }
+    }
+  }
+}
