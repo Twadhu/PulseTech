@@ -1,0 +1,74 @@
+{
+  "schema": "machinepulse.p7-real-validation",
+  "version": 1,
+  "fault_labels_used_for_normal_training": false,
+  "passive_data_causal_evidence": false,
+  "datasets": {
+    "paderborn": {
+      "source_contexts": [
+        "N09_M07_F10",
+        "N15_M01_F10",
+        "N15_M07_F04"
+      ],
+      "source_normal_recordings": 60,
+      "target_recordings": 80,
+      "target_normal_recordings": 20,
+      "target_fault_recordings": 60,
+      "feature_dimensions": 6,
+      "normalization": "source training windows only",
+      "calibration": {
+        "transitions": 1444,
+        "normal_transitions": 1444,
+        "fault_transitions": 0,
+        "rmse_all": 0.8257436675186745,
+        "normal_rmse": 0.8257436675186745,
+        "false_alarm_rate": 0.0,
+        "missed_fault_rate": 1.0,
+        "balanced_accuracy": 0.5,
+        "surprise_mean": 0.9877757456746519,
+        "learning_updates": 0,
+        "eligible_learning_observations": 0,
+        "update_frequency": 0.0
+      },
+      "threshold_normal_surprise_p95": 1.7236352674965867,
+      "p7_direct_shared_transfer": {
+        "transitions": 4885,
+        "normal_transitions": 1220,
+        "fault_transitions": 3665,
+        "rmse_all": 2.7198971311782096,
+        "normal_rmse": 0.783511261488605,
+        "false_alarm_rate": 0.02540983606557377,
+        "missed_fault_rate": 0.0024556616643929274,
+        "balanced_accuracy": 0.9860672511350166,
+        "surprise_mean": 3.4577774605599902,
+        "learning_updates": 0,
+        "eligible_learning_observations": 0,
+        "update_frequency": 0.0
+      },
+      "p7_normal_only_adaptation": {
+        "transitions": 4285,
+        "normal_transitions": 620,
+        "fault_transitions": 3665,
+        "rmse_all": 3.697710456435318,
+        "normal_rmse": 0.8220185167718345,
+        "false_alarm_rate": 0.03387096774193549,
+        "missed_fault_rate": 0.0,
+        "balanced_accuracy": 0.9830645161290322,
+        "surprise_mean": 4.789796210491622,
+        "learning_updates": 220,
+        "eligible_learning_observations": 620,
+        "update_frequency": 0.3548387096774194
+      },
+      "persistence": {
+        "threshold_normal_surprise_p95": 1.574700539995778,
+        "false_alarm_rate": 0.03934426229508197,
+        "missed_fault_rate": 0.8742155525238745,
+        "balanced_accuracy": 0.5432200925905217,
+        "normal_rmse": 1.2154613227058102
+      },
+      "transfer_contract": "Shared readout and source residual variance transfer to a zero residual adapter; target sessions reset transient state. Adaptation uses first-half normal target recordings only and never uses fault labels or fault sequences for learning.",
+      "action_effect_prediction": "not_evaluated_passive_recordings",
+      "recording_identity_note": "K001 occurs in source and target conditions: this is condition transfer, not independent-bearing validation."
+    }
+  }
+}

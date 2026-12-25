@@ -1,0 +1,170 @@
+{
+  "p6_commits": {
+    "NeuroCore": "6b56e271e8b8cfda954ad0be1a803051e2d5241d",
+    "PulseTech": "bf77ad77340c3478a7a1cbb0a349968af501f66e"
+  },
+  "paderborn_files_copied": 320,
+  "datasets": {
+    "cwru": {
+      "circuit": "Action-Conditioned Multi-Timescale P6",
+      "dataset": "CWRU 12 kHz DE12 first 4096-sample window",
+      "source_rpm": [
+        "1772",
+        "1797"
+      ],
+      "target_rpm": [
+        "1730",
+        "1750"
+      ],
+      "normal_surprise_threshold": 0.9165706920762465,
+      "source_normal_samples": 177,
+      "target_samples": 527,
+      "balanced_accuracy": 0.5129448424485993,
+      "normal_false_alarm_rate": 0.00847457627118644,
+      "missed_fault_rate": 0.9656357388316151,
+      "persistent_deviation_windows": 0
+    },
+    "paderborn": {
+      "dataset": "Paderborn held condition N15_M07_F10",
+      "held_condition": "N15_M07_F10",
+      "normal_surprise_threshold": 0.7955795693089399,
+      "source_normal_samples": 1864,
+      "target_samples": 2483,
+      "balanced_accuracy": 0.4991558880058179,
+      "normal_false_alarm_rate": 0.04838709677419355,
+      "missed_fault_rate": 0.9533011272141707,
+      "persistent_deviation_windows": 0
+    }
+  },
+  "diagnostics": {
+    "cwru": {
+      "source_recordings": 2,
+      "target_recordings": 12,
+      "recording_intersection": [],
+      "source_state_count": 2,
+      "state_count_after_target": 14,
+      "source_learning_updates": 175,
+      "target_learning_updates": 0,
+      "target_zero_surprises": 12,
+      "source_actions": [
+        [
+          0.886,
+          0.5
+        ],
+        [
+          0.8985,
+          0.5
+        ]
+      ],
+      "target_actions": [
+        [
+          0.865,
+          0.5
+        ],
+        [
+          0.875,
+          0.5
+        ]
+      ]
+    },
+    "paderborn": {
+      "source_recordings": 60,
+      "target_recordings": 80,
+      "recording_intersection": [],
+      "source_state_count": 60,
+      "state_count_after_target": 140,
+      "source_learning_updates": 1804,
+      "target_learning_updates": 0,
+      "target_zero_surprises": 80,
+      "source_actions": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "target_actions": [
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "source_codes": [
+        "K001"
+      ],
+      "target_codes": [
+        "K001",
+        "KA01",
+        "KI01",
+        "KI05"
+      ],
+      "same_bearing_across_source_and_target": "K001",
+      "window_samples": 4096,
+      "window_step_samples": 8192
+    },
+    "mechanism_probes": {
+      "same_entity_different_recording_contexts": {
+        "state_count": 2,
+        "transition_norms": {
+          "recording-a": 0.09567898981015632,
+          "recording-b": 0.0
+        },
+        "new_context_transition_is_zero": true
+      },
+      "medium_slow_prediction_sensitivity": {
+        "max_absolute_prediction_change": 0.0
+      },
+      "zero_prediction_surprise_by_observation_magnitude": {
+        "0.1": 5.0,
+        "1.0": 50.0
+      },
+      "constant_transition_learning": {
+        "initial_transition_norm": 0.0,
+        "final_transition_norm": 1.3428314685201805,
+        "prediction_errors": [
+          0.0,
+          0.65,
+          0.32254997501249383,
+          0.07472495002498758,
+          0.12134382496251872,
+          0.2837710374500251,
+          0.42433123431253117,
+          0.5506778710187876,
+          0.6677856936234814,
+          0.7788882870621596,
+          0.8860874815429276,
+          0.9907494667010539,
+          1.0937622657994632,
+          1.1957030939590565,
+          1.2969471410084195,
+          1.3977382803361325,
+          1.498235029644773,
+          1.5985404254410165,
+          1.698721441454202,
+          1.7988216106084
+        ],
+        "all_finite": true
+      },
+      "fully_unhealthy_learning_probe": {
+        "prediction_error": 0.0,
+        "learning_updates": 1,
+        "fast_state": [
+          1.9775,
+          2.6774999999999998
+        ],
+        "previous_observation": [
+          5.0,
+          7.0
+        ],
+        "transition_norm": 0.49648998419697904
+      }
+    }
+  }
+}

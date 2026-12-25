@@ -1,0 +1,73 @@
+{
+  "schema": "machinepulse.p7-real-validation",
+  "version": 1,
+  "fault_labels_used_for_normal_training": false,
+  "passive_data_causal_evidence": false,
+  "datasets": {
+    "cwru": {
+      "source_contexts": [
+        "1772",
+        "1797"
+      ],
+      "source_normal_recordings": 2,
+      "target_recordings": 28,
+      "target_normal_recordings": 2,
+      "target_fault_recordings": 26,
+      "feature_dimensions": 6,
+      "normalization": "source training windows only",
+      "calibration": {
+        "transitions": 70,
+        "normal_transitions": 70,
+        "fault_transitions": 0,
+        "rmse_all": 7.256058797000391,
+        "normal_rmse": 7.256058797000391,
+        "false_alarm_rate": 0.0,
+        "missed_fault_rate": 1.0,
+        "balanced_accuracy": 0.5,
+        "surprise_mean": 13.630529818432208,
+        "learning_updates": 0,
+        "eligible_learning_observations": 0,
+        "update_frequency": 0.0
+      },
+      "threshold_normal_surprise_p95": 35.46170759449488,
+      "p7_direct_shared_transfer": {
+        "transitions": 963,
+        "normal_transitions": 234,
+        "fault_transitions": 729,
+        "rmse_all": 262.7489721471322,
+        "normal_rmse": 5.6946802713452325,
+        "false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.1536351165980796,
+        "balanced_accuracy": 0.9231824417009602,
+        "surprise_mean": 222.01459539518189,
+        "learning_updates": 0,
+        "eligible_learning_observations": 0,
+        "update_frequency": 0.0
+      },
+      "p7_normal_only_adaptation": {
+        "transitions": 847,
+        "normal_transitions": 118,
+        "fault_transitions": 729,
+        "rmse_all": 287.73201521836586,
+        "normal_rmse": 1.2327622385621326,
+        "false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.2304526748971193,
+        "balanced_accuracy": 0.8847736625514404,
+        "surprise_mean": 159.71825823027194,
+        "learning_updates": 38,
+        "eligible_learning_observations": 118,
+        "update_frequency": 0.3220338983050847
+      },
+      "persistence": {
+        "threshold_normal_surprise_p95": 1.7119936845838957,
+        "false_alarm_rate": 0.0641025641025641,
+        "missed_fault_rate": 0.635116598079561,
+        "balanced_accuracy": 0.6503904189089375,
+        "normal_rmse": 1.10256359780765
+      },
+      "transfer_contract": "Shared readout and source residual variance transfer to a zero residual adapter; target sessions reset transient state. Adaptation uses first-half normal target recordings only and never uses fault labels or fault sequences for learning.",
+      "action_effect_prediction": "not_evaluated_passive_recordings",
+      "recording_identity_note": "Target RPM recordings are disjoint from source normal recordings."
+    }
+  }
+}
