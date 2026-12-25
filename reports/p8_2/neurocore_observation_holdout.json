@@ -1,0 +1,737 @@
+{
+  "schema": "machinepulse.p8-synthetic-benchmark",
+  "version": 1,
+  "configuration": {
+    "seeds": [
+      6001,
+      7007,
+      8009
+    ],
+    "length": 128,
+    "candidates": [
+      "p8_aux_conservative"
+    ],
+    "expanded": true,
+    "thresholds": "normal source calibration only; frozen p95",
+    "physical_prediction": "P7 with monitor-authorized normal-only adaptation",
+    "auxiliary_intervals": "coverage applies to auxiliary detection predictor",
+    "test_labels_used_for_training_calibration_or_thresholds": false,
+    "energy": "not_measured"
+  },
+  "results": [
+    {
+      "model": "p8_aux_conservative",
+      "seed": 6001,
+      "calibration_records": 240,
+      "threshold_normal_calibration_p95": 1.7139870583714083,
+      "summary": {
+        "false_alarm_rate": 0.0,
+        "missed_deviation_rate": 0.867816091954023,
+        "normal_count": 180,
+        "deviation_count": 174,
+        "auxiliary_interval_95_coverage": 1.0,
+        "calibration_coverage_error": 0.050000000000000044,
+        "balanced_accuracy": 0.5660919540229885,
+        "novel_physical_rmse": 0.0987723409965602,
+        "novel_auxiliary_rmse": 0.03193896050007075,
+        "unseen_rmse": 0.13828396944307025,
+        "retention_rmse": 0.17528510014391221,
+        "deviation_physical_rmse": 0.11457104609093961,
+        "update_frequency": 0.46774193548387094,
+        "updates": 58,
+        "eligible_learning_observations": 124,
+        "authorized_learning_observations": 121,
+        "quantile_updates": 0,
+        "unseen_entity_fallback_observations": 0,
+        "multi_step_rmse_by_horizon": [
+          0.10566783444137302,
+          0.11469042980250621,
+          0.14418910466868964,
+          0.15454088187607742,
+          0.17298197617274497,
+          0.18737405911042998,
+          0.20069800028473636,
+          0.21628221232189626
+        ],
+        "h8_rmse": 0.21628221232189626,
+        "matched_false_alarm_posthoc": [
+          {
+            "requested_false_alarm": 0.01,
+            "posthoc_threshold": 1.3120842854178842,
+            "observed_false_alarm": 0.011111111111111112,
+            "missed_deviation_rate": 0.764367816091954
+          },
+          {
+            "requested_false_alarm": 0.025,
+            "posthoc_threshold": 1.1716632598255228,
+            "observed_false_alarm": 0.027777777777777776,
+            "missed_deviation_rate": 0.7183908045977011
+          },
+          {
+            "requested_false_alarm": 0.05,
+            "posthoc_threshold": 1.064514861117107,
+            "observed_false_alarm": 0.05,
+            "missed_deviation_rate": 0.6724137931034483
+          },
+          {
+            "requested_false_alarm": 0.1,
+            "posthoc_threshold": 0.8856392181989876,
+            "observed_false_alarm": 0.1,
+            "missed_deviation_rate": 0.5459770114942529
+          }
+        ],
+        "interval_target": 0.95,
+        "interval_coverage_is_auxiliary_not_physical": true
+      },
+      "per_split_rmse": {
+        "novel": 0.0987723409965602,
+        "unseen": 0.13828396944307025,
+        "retention": 0.17528510014391221,
+        "deviation": 0.11457104609093961
+      },
+      "expanded": {
+        "extended_normal": {
+          "count": 747,
+          "physical_rmse": 0.12440304560112579,
+          "auxiliary_rmse": 0.04556860862936232,
+          "false_alarm_rate": 0.06559571619812583,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9594017094017094,
+          "calibration_coverage_error": 0.00940170940170948
+        },
+        "legitimate_transition": {
+          "count": 248,
+          "physical_rmse": 0.07426744259190643,
+          "auxiliary_rmse": 0.025774934028346387,
+          "false_alarm_rate": 0.0,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 1.0,
+          "calibration_coverage_error": 0.050000000000000044
+        },
+        "sensor_bias": {
+          "count": 248,
+          "physical_rmse": 0.09324666368147155,
+          "auxiliary_rmse": 0.03239217692576019,
+          "false_alarm_rate": 0.007462686567164179,
+          "missed_deviation_rate": 0.9649122807017544,
+          "auxiliary_interval_95_coverage": 0.9826839826839827,
+          "calibration_coverage_error": 0.03268398268398276
+        },
+        "sensor_drift": {
+          "count": 246,
+          "physical_rmse": 0.08987401977690503,
+          "auxiliary_rmse": 0.024546677321624914,
+          "false_alarm_rate": 0.0,
+          "missed_deviation_rate": 0.9930555555555556,
+          "auxiliary_interval_95_coverage": 0.9913419913419913,
+          "calibration_coverage_error": 0.041341991341991347
+        },
+        "gradual_deviation": {
+          "count": 372,
+          "physical_rmse": 0.12100302242643358,
+          "auxiliary_rmse": 0.04465255230997604,
+          "false_alarm_rate": 0.0,
+          "missed_deviation_rate": 0.9303482587064676,
+          "auxiliary_interval_95_coverage": 0.9699570815450643,
+          "calibration_coverage_error": 0.01995708154506437
+        },
+        "combined_disturbance": {
+          "count": 246,
+          "physical_rmse": 0.08591900184362052,
+          "auxiliary_rmse": 0.030720712120029053,
+          "false_alarm_rate": 0.0,
+          "missed_deviation_rate": 0.9850746268656716,
+          "auxiliary_interval_95_coverage": 0.9891304347826086,
+          "calibration_coverage_error": 0.03913043478260869
+        },
+        "low_noise": {
+          "count": 248,
+          "physical_rmse": 0.08073822080558549,
+          "auxiliary_rmse": 0.022248345202909584,
+          "false_alarm_rate": 0.0,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 1.0,
+          "calibration_coverage_error": 0.050000000000000044
+        },
+        "high_noise": {
+          "count": 248,
+          "physical_rmse": 0.09205392541299505,
+          "auxiliary_rmse": 0.056094383975781925,
+          "false_alarm_rate": 0.12096774193548387,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9145299145299145,
+          "calibration_coverage_error": 0.035470085470085455
+        },
+        "variable_action_delay": {
+          "count": 122,
+          "physical_rmse": 0.10760222597684509,
+          "auxiliary_rmse": 0.033428002083931735,
+          "false_alarm_rate": 0.00819672131147541,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9955947136563876,
+          "calibration_coverage_error": 0.045594713656387675
+        }
+      },
+      "reference_resources_before_expanded": {
+        "feature_dimensions": 15,
+        "persistent_arrays": 22,
+        "transient_arrays": 145,
+        "persistent_state_bytes": 2848,
+        "transient_state_bytes": 4496,
+        "prediction_multiply_adds": 34,
+        "update_multiply_adds_when_triggered": 30,
+        "learning_events": 58,
+        "monitor_persistent_state_bytes": 32,
+        "monitor_transient_state_bytes": 1248,
+        "monitor_persistent_arrays": 2,
+        "monitor_transient_arrays": 78,
+        "monitor_prediction_multiply_adds": 4,
+        "combined_array_payload_bytes": 7344
+      },
+      "resources": {
+        "feature_dimensions": 15,
+        "persistent_arrays": 22,
+        "transient_arrays": 240,
+        "persistent_state_bytes": 2848,
+        "transient_state_bytes": 8448,
+        "prediction_multiply_adds": 34,
+        "update_multiply_adds_when_triggered": 30,
+        "learning_events": 58,
+        "monitor_persistent_state_bytes": 32,
+        "monitor_transient_state_bytes": 3072,
+        "monitor_persistent_arrays": 2,
+        "monitor_transient_arrays": 192,
+        "monitor_prediction_multiply_adds": 4,
+        "combined_array_payload_bytes": 11296
+      },
+      "energy": "not_measured"
+    },
+    {
+      "model": "p8_aux_conservative",
+      "seed": 7007,
+      "calibration_records": 239,
+      "threshold_normal_calibration_p95": 1.6732338728609086,
+      "summary": {
+        "false_alarm_rate": 0.08888888888888889,
+        "missed_deviation_rate": 0.7528735632183908,
+        "normal_count": 180,
+        "deviation_count": 174,
+        "auxiliary_interval_95_coverage": 0.9532163742690059,
+        "calibration_coverage_error": 0.003216374269005895,
+        "balanced_accuracy": 0.5791187739463601,
+        "novel_physical_rmse": 0.0897906656200559,
+        "novel_auxiliary_rmse": 0.032736019201575116,
+        "unseen_rmse": 0.1458923868835627,
+        "retention_rmse": 0.03830079565998337,
+        "deviation_physical_rmse": 0.1033655367604454,
+        "update_frequency": 0.41935483870967744,
+        "updates": 52,
+        "eligible_learning_observations": 124,
+        "authorized_learning_observations": 120,
+        "quantile_updates": 0,
+        "unseen_entity_fallback_observations": 0,
+        "multi_step_rmse_by_horizon": [
+          0.05593312618508235,
+          0.06018735481165097,
+          0.08287723893434698,
+          0.08982699957829188,
+          0.10693465066140914,
+          0.12077828722334846,
+          0.13315596459940124,
+          0.14108256942515143
+        ],
+        "h8_rmse": 0.14108256942515143,
+        "matched_false_alarm_posthoc": [
+          {
+            "requested_false_alarm": 0.01,
+            "posthoc_threshold": 2.7106449437209297,
+            "observed_false_alarm": 0.011111111111111112,
+            "missed_deviation_rate": 0.9770114942528736
+          },
+          {
+            "requested_false_alarm": 0.025,
+            "posthoc_threshold": 2.365445775104024,
+            "observed_false_alarm": 0.027777777777777776,
+            "missed_deviation_rate": 0.9310344827586207
+          },
+          {
+            "requested_false_alarm": 0.05,
+            "posthoc_threshold": 1.881433237044259,
+            "observed_false_alarm": 0.05,
+            "missed_deviation_rate": 0.8390804597701149
+          },
+          {
+            "requested_false_alarm": 0.1,
+            "posthoc_threshold": 1.5985672010574108,
+            "observed_false_alarm": 0.1,
+            "missed_deviation_rate": 0.7241379310344828
+          }
+        ],
+        "interval_target": 0.95,
+        "interval_coverage_is_auxiliary_not_physical": true
+      },
+      "per_split_rmse": {
+        "novel": 0.0897906656200559,
+        "unseen": 0.1458923868835627,
+        "retention": 0.03830079565998337,
+        "deviation": 0.1033655367604454
+      },
+      "expanded": {
+        "extended_normal": {
+          "count": 741,
+          "physical_rmse": 0.09628068993752188,
+          "auxiliary_rmse": 0.03542288785432665,
+          "false_alarm_rate": 0.0728744939271255,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9468390804597702,
+          "calibration_coverage_error": 0.0031609195402297896
+        },
+        "legitimate_transition": {
+          "count": 248,
+          "physical_rmse": 0.06940119207115532,
+          "auxiliary_rmse": 0.023288583130224794,
+          "false_alarm_rate": 0.020161290322580645,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9826839826839827,
+          "calibration_coverage_error": 0.03268398268398276
+        },
+        "sensor_bias": {
+          "count": 246,
+          "physical_rmse": 0.04591628020238104,
+          "auxiliary_rmse": 0.019956075093507577,
+          "false_alarm_rate": 0.0,
+          "missed_deviation_rate": 0.9821428571428571,
+          "auxiliary_interval_95_coverage": 0.9892703862660944,
+          "calibration_coverage_error": 0.03927038626609447
+        },
+        "sensor_drift": {
+          "count": 248,
+          "physical_rmse": 0.10341919945275735,
+          "auxiliary_rmse": 0.030232501447584055,
+          "false_alarm_rate": 0.00980392156862745,
+          "missed_deviation_rate": 0.9246575342465754,
+          "auxiliary_interval_95_coverage": 0.9655172413793104,
+          "calibration_coverage_error": 0.015517241379310431
+        },
+        "gradual_deviation": {
+          "count": 372,
+          "physical_rmse": 0.13045083098567806,
+          "auxiliary_rmse": 0.04343704750489321,
+          "false_alarm_rate": 0.08187134502923976,
+          "missed_deviation_rate": 0.8159203980099502,
+          "auxiliary_interval_95_coverage": 0.8964539007092198,
+          "calibration_coverage_error": 0.053546099290780136
+        },
+        "combined_disturbance": {
+          "count": 248,
+          "physical_rmse": 0.174556779783301,
+          "auxiliary_rmse": 0.05573179860373717,
+          "false_alarm_rate": 0.23684210526315788,
+          "missed_deviation_rate": 0.6268656716417911,
+          "auxiliary_interval_95_coverage": 0.8066666666666666,
+          "calibration_coverage_error": 0.1433333333333333
+        },
+        "low_noise": {
+          "count": 248,
+          "physical_rmse": 0.12139924996290552,
+          "auxiliary_rmse": 0.0349918540191737,
+          "false_alarm_rate": 0.024193548387096774,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9802631578947368,
+          "calibration_coverage_error": 0.03026315789473688
+        },
+        "high_noise": {
+          "count": 248,
+          "physical_rmse": 0.09894030826612842,
+          "auxiliary_rmse": 0.05415417853697527,
+          "false_alarm_rate": 0.3346774193548387,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.7982832618025751,
+          "calibration_coverage_error": 0.15171673819742482
+        },
+        "variable_action_delay": {
+          "count": 124,
+          "physical_rmse": 0.0704689322744876,
+          "auxiliary_rmse": 0.02291509573180519,
+          "false_alarm_rate": 0.008064516129032258,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 1.0,
+          "calibration_coverage_error": 0.050000000000000044
+        }
+      },
+      "reference_resources_before_expanded": {
+        "feature_dimensions": 15,
+        "persistent_arrays": 22,
+        "transient_arrays": 145,
+        "persistent_state_bytes": 2848,
+        "transient_state_bytes": 4496,
+        "prediction_multiply_adds": 34,
+        "update_multiply_adds_when_triggered": 30,
+        "learning_events": 52,
+        "monitor_persistent_state_bytes": 32,
+        "monitor_transient_state_bytes": 1248,
+        "monitor_persistent_arrays": 2,
+        "monitor_transient_arrays": 78,
+        "monitor_prediction_multiply_adds": 4,
+        "combined_array_payload_bytes": 7344
+      },
+      "resources": {
+        "feature_dimensions": 15,
+        "persistent_arrays": 22,
+        "transient_arrays": 240,
+        "persistent_state_bytes": 2848,
+        "transient_state_bytes": 8448,
+        "prediction_multiply_adds": 34,
+        "update_multiply_adds_when_triggered": 30,
+        "learning_events": 52,
+        "monitor_persistent_state_bytes": 32,
+        "monitor_transient_state_bytes": 3072,
+        "monitor_persistent_arrays": 2,
+        "monitor_transient_arrays": 192,
+        "monitor_prediction_multiply_adds": 4,
+        "combined_array_payload_bytes": 11296
+      },
+      "energy": "not_measured"
+    },
+    {
+      "model": "p8_aux_conservative",
+      "seed": 8009,
+      "calibration_records": 239,
+      "threshold_normal_calibration_p95": 1.8003812973114661,
+      "summary": {
+        "false_alarm_rate": 0.32222222222222224,
+        "missed_deviation_rate": 0.4827586206896552,
+        "normal_count": 180,
+        "deviation_count": 174,
+        "auxiliary_interval_95_coverage": 0.7514792899408284,
+        "calibration_coverage_error": 0.1985207100591716,
+        "balanced_accuracy": 0.5975095785440613,
+        "novel_physical_rmse": 0.14092249349179506,
+        "novel_auxiliary_rmse": 0.04504327714823231,
+        "unseen_rmse": 0.11384483546684843,
+        "retention_rmse": 0.11921359398873344,
+        "deviation_physical_rmse": 0.12250780532956926,
+        "update_frequency": 0.448,
+        "updates": 56,
+        "eligible_learning_observations": 125,
+        "authorized_learning_observations": 118,
+        "quantile_updates": 0,
+        "unseen_entity_fallback_observations": 0,
+        "multi_step_rmse_by_horizon": [
+          0.10089252231576765,
+          0.11009024165044148,
+          0.14366335191448956,
+          0.1489271010128576,
+          0.16227100454330204,
+          0.17839349550339612,
+          0.19959059970530185,
+          0.22056997082430843
+        ],
+        "h8_rmse": 0.22056997082430843,
+        "matched_false_alarm_posthoc": [
+          {
+            "requested_false_alarm": 0.01,
+            "posthoc_threshold": 3.85218425360409,
+            "observed_false_alarm": 0.011111111111111112,
+            "missed_deviation_rate": 0.8908045977011494
+          },
+          {
+            "requested_false_alarm": 0.025,
+            "posthoc_threshold": 3.5207588723979475,
+            "observed_false_alarm": 0.027777777777777776,
+            "missed_deviation_rate": 0.8505747126436781
+          },
+          {
+            "requested_false_alarm": 0.05,
+            "posthoc_threshold": 3.111768545813426,
+            "observed_false_alarm": 0.05,
+            "missed_deviation_rate": 0.7931034482758621
+          },
+          {
+            "requested_false_alarm": 0.1,
+            "posthoc_threshold": 2.69492621132032,
+            "observed_false_alarm": 0.1,
+            "missed_deviation_rate": 0.735632183908046
+          }
+        ],
+        "interval_target": 0.95,
+        "interval_coverage_is_auxiliary_not_physical": true
+      },
+      "per_split_rmse": {
+        "novel": 0.14092249349179506,
+        "unseen": 0.11384483546684843,
+        "retention": 0.11921359398873344,
+        "deviation": 0.12250780532956926
+      },
+      "expanded": {
+        "extended_normal": {
+          "count": 747,
+          "physical_rmse": 0.11511918837545326,
+          "auxiliary_rmse": 0.04300666259187767,
+          "false_alarm_rate": 0.2074966532797858,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.8322672352523098,
+          "calibration_coverage_error": 0.11773276474769012
+        },
+        "legitimate_transition": {
+          "count": 246,
+          "physical_rmse": 0.07836153812560573,
+          "auxiliary_rmse": 0.026929528980512703,
+          "false_alarm_rate": 0.04878048780487805,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9291845493562232,
+          "calibration_coverage_error": 0.020815450643776767
+        },
+        "sensor_bias": {
+          "count": 248,
+          "physical_rmse": 0.10899432163778665,
+          "auxiliary_rmse": 0.029611240760091924,
+          "false_alarm_rate": 0.06716417910447761,
+          "missed_deviation_rate": 0.8771929824561403,
+          "auxiliary_interval_95_coverage": 0.9113924050632911,
+          "calibration_coverage_error": 0.038607594936708844
+        },
+        "sensor_drift": {
+          "count": 246,
+          "physical_rmse": 0.15751751824230828,
+          "auxiliary_rmse": 0.04596750500113703,
+          "false_alarm_rate": 0.45098039215686275,
+          "missed_deviation_rate": 0.6736111111111112,
+          "auxiliary_interval_95_coverage": 0.7466960352422908,
+          "calibration_coverage_error": 0.20330396475770918
+        },
+        "gradual_deviation": {
+          "count": 372,
+          "physical_rmse": 0.1296686750700472,
+          "auxiliary_rmse": 0.04808089755543431,
+          "false_alarm_rate": 0.12280701754385964,
+          "missed_deviation_rate": 0.6268656716417911,
+          "auxiliary_interval_95_coverage": 0.8183118741058655,
+          "calibration_coverage_error": 0.13168812589413448
+        },
+        "combined_disturbance": {
+          "count": 246,
+          "physical_rmse": 0.0983021236125763,
+          "auxiliary_rmse": 0.032622914729281006,
+          "false_alarm_rate": 0.19642857142857142,
+          "missed_deviation_rate": 0.9477611940298507,
+          "auxiliary_interval_95_coverage": 0.8955555555555555,
+          "calibration_coverage_error": 0.054444444444444406
+        },
+        "low_noise": {
+          "count": 248,
+          "physical_rmse": 0.07473814080826853,
+          "auxiliary_rmse": 0.020117900803771502,
+          "false_alarm_rate": 0.008064516129032258,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9872881355932204,
+          "calibration_coverage_error": 0.03728813559322042
+        },
+        "high_noise": {
+          "count": 248,
+          "physical_rmse": 0.10669766276137187,
+          "auxiliary_rmse": 0.05112127452642598,
+          "false_alarm_rate": 0.4475806451612903,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.6673819742489271,
+          "calibration_coverage_error": 0.28261802575107287
+        },
+        "variable_action_delay": {
+          "count": 124,
+          "physical_rmse": 0.10358969799298746,
+          "auxiliary_rmse": 0.02958442069740799,
+          "false_alarm_rate": 0.08064516129032258,
+          "missed_deviation_rate": null,
+          "auxiliary_interval_95_coverage": 0.9166666666666666,
+          "calibration_coverage_error": 0.033333333333333326
+        }
+      },
+      "reference_resources_before_expanded": {
+        "feature_dimensions": 15,
+        "persistent_arrays": 22,
+        "transient_arrays": 145,
+        "persistent_state_bytes": 2848,
+        "transient_state_bytes": 4496,
+        "prediction_multiply_adds": 34,
+        "update_multiply_adds_when_triggered": 30,
+        "learning_events": 56,
+        "monitor_persistent_state_bytes": 32,
+        "monitor_transient_state_bytes": 1248,
+        "monitor_persistent_arrays": 2,
+        "monitor_transient_arrays": 78,
+        "monitor_prediction_multiply_adds": 4,
+        "combined_array_payload_bytes": 7344
+      },
+      "resources": {
+        "feature_dimensions": 15,
+        "persistent_arrays": 22,
+        "transient_arrays": 240,
+        "persistent_state_bytes": 2848,
+        "transient_state_bytes": 8448,
+        "prediction_multiply_adds": 34,
+        "update_multiply_adds_when_triggered": 30,
+        "learning_events": 56,
+        "monitor_persistent_state_bytes": 32,
+        "monitor_transient_state_bytes": 3072,
+        "monitor_persistent_arrays": 2,
+        "monitor_transient_arrays": 192,
+        "monitor_prediction_multiply_adds": 4,
+        "combined_array_payload_bytes": 11296
+      },
+      "energy": "not_measured"
+    }
+  ],
+  "aggregates": {
+    "p8_aux_conservative": {
+      "false_alarm_rate": 0.13703703703703704,
+      "missed_deviation_rate": 0.7011494252873564,
+      "calibration_coverage_error": 0.08391236144272585,
+      "h8_rmse": 0.19264491752378535,
+      "update_frequency": 0.44503225806451613,
+      "unseen_rmse": 0.13267373059782714,
+      "retention_rmse": 0.11093316326420967,
+      "novel_physical_rmse": 0.10982850003613705,
+      "novel_auxiliary_rmse": 0.03657275228329273,
+      "pooled_false_alarm_rate": 0.13703703703703704,
+      "pooled_missed_deviation_rate": 0.7011494252873564,
+      "seeds": [
+        6001,
+        7007,
+        8009
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.13703703703703704,
+          "std": 0.1664195699160072,
+          "min": 0.0,
+          "max": 0.32222222222222224,
+          "descriptive_95_interval": [
+            -0.05128443460224286,
+            0.32535850867631694
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.7011494252873564,
+          "std": 0.19767107496459585,
+          "min": 0.4827586206896552,
+          "max": 0.867816091954023,
+          "descriptive_95_interval": [
+            0.47746354653740464,
+            0.9248353040373081
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.08391236144272585,
+          "std": 0.10197294782723508,
+          "min": 0.003216374269005895,
+          "max": 0.1985207100591716,
+          "descriptive_95_interval": [
+            -0.03148089195837729,
+            0.19930561484382897
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.19264491752378535,
+          "std": 0.044705738158845744,
+          "min": 0.14108256942515143,
+          "max": 0.22056997082430843,
+          "descriptive_95_interval": [
+            0.14205561240153752,
+            0.24323422264603317
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.44503225806451613,
+          "std": 0.024329681516730012,
+          "min": 0.41935483870967744,
+          "max": 0.46774193548387094,
+          "descriptive_95_interval": [
+            0.4175006316454715,
+            0.47256388448356074
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.13267373059782714,
+          "std": 0.016744177282782293,
+          "min": 0.11384483546684843,
+          "max": 0.1458923868835627,
+          "descriptive_95_interval": [
+            0.11372591028514371,
+            0.15162155091051055
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.11093316326420967,
+          "std": 0.06886653082938154,
+          "min": 0.03830079565998337,
+          "max": 0.17528510014391221,
+          "descriptive_95_interval": [
+            0.033003347443711445,
+            0.1888629790847079
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.10982850003613705,
+          "std": 0.027300090565923096,
+          "min": 0.0897906656200559,
+          "max": 0.14092249349179506,
+          "descriptive_95_interval": [
+            0.07893553934734879,
+            0.1407214607249253
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.03657275228329273,
+          "std": 0.007346507282993788,
+          "min": 0.03193896050007075,
+          "max": 0.04504327714823231,
+          "descriptive_95_interval": [
+            0.028259396686710313,
+            0.044886107879875146
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.13703703703703704,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.7011494252873564,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.08391236144272585,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.19264491752378535,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.44503225806451613,
+          "target": 0.4,
+          "pass": false
+        },
+        "unseen_rmse": {
+          "value": 0.13267373059782714,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.11093316326420967,
+          "target": 0.0390750465,
+          "pass": false
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    }
+  },
+  "p7_control": [],
+  "matched_false_alarm_is_posthoc_not_tuning": true
+}
