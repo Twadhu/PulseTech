@@ -1,0 +1,95 @@
+{
+  "schema": "machinepulse.p8-2-observability",
+  "parameters": [
+    "context_delta",
+    "degradation_delta",
+    "sensor_bias"
+  ],
+  "matrices": {
+    "A_observation_only": {
+      "shape": [
+        64,
+        3
+      ],
+      "singular_values": [
+        2.895755643683656,
+        0.690168679186646,
+        3.91582573735003e-16
+      ],
+      "numerical_rank": 2,
+      "condition_number": null,
+      "rank_deficient": true
+    },
+    "B_plus_noisy_load_idealized_jacobian": {
+      "shape": [
+        128,
+        3
+      ],
+      "singular_values": [
+        8.08771034155115,
+        2.6465661924749995,
+        0.6681035650787566
+      ],
+      "numerical_rank": 3,
+      "condition_number": 12.10547400775771,
+      "rank_deficient": false
+    },
+    "reference_only_ablation": {
+      "shape": [
+        128,
+        3
+      ],
+      "singular_values": [
+        8.170726240132996,
+        2.470013413416637,
+        1.0442201966266746e-15
+      ],
+      "numerical_rank": 2,
+      "condition_number": null,
+      "rank_deficient": true
+    },
+    "C_plus_load_and_redundant_sensor_idealized_jacobian": {
+      "shape": [
+        192,
+        3
+      ],
+      "singular_values": [
+        8.237237430381972,
+        8.013996557269536,
+        2.187581369741986
+      ],
+      "numerical_rank": 3,
+      "condition_number": 3.765454188043991,
+      "rank_deficient": false
+    },
+    "D_hybrid_same_information_as_C": {
+      "shape": [
+        192,
+        3
+      ],
+      "singular_values": [
+        8.237237430381972,
+        8.013996557269536,
+        2.187581369741986
+      ],
+      "numerical_rank": 3,
+      "condition_number": 3.765454188043991,
+      "rank_deficient": false
+    }
+  },
+  "A_context_degradation_null_direction": [
+    1.0,
+    -0.5,
+    0.0
+  ],
+  "context_projection_relative_fault_norm_remaining": 2.230235493120539e-16,
+  "bias_equilibrium_counterexample": {
+    "bias": 0.1,
+    "original_input": 0.5,
+    "alternative_input": 0.525,
+    "initial_alternative_state_shift": 0.1,
+    "maximum_observation_difference": 1.1102230246251565e-16,
+    "interpretation": "A sensor offset and a shifted physical equilibrium/input produce identical observations."
+  },
+  "scope": "Local noise-free rank analysis; finite noisy detection performance is evaluated separately."
+}
