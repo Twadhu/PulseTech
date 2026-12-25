@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 from neurocore import OperatingMode
 
+from .digital_twin import DCMotorFault, DCMotorParameters, DCMotorState, DCMotorTwin
 from .edge import MachinePulseEdge
 from .experiments import DEFAULT_SCENARIOS, export_csv, export_json, run_suite
 from .platform import (
@@ -66,6 +67,12 @@ def parser() -> argparse.ArgumentParser:
     p9.add_argument("--steps", type=int, default=300)
     p9.add_argument("--sqlite", type=Path, default=Path("artifacts/p9-workbench.sqlite"))
     p9.add_argument("--output", type=Path, default=Path("artifacts/p9-workbench"))
+    p10 = commands.add_parser("p10-demo", help="run the P10 DC motor digital-twin demonstration")
+    p10.add_argument("--steps", type=int, default=3000)
+    p10.add_argument("--dt", type=float, default=0.001)
+    p10.add_argument("--voltage", type=float, default=12.0)
+    p10.add_argument("--load", type=float, default=0.05)
+    p10.add_argument("--output", type=Path, default=Path("artifacts/p10-digital-twin"))
     return root
 
 
@@ -213,6 +220,66 @@ def main(argv: list[str] | None = None) -> None:
             "json_report": str(json_path),
             "markdown_report": str(markdown_path),
         }, indent=2))
+        return
+    if args.command == "p10-demo":
+        parameters = DCMotorParameters(
+            resistance_ohm=2.0,
+            inductance_h=0.01,
+            back_emf_constant_v_s_rad=0.1,
+            torque_constant_nm_a=0.1,
+            inertia_kg_m2=0.01,
+            friction_nm_s_rad=0.02,
+            thermal_resistance_c_per_w=2.0,
+            thermal_capacitance_j_per_c=100.0,
+        )
+        twin = DCMotorTwin(parameters)
+        state = DCMotorState(0.0, 0.0, 0.0, 25.0)
+        fault = DCMotorFault(load_torque_nm=args.load)
+        rows = []
+        for timestep in range(args.steps):
+            state = twin.step_rk4(
+                state,
+                dt_s=args.dt,
+                voltage_v=args.voltage,
+                fault=fault,
+            )
+            rows.append({
+                "timestep": timestep,
+                "time_s": timestep * args.dt,
+                "current_a": state.current_a,
+                "angular_velocity_rad_s": state.angular_velocity_rad_s,
+                "angle_rad": state.angle_rad,
+                "temperature_c": state.temperature_c,
+                "source": "deterministic_digital_twin",
+            })
+        args.output.mkdir(parents=True, exist_ok=True)
+        report = {
+            "source": "deterministic_digital_twin",
+            "steps": args.steps,
+            "dt_s": args.dt,
+            "voltage_v": args.voltage,
+            "load_torque_nm": args.load,
+            "final": rows[-1],
+            "model": "DC motor RK4 electrical/mechanical/thermal",
+            "hardware_claim": "none",
+            "safety": "no actuation authority",
+        }
+        json_path = args.output / "p10-digital-twin.json"
+        markdown_path = args.output / "p10-digital-twin.md"
+        json_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+        markdown_path.write_text(
+            "# P10 DC motor digital-twin demo\n\n"
+            f"- Source: deterministic digital twin\n"
+            f"- Steps: {args.steps}\n"
+            f"- dt: {args.dt} s\n"
+            f"- Final speed: {state.angular_velocity_rad_s:.6f} rad/s\n"
+            f"- Final current: {state.current_a:.6f} A\n"
+            f"- Final temperature: {state.temperature_c:.6f} C\n"
+            "- Hardware claim: none\n"
+            "- Actuation authority: none\n",
+            encoding="utf-8",
+        )
+        print(json.dumps({"report": str(json_path), "final": rows[-1]}, indent=2))
         return
     if args.command == "p9-demo":
         simulator = P9Simulation(seed=args.seed, equipment_id=args.equipment_id)
