@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 from dataclasses import dataclass
 
 from .digital_twin import DCMotorFault, DCMotorParameters, DCMotorState, DCMotorTwin
@@ -28,6 +29,8 @@ def virtual_intervention(
 ) -> InterventionResult:
     if steps < 1 or dt_s <= 0:
         raise ValueError("invalid intervention simulation")
+    if not math.isfinite(cooling_scale) or cooling_scale <= 0:
+        raise ValueError("cooling_scale must be finite and positive")
     twin = DCMotorTwin(parameters)
     reference = initial
     intervention = initial
@@ -43,8 +46,8 @@ def virtual_intervention(
             dt_s=dt_s,
             voltage_v=voltage_v,
             fault=DCMotorFault(
-                load_torque_nm=load_torque_nm * cooling_scale,
-                friction_scale=1.0,
+                load_torque_nm=load_torque_nm,
+                thermal_scale=cooling_scale,
             ),
         )
     constraints = []

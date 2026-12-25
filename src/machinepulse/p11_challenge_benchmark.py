@@ -49,6 +49,8 @@ def run(seed: int = 17) -> dict:
             np.asarray(voltages),
             np.asarray(currents),
             np.asarray(speeds),
+            inductance_h=parameters.inductance_h,
+            sample_period_s=0.001,
         )
         _, status = rank_hypotheses(
             speed_residual=state.angular_velocity_rad_s - 20.0,
