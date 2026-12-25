@@ -1,0 +1,28 @@
+{
+ "float32": {
+  "alarm_disagreement": 0.0,
+  "max_fault_error_over_design": 2.535565487994662e-05,
+  "non_finite_fraction": 0.0,
+  "min_eigenvalue_scaled": 8.96706138196236e-05
+ },
+ "Q31": {
+  "alarm_disagreement": 0.0,
+  "max_fault_error_over_design": 1.764250521674171e-05,
+  "non_finite_fraction": 0.0,
+  "min_eigenvalue_scaled": 8.966736291885394e-05
+ },
+ "Q23": {
+  "alarm_disagreement": 9.66183574879227e-05,
+  "max_fault_error_over_design": 0.006065395950110575,
+  "non_finite_fraction": 0.0,
+  "min_eigenvalue_scaled": 8.982668789680674e-05
+ },
+ "Q15": {
+  "alarm_disagreement": 0.41054347826086957,
+  "max_fault_error_over_design": 20.850989361196913,
+  "non_finite_fraction": 0.0,
+  "min_eigenvalue_scaled": -77.82072687784583
+ },
+ "reference_condition_number_median": 587.475374796214,
+ "reference_condition_number_max": 6486.411353509025
+}

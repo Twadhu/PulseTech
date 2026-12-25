@@ -1,0 +1,207 @@
+{
+ "rank_observation_only": {
+  "entity-a": {
+   "load_fault_bias_x": {
+    "rank": 3,
+    "columns": 3,
+    "scaled_condition_number": 1.4218486542284845
+   },
+   "all_nine": {
+    "rank": 8,
+    "columns": 9,
+    "scaled_condition_number": 126211747936.18443
+   }
+  },
+  "entity-b": {
+   "load_fault_bias_x": {
+    "rank": 3,
+    "columns": 3,
+    "scaled_condition_number": 1.5375955663995222
+   },
+   "all_nine": {
+    "rank": 8,
+    "columns": 9,
+    "scaled_condition_number": 117389098066.97523
+   }
+  },
+  "entity-c": {
+   "load_fault_bias_x": {
+    "rank": 3,
+    "columns": 3,
+    "scaled_condition_number": 2.876482197313395
+   },
+   "all_nine": {
+    "rank": 8,
+    "columns": 9,
+    "scaled_condition_number": 232192450658.1113
+   }
+  }
+ },
+ "information": [
+  {
+   "entity": "entity-a",
+   "samples_after_onset": 5,
+   "one_step_known_nuisance": 2.3988374910883596,
+   "one_step_with_correct_ma1_covariance": 16.797348177907622,
+   "trajectory_known_nuisance": 142.4325656194575,
+   "trajectory_unknown_nuisance_observation_only": 21.74259496352137,
+   "gain_known": 59.993420408810564,
+   "z_one_step": 1.3559418219326065,
+   "z_trajectory_unknown_nuisance": 4.0822192845763
+  },
+  {
+   "entity": "entity-a",
+   "samples_after_onset": 10,
+   "one_step_known_nuisance": 5.184605705746499,
+   "one_step_with_correct_ma1_covariance": 114.8795677875273,
+   "trajectory_known_nuisance": 1096.196638152328,
+   "trajectory_unknown_nuisance_observation_only": 88.99693003722177,
+   "gain_known": 213.39878904200634,
+   "z_one_step": 1.9934186125160607,
+   "z_trajectory_unknown_nuisance": 8.259013103167431
+  },
+  {
+   "entity": "entity-a",
+   "samples_after_onset": 20,
+   "one_step_known_nuisance": 9.261759029190497,
+   "one_step_with_correct_ma1_covariance": 742.3893166786501,
+   "trajectory_known_nuisance": 8783.864416507624,
+   "trajectory_unknown_nuisance_observation_only": 672.0166324957836,
+   "gain_known": 926.433605746999,
+   "z_one_step": 2.6643261105584086,
+   "z_trajectory_unknown_nuisance": 22.695024359497484
+  },
+  {
+   "entity": "entity-a",
+   "samples_after_onset": 40,
+   "one_step_known_nuisance": 11.159994818395877,
+   "one_step_with_correct_ma1_covariance": 2619.4548663892883,
+   "trajectory_known_nuisance": 49472.95411850838,
+   "trajectory_unknown_nuisance_observation_only": 2303.7875105003623,
+   "gain_known": 4521.498449627574,
+   "z_one_step": 2.92464150300863,
+   "z_trajectory_unknown_nuisance": 42.02056155753599
+  },
+  {
+   "entity": "entity-a",
+   "samples_after_onset": 58,
+   "one_step_known_nuisance": 24.221114147818668,
+   "one_step_with_correct_ma1_covariance": 3640.9939413825705,
+   "trajectory_known_nuisance": 80704.39229528597,
+   "trajectory_unknown_nuisance_observation_only": 3131.566332544644,
+   "gain_known": 3746.8220241926565,
+   "z_one_step": 4.308615112519154,
+   "z_trajectory_unknown_nuisance": 48.991580451228145
+  },
+  {
+   "entity": "entity-b",
+   "samples_after_onset": 5,
+   "one_step_known_nuisance": 0.24597332556537377,
+   "one_step_with_correct_ma1_covariance": 1.7058023450690079,
+   "trajectory_known_nuisance": 14.033907729354068,
+   "trajectory_unknown_nuisance_observation_only": 1.7857681170402566,
+   "gain_known": 57.69504959134403,
+   "z_one_step": 0.43419483066938797,
+   "z_trajectory_unknown_nuisance": 1.1699119434199823
+  },
+  {
+   "entity": "entity-b",
+   "samples_after_onset": 10,
+   "one_step_known_nuisance": 0.6719524449253059,
+   "one_step_with_correct_ma1_covariance": 14.61306561555594,
+   "trajectory_known_nuisance": 134.28073644820572,
+   "trajectory_unknown_nuisance_observation_only": 3.1297859277343463,
+   "gain_known": 197.29150059129216,
+   "z_one_step": 0.7176454099365426,
+   "z_trajectory_unknown_nuisance": 1.5488093400532472
+  },
+  {
+   "entity": "entity-b",
+   "samples_after_onset": 20,
+   "one_step_known_nuisance": 1.989522274166501,
+   "one_step_with_correct_ma1_covariance": 154.4060381702936,
+   "trajectory_known_nuisance": 1618.602475786507,
+   "trajectory_unknown_nuisance_observation_only": 5.190733684778252,
+   "gain_known": 822.83310190315,
+   "z_one_step": 1.2348523856101532,
+   "z_trajectory_unknown_nuisance": 1.9945963317774933
+  },
+  {
+   "entity": "entity-b",
+   "samples_after_onset": 40,
+   "one_step_known_nuisance": 4.16371974866799,
+   "one_step_with_correct_ma1_covariance": 1357.059154889033,
+   "trajectory_known_nuisance": 20666.154646905565,
+   "trajectory_unknown_nuisance_observation_only": 981.7502302428893,
+   "gain_known": 5202.764597233632,
+   "z_one_step": 1.7864110127892725,
+   "z_trajectory_unknown_nuisance": 27.43096892188876
+  },
+  {
+   "entity": "entity-b",
+   "samples_after_onset": 58,
+   "one_step_known_nuisance": 4.528604092848173,
+   "one_step_with_correct_ma1_covariance": 2309.266347105323,
+   "trajectory_known_nuisance": 62417.07946548576,
+   "trajectory_unknown_nuisance_observation_only": 1667.4754941182764,
+   "gain_known": 14274.614675764476,
+   "z_one_step": 1.8630427461310843,
+   "z_trajectory_unknown_nuisance": 35.74953294299249
+  },
+  {
+   "entity": "entity-c",
+   "samples_after_onset": 5,
+   "one_step_known_nuisance": 4.323959556885601,
+   "one_step_with_correct_ma1_covariance": 30.218541090956165,
+   "trajectory_known_nuisance": 248.51849551384026,
+   "trajectory_unknown_nuisance_observation_only": 48.29045777372093,
+   "gain_known": 57.91528679339444,
+   "z_one_step": 1.8204613119096789,
+   "z_trajectory_unknown_nuisance": 6.083749217429244
+  },
+  {
+   "entity": "entity-c",
+   "samples_after_onset": 10,
+   "one_step_known_nuisance": 10.155687863704856,
+   "one_step_with_correct_ma1_covariance": 225.16361158335434,
+   "trajectory_known_nuisance": 2005.255287463609,
+   "trajectory_unknown_nuisance_observation_only": 360.48327388212715,
+   "gain_known": 198.54988676033298,
+   "z_one_step": 2.789942896360332,
+   "z_trajectory_unknown_nuisance": 16.621997073978463
+  },
+  {
+   "entity": "entity-c",
+   "samples_after_onset": 20,
+   "one_step_known_nuisance": 19.61723593018708,
+   "one_step_with_correct_ma1_covariance": 1597.873871197639,
+   "trajectory_known_nuisance": 16144.92364087313,
+   "trajectory_unknown_nuisance_observation_only": 1617.9911316062235,
+   "gain_known": 814.3354229238453,
+   "z_one_step": 3.8775691352896633,
+   "z_trajectory_unknown_nuisance": 35.21508253824449
+  },
+  {
+   "entity": "entity-c",
+   "samples_after_onset": 40,
+   "one_step_known_nuisance": 24.17312541605085,
+   "one_step_with_correct_ma1_covariance": 4516.815455732187,
+   "trajectory_known_nuisance": 72894.7883077955,
+   "trajectory_unknown_nuisance_observation_only": 2891.2661510739053,
+   "gain_known": 3029.7071300071516,
+   "z_one_step": 4.304344716659014,
+   "z_trajectory_unknown_nuisance": 47.07438751538393
+  },
+  {
+   "entity": "entity-c",
+   "samples_after_onset": 58,
+   "one_step_known_nuisance": 51.77413947836682,
+   "one_step_with_correct_ma1_covariance": 8335.496992661603,
+   "trajectory_known_nuisance": 140562.74290484132,
+   "trajectory_unknown_nuisance_observation_only": 3799.817006127014,
+   "gain_known": 2715.549302568749,
+   "z_one_step": 6.299369551126419,
+   "z_trajectory_unknown_nuisance": 53.96621798391098
+  }
+ ]
+}

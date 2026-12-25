@@ -73,6 +73,7 @@ def generate(
     sensor_bias=False,
     sensor_drift=False,
     combined=False,
+    honor_context=False,
 ):
     mass0, spring0, damping0, gain0, delay = PARAMETERS[entity_id]
     observations = np.zeros((steps, 2))
@@ -88,10 +89,13 @@ def generate(
     previous_true = state.copy()
     previous_load = LOADS[context_id]
     drive = 0.0
+    # P8.2/P8.3 ran every split at load 2.25 whatever ``context_id`` said. The
+    # default keeps those published numbers; ``honor_context`` is the fix.
+    episode_load = LOADS[context_id] if honor_context else 2.25
     reference_offset = np.array([0.025, -0.035])
     for index in range(steps):
         fraction = index / steps
-        load = 2.25 if not transition or fraction >= 0.55 else 0.8
+        load = episode_load if not transition or fraction >= 0.55 else 0.8
         drive = 0.82 * drive + 0.18 * rng.uniform(-1, 1)
         drive += 0.12 * np.sin(index * 0.071 + load)
         brake = 0.5 + 0.45 * np.sin(index * 0.037 + load * 2)
@@ -163,7 +167,7 @@ def generate(
     )
 
 
-def make_splits(seed, length):
+def make_splits(seed, length, honor_context=False):
     rng = np.random.default_rng(seed)
     measurement_rng = np.random.default_rng(seed + 77117)
     splits = {name: [] for name in ("train", "calibration", "unseen", "novel", "deviation")}
@@ -171,24 +175,24 @@ def make_splits(seed, length):
         for context in ("condition-0", "condition-1"):
             splits["train"].append(generate(
                 rng, measurement_rng, entity, context, f"train-{entity}-{context}-s{seed}",
-                "train", length,
+                "train", length, honor_context=honor_context,
             ))
             splits["calibration"].append(generate(
                 rng, measurement_rng, entity, context, f"calibration-{entity}-{context}-s{seed}",
-                "calibration", length // 2,
+                "calibration", length // 2, honor_context=honor_context,
             ))
     for entity in PARAMETERS:
         splits["unseen"].append(generate(
             rng, measurement_rng, entity, "condition-2", f"unseen-{entity}-s{seed}",
-            "unseen", length, length // 3,
+            "unseen", length, length // 3, honor_context=honor_context,
         ))
         splits["novel"].append(generate(
             rng, measurement_rng, entity, "condition-3", f"novel-{entity}-s{seed}",
-            "novel", length // 2,
+            "novel", length // 2, honor_context=honor_context,
         ))
         splits["deviation"].append(generate(
             rng, measurement_rng, entity, "condition-2", f"deviation-{entity}-s{seed}",
-            "deviation", length, process_deviation=True,
+            "deviation", length, process_deviation=True, honor_context=honor_context,
         ))
     return splits
 

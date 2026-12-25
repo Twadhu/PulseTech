@@ -1,0 +1,28 @@
+{
+ "resistance_bias": {
+  "1.5": {
+   "p11_estimate": 1.5819670779675752,
+   "p11_reported_sd": 0.01920221895333092,
+   "with_inductive_term": 1.5001675675779689
+  },
+  "2.0": {
+   "p11_estimate": 2.081831868197459,
+   "p11_reported_sd": 0.021368606171435548,
+   "with_inductive_term": 2.000293572394505
+  },
+  "2.5": {
+   "p11_estimate": 2.5815679280205313,
+   "p11_reported_sd": 0.023109619426969978,
+   "with_inductive_term": 2.5004552614350195
+  }
+ },
+ "steady_temperature_by_thermal_scale": {
+  "1.0": 48.04000042907215,
+  "0.5": 48.039494900630814,
+  "2.0": 48.04000004641072
+ },
+ "cooling_scale_changes_speed": {
+  "reference_speed": 11.343307330330353,
+  "cooling_scale_0.5_speed": 14.200881547088661
+ }
+}

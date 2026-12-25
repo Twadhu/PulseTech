@@ -1,0 +1,2560 @@
+{
+ "seeds": [
+  41001,
+  41002,
+  41003,
+  41004
+ ],
+ "mean": {
+  "Th+test": {
+   "resistance@0.04": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "resistance@0.08": {
+    "missed": 0.9351406050035885,
+    "detected_at_end": 0.05,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.05
+   },
+   "resistance@0.12": {
+    "missed": 0.20117698024728084,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.8999999999999999,
+    "in_candidate_set": 1.0
+   },
+   "resistance@0.18": {
+    "missed": 0.10979517341057221,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "resistance@0.25": {
+    "missed": 0.07079079276861125,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "resistance@0.4": {
+    "missed": 0.0554328824828097,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "friction@0.15": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "friction@0.3": {
+    "missed": 0.9992869366799771,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "friction@0.45": {
+    "missed": 0.5852519072470364,
+    "detected_at_end": 0.44999999999999996,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.44999999999999996
+   },
+   "friction@0.6": {
+    "missed": 0.14171314163538348,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "friction@0.8": {
+    "missed": 0.12256880243037968,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "friction@1.2": {
+    "missed": 0.14799854657558278,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "cooling@0.1": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "cooling@0.2": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "cooling@0.35": {
+    "missed": 0.9840342726783831,
+    "detected_at_end": 0.1,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.1
+   },
+   "cooling@0.6": {
+    "missed": 0.6785167306943463,
+    "detected_at_end": 0.8999999999999999,
+    "named_exactly": 0.05,
+    "in_candidate_set": 0.8999999999999999
+   },
+   "cooling@0.9": {
+    "missed": 0.4834408227300937,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.25,
+    "in_candidate_set": 1.0
+   },
+   "cooling@1.4": {
+    "missed": 0.36044464587037683,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.6,
+    "in_candidate_set": 1.0
+   },
+   "magnet@-0.01": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "magnet@-0.02": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "magnet@-0.03": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "magnet@-0.05": {
+    "missed": 0.002697450348734004,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 1.0
+   },
+   "magnet@-0.08": {
+    "missed": 0.0023523045517251373,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 1.0
+   },
+   "magnet@-0.12": {
+    "missed": 0.0022077718750319886,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 1.0
+   },
+   "current_sensor@0.03": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "current_sensor@0.06": {
+    "missed": 0.9752928179411972,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "current_sensor@0.1": {
+    "missed": 0.456601615977387,
+    "detected_at_end": 0.9,
+    "named_exactly": 0.35,
+    "in_candidate_set": 0.9
+   },
+   "current_sensor@0.15": {
+    "missed": 0.15094464482521766,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "current_sensor@0.25": {
+    "missed": 0.12086085875141483,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "current_sensor@0.4": {
+    "missed": 0.08704433974970907,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "speed_sensor@-0.01": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "speed_sensor@-0.02": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "speed_sensor@-0.03": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "speed_sensor@-0.05": {
+    "missed": 0.0030478465841496105,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 1.0
+   },
+   "speed_sensor@-0.08": {
+    "missed": 0.0029832031613054866,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 1.0
+   },
+   "speed_sensor@-0.12": {
+    "missed": 0.0026657103781471125,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 1.0
+   },
+   "temperature_sensor@1.0": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "temperature_sensor@2.0": {
+    "missed": 0.9993343195266272,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "temperature_sensor@3.0": {
+    "missed": 0.6228086388558505,
+    "detected_at_end": 0.05,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.05
+   },
+   "temperature_sensor@4.5": {
+    "missed": 0.057282094217752655,
+    "detected_at_end": 0.8,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.8
+   },
+   "temperature_sensor@6.0": {
+    "missed": 0.004351901066335012,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.95,
+    "in_candidate_set": 1.0
+   },
+   "temperature_sensor@9.0": {
+    "missed": 0.004571481944627198,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   }
+  },
+  "Th+test+torque": {
+   "resistance@0.04": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "resistance@0.08": {
+    "missed": 0.9452313843526915,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "resistance@0.12": {
+    "missed": 0.2408454147017898,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.8999999999999999,
+    "in_candidate_set": 1.0
+   },
+   "resistance@0.18": {
+    "missed": 0.11047579685968828,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "resistance@0.25": {
+    "missed": 0.06976388604347938,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "resistance@0.4": {
+    "missed": 0.056784901387922915,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "friction@0.15": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "friction@0.3": {
+    "missed": 0.9870923392916529,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "friction@0.45": {
+    "missed": 0.22903732435048405,
+    "detected_at_end": 0.9,
+    "named_exactly": 0.65,
+    "in_candidate_set": 0.9
+   },
+   "friction@0.6": {
+    "missed": 0.0201269073702747,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "friction@0.8": {
+    "missed": 0.004388234917527822,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "friction@1.2": {
+    "missed": 0.0029818875826007896,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "cooling@0.1": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "cooling@0.2": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "cooling@0.35": {
+    "missed": 0.9764520878867063,
+    "detected_at_end": 0.15000000000000002,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.15000000000000002
+   },
+   "cooling@0.6": {
+    "missed": 0.6634430991078604,
+    "detected_at_end": 0.8999999999999999,
+    "named_exactly": 0.05,
+    "in_candidate_set": 0.8999999999999999
+   },
+   "cooling@0.9": {
+    "missed": 0.46285200764725776,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.25,
+    "in_candidate_set": 1.0
+   },
+   "cooling@1.4": {
+    "missed": 0.3559753999490739,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.6,
+    "in_candidate_set": 1.0
+   },
+   "magnet@-0.01": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "magnet@-0.02": {
+    "missed": 0.9736729452054794,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "magnet@-0.03": {
+    "missed": 0.7988116936569464,
+    "detected_at_end": 0.4,
+    "named_exactly": 0.05,
+    "in_candidate_set": 0.4
+   },
+   "magnet@-0.05": {
+    "missed": 0.002697450348734004,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "magnet@-0.08": {
+    "missed": 0.0023523045517251373,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "magnet@-0.12": {
+    "missed": 0.0022077718750319886,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "current_sensor@0.03": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "current_sensor@0.06": {
+    "missed": 0.9687721585885052,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "current_sensor@0.1": {
+    "missed": 0.387569519189091,
+    "detected_at_end": 0.95,
+    "named_exactly": 0.75,
+    "in_candidate_set": 0.95
+   },
+   "current_sensor@0.15": {
+    "missed": 0.106078365330813,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "current_sensor@0.25": {
+    "missed": 0.002905720837202308,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "current_sensor@0.4": {
+    "missed": 0.0017101172545011811,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "speed_sensor@-0.01": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "speed_sensor@-0.02": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "speed_sensor@-0.03": {
+    "missed": 0.7931440175431086,
+    "detected_at_end": 0.30000000000000004,
+    "named_exactly": 0.15000000000000002,
+    "in_candidate_set": 0.30000000000000004
+   },
+   "speed_sensor@-0.05": {
+    "missed": 0.0030478465841496105,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "speed_sensor@-0.08": {
+    "missed": 0.0029832031613054866,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "speed_sensor@-0.12": {
+    "missed": 0.0028115623870038353,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   },
+   "temperature_sensor@1.0": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "temperature_sensor@2.0": {
+    "missed": 1.0,
+    "detected_at_end": 0.0,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.0
+   },
+   "temperature_sensor@3.0": {
+    "missed": 0.6240606414818713,
+    "detected_at_end": 0.1,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.1
+   },
+   "temperature_sensor@4.5": {
+    "missed": 0.07044005952415813,
+    "detected_at_end": 0.8,
+    "named_exactly": 0.0,
+    "in_candidate_set": 0.8
+   },
+   "temperature_sensor@6.0": {
+    "missed": 0.004351901066335012,
+    "detected_at_end": 1.0,
+    "named_exactly": 0.95,
+    "in_candidate_set": 1.0
+   },
+   "temperature_sensor@9.0": {
+    "missed": 0.004571481944627198,
+    "detected_at_end": 1.0,
+    "named_exactly": 1.0,
+    "in_candidate_set": 1.0
+   }
+  }
+ },
+ "per_seed": [
+  {
+   "Th+test": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9417187035385073,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.1989871909442955,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.2542016806722689,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.05677114133648731,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.02795389048991359,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.5956580732700136,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "friction@0.6": {
+     "missed": 0.11437037037037034,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.1559322033898305,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.14592274678111583,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.6": {
+     "missed": 0.7020142180094786,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.9": {
+     "missed": 0.4952460850111857,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.35328671328671324,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.05": {
+     "missed": 0.002607184241019689,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.0026548672566372167,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.0019068373740125377,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9946980854197349,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.5380306603773585,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.2,
+     "in_candidate_set": 0.8
+    },
+    "current_sensor@0.15": {
+     "missed": 0.14741379310344827,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.12184380504991188,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.0763016157989228,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.0028074115665356336,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.003414028553693327,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.0023577954612437058,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 0.9973372781065089,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.6203866432337435,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.11759230530561593,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.004124278251306013,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.004557885141294404,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   },
+   "Th+test+torque": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9426107641986322,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.20971105153410785,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.2548019207683073,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.054701360141927835,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.02795389048991359,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.25345997286295796,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.6,
+     "in_candidate_set": 0.8
+    },
+    "friction@0.6": {
+     "missed": 0.023407407407407432,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.005367231638418124,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.0028612303290415086,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.6": {
+     "missed": 0.668542654028436,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.9": {
+     "missed": 0.46196868008948544,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.3432167832167832,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 0.8946917808219178,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 0.7965507161648641,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.2,
+     "in_candidate_set": 0.8
+    },
+    "magnet@-0.05": {
+     "missed": 0.002607184241019689,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.0026548672566372167,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.0019068373740125377,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9958762886597938,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.47759433962264153,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.15": {
+     "missed": 0.10459770114942524,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.0035231943628890594,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.0014961101137043187,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 0.5958264689730917,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.4,
+     "in_candidate_set": 0.4
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.0028074115665356336,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.003414028553693327,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.0026525198938992522,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.641476274165202,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.15730685696556002,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.004124278251306013,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.004557885141294404,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   }
+  },
+  {
+   "Th+test": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9623406720741599,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.16457908534809207,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.06521739130434778,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.06837845380965668,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.07396121883656515,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 0.9971477467199087,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.6032934131736527,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "friction@0.6": {
+     "missed": 0.14150401836969007,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.10998509687034275,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.17656765676567654,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 0.9613372093023256,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "cooling@0.6": {
+     "missed": 0.6050814692074012,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.9": {
+     "missed": 0.44761082325849166,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.2,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.36233132357163367,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.05": {
+     "missed": 0.0022811519817508286,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.0022099447513812542,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.0019558535903884122,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9665001469291802,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.3994202898550725,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.4,
+     "in_candidate_set": 0.8
+    },
+    "current_sensor@0.15": {
+     "missed": 0.15908448714326084,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.1429772918418839,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.09307166220636331,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.0028910089621277946,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.0027670171555063128,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.002379535990481907,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.6829904375543321,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.10062111801242235,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.004051863857374438,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.004523607577042732,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   },
+   "Th+test+torque": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9603128621089223,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.17477424992717738,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.06211180124223603,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.06837845380965668,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.07340720221606645,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 0.9683399885909869,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.24970059880239526,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.8,
+     "in_candidate_set": 0.8
+    },
+    "friction@0.6": {
+     "missed": 0.00574052812858783,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.005067064083457473,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.002750275027502802,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 0.9508720930232558,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "cooling@0.6": {
+     "missed": 0.5915492957746479,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.9": {
+     "missed": 0.4110535405872193,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.2,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.35946023542922767,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 0.8255201109570042,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "magnet@-0.05": {
+     "missed": 0.0022811519817508286,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.0022099447513812542,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.0019558535903884122,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9617984131648545,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.3652173913043478,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.6,
+     "in_candidate_set": 0.8
+    },
+    "current_sensor@0.15": {
+     "missed": 0.10878779316191012,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.0028034763106251637,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.0020814748736247557,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 0.7621506682867558,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.0028910089621277946,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.0027670171555063128,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.002379535990481907,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.6713995943204868,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.10341614906832297,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.004051863857374438,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.004523607577042732,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   }
+  },
+  {
+   "Th+test": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9268578115857227,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "resistance@0.12": {
+     "missed": 0.19774647887323948,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.06162548377493304,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.07504414361389056,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.09648600357355563,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.5371065550101068,
+     "detected_at_end": 0.6,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.6
+    },
+    "friction@0.6": {
+     "missed": 0.12963530493410969,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.09855334538878846,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.14893018018018023,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 0.9747998814112067,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "cooling@0.6": {
+     "missed": 0.6599763872491144,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.2,
+     "in_candidate_set": 0.8
+    },
+    "cooling@0.9": {
+     "missed": 0.4717150553726429,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.4,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.3998847594353212,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.05": {
+     "missed": 0.0032660332541567527,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.002546689303904892,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.0027059530968129852,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9529635671560631,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.40705128205128205,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.4,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.15": {
+     "missed": 0.1586089906700594,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.0641025641025641,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.1229226361031519,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.003456221198156695,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.0029197080291970545,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.0028868360277136684,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.7107593238529648,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.005369127516778538,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.004584352078239595,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.0049418604651162434,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   },
+   "Th+test+torque": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9780573434757168,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.33915492957746474,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.04435844001190825,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.07504414361389056,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.10273972602739723,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.11204158244296858,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.6": {
+     "missed": 0.023291449586270274,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.0033152501506932275,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.003096846846846857,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 0.9549362585235696,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "cooling@0.6": {
+     "missed": 0.6558441558441559,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.2,
+     "in_candidate_set": 0.8
+    },
+    "cooling@0.9": {
+     "missed": 0.46153846153846156,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.4,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.39902045520023044,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 0.9093365355749025,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.05": {
+     "missed": 0.0032660332541567527,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.002546689303904892,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.0027059530968129852,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9320282762370854,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.3388694638694638,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.15": {
+     "missed": 0.0992366412213741,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.002188868042526604,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.0017191977077364307,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 0.9177803602556653,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.003456221198156695,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.0029197080291970545,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.003175519630485013,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.667292728736249,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.006442953020134201,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.004584352078239595,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.0049418604651162434,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   }
+  },
+  {
+   "Th+test": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.9096452328159645,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.2433951658234963,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.058136137890739126,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.08296943231441045,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.02333041703120442,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.6049495875343721,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "friction@0.6": {
+     "missed": 0.18134287286736384,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.12580456407255702,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.12057360257535854,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.6": {
+     "missed": 0.746994848311391,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "cooling@0.9": {
+     "missed": 0.5191913272780545,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.4,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.32627578718783934,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.05": {
+     "missed": 0.002635431918008746,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.001997716894977186,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.002262443438914019,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9870094722598105,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.4819042316258352,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.4,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.15": {
+     "missed": 0.13867130838410213,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.15451977401129946,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.05588144489039826,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.003036744609778319,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.002832058906825252,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.003038674033149169,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.4770981507823613,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.005545826036193802,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.0046471100784200026,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.004262574595055413,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   },
+   "Th+test+torque": {
+    "resistance@0.04": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.08": {
+     "missed": 0.8999445676274944,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "resistance@0.12": {
+     "missed": 0.23974142776840923,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.18": {
+     "missed": 0.08063102541630152,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.25": {
+     "missed": 0.08093158660844246,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "resistance@0.4": {
+     "missed": 0.023038786818314394,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.15": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.3": {
+     "missed": 0.9800293685756241,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "friction@0.45": {
+     "missed": 0.3009471432936144,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.6": {
+     "missed": 0.02806824435883326,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@0.8": {
+     "missed": 0.0038033937975424648,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "friction@1.2": {
+     "missed": 0.0032191981270119907,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "cooling@0.1": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.2": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.35": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "cooling@0.6": {
+     "missed": 0.7378362907842015,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "cooling@0.9": {
+     "missed": 0.5168473483738647,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.4,
+     "in_candidate_set": 1.0
+    },
+    "cooling@1.4": {
+     "missed": 0.3222041259500543,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.6,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "magnet@-0.03": {
+     "missed": 0.6638394119310149,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.4
+    },
+    "magnet@-0.05": {
+     "missed": 0.002635431918008746,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.08": {
+     "missed": 0.001997716894977186,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "magnet@-0.12": {
+     "missed": 0.002262443438914019,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.03": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.06": {
+     "missed": 0.9853856562922869,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "current_sensor@0.1": {
+     "missed": 0.3685968819599109,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.15": {
+     "missed": 0.11169132579054253,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.25": {
+     "missed": 0.003107344632768405,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "current_sensor@0.4": {
+     "missed": 0.0015436863229392195,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.01": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.02": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "speed_sensor@-0.03": {
+     "missed": 0.8968185726569218,
+     "detected_at_end": 0.4,
+     "named_exactly": 0.2,
+     "in_candidate_set": 0.4
+    },
+    "speed_sensor@-0.05": {
+     "missed": 0.003036744609778319,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.08": {
+     "missed": 0.002832058906825252,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "speed_sensor@-0.12": {
+     "missed": 0.003038674033149169,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@1.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@2.0": {
+     "missed": 1.0,
+     "detected_at_end": 0.0,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.0
+    },
+    "temperature_sensor@3.0": {
+     "missed": 0.5160739687055477,
+     "detected_at_end": 0.2,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.2
+    },
+    "temperature_sensor@4.5": {
+     "missed": 0.014594279042615343,
+     "detected_at_end": 0.8,
+     "named_exactly": 0.0,
+     "in_candidate_set": 0.8
+    },
+    "temperature_sensor@6.0": {
+     "missed": 0.0046471100784200026,
+     "detected_at_end": 1.0,
+     "named_exactly": 0.8,
+     "in_candidate_set": 1.0
+    },
+    "temperature_sensor@9.0": {
+     "missed": 0.004262574595055413,
+     "detected_at_end": 1.0,
+     "named_exactly": 1.0,
+     "in_candidate_set": 1.0
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "anchored_no_nuisance_walk": {
+  "fault_reported": 0.9979617386958113,
+  "absorbed_as_healthy": 0.0013960569257623326,
+  "predicted_absorbed_fraction": 0.0
+ },
+ "slow_adaptation": {
+  "fault_reported": 0.506952821750518,
+  "absorbed_as_healthy": 0.491862569290832,
+  "predicted_absorbed_fraction": 0.5
+ },
+ "fast_adaptation": {
+  "fault_reported": 0.04432255993993456,
+  "absorbed_as_healthy": 0.9548710046843512,
+  "predicted_absorbed_fraction": 0.9615384615384616
+ }
+}
