@@ -1,0 +1,126 @@
+{
+  "schema": "machinepulse.p7-verification",
+  "version": 1,
+  "date": "2026-12-25",
+  "decision": "advance_research_candidate_not_deploy",
+  "pytest_environment": {
+    "PYTEST_DISABLE_PLUGIN_AUTOLOAD": "1",
+    "reason": "Nengo pytest hook is incompatible with pytest 9"
+  },
+  "python": {
+    "version": "3.12.16",
+    "executable": "C:/Users/My PC/OneDrive/Documents/Kimi/Workspaces/PulseTech/NeuroCore/.venv/Scripts/python.exe",
+    "packages": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "matplotlib": "3.11.2",
+      "pytest": "9.2.0",
+      "ruff": "0.17.8",
+      "PyWavelets_distribution": "1.10.0",
+      "pywt_module": "1.8.0"
+    },
+    "pywavelets_discrepancy": "Distribution metadata is 1.10.0 but pywt.__version__ and pywt/version.py remain 1.8.0 after a clean force reinstall without dependencies. Wavelet execution and full tests pass.",
+    "pip_check": "No broken requirements found.",
+    "required_p7_dependencies_missing": [],
+    "optional_dependencies_absent": [
+      "PySide6",
+      "torch",
+      "snntorch"
+    ],
+    "optional_dependency_note": "PySide6 absence skips the Studio UI test module. P7 does not require PySide6, torch, or snntorch."
+  },
+  "tests": {
+    "neurocore_p7": {
+      "passed": 61,
+      "failed": 0,
+      "lint": "passed",
+      "working_directory": ".worktrees/NeuroCore-P7"
+    },
+    "pulsetech_p7": {
+      "passed": 55,
+      "skipped": 1,
+      "failed": 0,
+      "wall_seconds_last_run": 37.80,
+      "lint": "passed",
+      "working_directory": ".worktrees/PulseTech-P7",
+      "pythonpath": "../NeuroCore-P7/src;src",
+      "skip": "Optional PySide6 Studio UI module"
+    },
+    "pulsetech_p7_focused": {
+      "passed": 10,
+      "failed": 0
+    },
+    "neurosafe_unchanged_with_p7_core": {
+      "passed": 702,
+      "skipped": 2,
+      "subtests_passed": 10,
+      "failed": 0,
+      "warnings": 267,
+      "wall_seconds": 76.12,
+      "working_directory": "NeuroSafe",
+      "pythonpath": "C:/Users/My PC/OneDrive/Documents/Kimi/Workspaces/PulseTech/.worktrees/NeuroCore-P7/src;src",
+      "source_modified": false,
+      "commit": "4dbe90878cef349a34aab176063489ffa300d3b5",
+      "branch": "feature/p3-temporal-neural-perception"
+    }
+  },
+  "synthetic_verified_aggregate": {
+    "seeds": [1, 7, 42],
+    "training_steps_per_episode": 256,
+    "rollout": "Replay from episode-start snapshot through declared rollout index, then prediction-only rollout.",
+    "p7": {
+      "unseen_rmse_mean": 0.0559456216671419,
+      "novel_rmse_mean": 0.06124002915697958,
+      "retention_rmse_mean": 0.03552276952388818,
+      "multi_step_h1_mean": 0.047999997950058215,
+      "multi_step_h4_mean": 0.07294032190717807,
+      "multi_step_h8_mean": 0.1115636466389226,
+      "update_frequency_mean": 0.3219601048469501,
+      "false_alarm_rate_mean": 0.11499966186515183,
+      "missed_deviation_rate_mean": 0.7312579637290325,
+      "calibration_coverage_error_mean": 0.25550952415656886
+    },
+    "best_adaptive_h8": "p7",
+    "persistence_one_step_rmse_mean": 0.03680701442308084,
+    "source": "reports/p7/summary.json"
+  },
+  "real_validation": {
+    "cwru": {
+      "p7_direct_balanced_accuracy": 0.9231824417009602,
+      "p7_direct_normal_rmse": 5.6946802713452325,
+      "p7_adaptation_balanced_accuracy": 0.8847736625514404,
+      "p7_adaptation_normal_rmse": 1.2327622385621326,
+      "p7_adaptation_update_frequency": 0.3220338983050847,
+      "persistence_balanced_accuracy": 0.6503904189089375,
+      "persistence_normal_rmse": 1.10256359780765
+    },
+    "paderborn": {
+      "p7_direct_balanced_accuracy": 0.9860672511350166,
+      "p7_direct_normal_rmse": 0.783511261488605,
+      "p7_adaptation_balanced_accuracy": 0.9830645161290322,
+      "p7_adaptation_normal_rmse": 0.8220185167718345,
+      "p7_adaptation_update_frequency": 0.3548387096774194,
+      "persistence_balanced_accuracy": 0.5432200925905217,
+      "persistence_normal_rmse": 1.2154613227058102
+    },
+    "causal_action_effect_evidence": false,
+    "action_effect_prediction": "not_evaluated_passive_recordings"
+  },
+  "resources": {
+    "p7_persistent_array_bytes": 2816,
+    "p7_transient_array_bytes": 3248,
+    "p7_prediction_multiply_adds": 30,
+    "p7_update_multiply_adds": 30,
+    "precision": "float64 NumPy",
+    "energy": "not_measured",
+    "hardware_energy_or_cycle_measurement": false
+  },
+  "figures": {
+    "synthetic_comparison.png": "Visually inspected; readable and consistent with reported results.",
+    "ablations.png": "Visually inspected; readable and consistent with reported results.",
+    "real_validation.png": "Visually inspected; readable and consistent with reported results."
+  },
+  "excluded_invalid_artifact": ".forensics/synthetic-invalid-rollout.json",
+  "source_modified_outside_p7_worktrees": false
+}
