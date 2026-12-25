@@ -26,6 +26,12 @@ from .platform.reporting import export_diagnostic_markdown, export_diagnostic_re
 from .platform.signal_processing import process_window
 from .platform.storage import MachinePulseStore
 from .simulation import SCENARIOS, MotorSimulator
+from .workbench import (
+    ExperimentConfig,
+    ExperimentStore,
+    P9Simulation,
+    reproducible_baseline,
+)
 
 
 def parser() -> argparse.ArgumentParser:
@@ -53,6 +59,13 @@ def parser() -> argparse.ArgumentParser:
     ), default="electric_motor")
     p8.add_argument("--output", type=Path, default=Path("artifacts/p8-diagnostic"))
     p8.add_argument("--sqlite", type=Path, default=Path("artifacts/p8-machinepulse.sqlite"))
+    p9 = commands.add_parser("p9-demo", help="run the P9 industrial workbench deterministic experiment")
+    p9.add_argument("--equipment-id", default="motor-p9-001")
+    p9.add_argument("--scenario", choices=("healthy", "variable_load", "sensor_dropout", "gradual_degradation", "sudden_fault"), default="healthy")
+    p9.add_argument("--seed", type=int, default=17)
+    p9.add_argument("--steps", type=int, default=300)
+    p9.add_argument("--sqlite", type=Path, default=Path("artifacts/p9-workbench.sqlite"))
+    p9.add_argument("--output", type=Path, default=Path("artifacts/p9-workbench"))
     return root
 
 
@@ -199,6 +212,73 @@ def main(argv: list[str] | None = None) -> None:
             "sqlite": str(args.sqlite),
             "json_report": str(json_path),
             "markdown_report": str(markdown_path),
+        }, indent=2))
+        return
+    if args.command == "p9-demo":
+        simulator = P9Simulation(seed=args.seed, equipment_id=args.equipment_id)
+        frames = simulator.replay(
+            scenario=args.scenario,
+            steps=args.steps,
+        )
+        config = ExperimentConfig(
+            experiment_id=f"p9-{args.scenario}-{args.seed}",
+            dataset_id=f"simulation:{args.scenario}",
+            equipment_id=args.equipment_id,
+            seed=args.seed,
+            model_name="moving_average_persistence",
+            model_version="1.0",
+            hyperparameters={"window": 5},
+            feature_config={"vibration": "raw"},
+            split_manifest={"train": "first_half", "test": "second_half", "overlap": False},
+        )
+        store = ExperimentStore(args.sqlite)
+        store.create(config)
+        result = reproducible_baseline(frames, seed=args.seed)
+        store.complete(config.experiment_id, result)
+        store.close()
+        args.output.mkdir(parents=True, exist_ok=True)
+        report = {
+            "experiment": config.experiment_id,
+            "scenario": args.scenario,
+            "seed": args.seed,
+            "source": "deterministic_simulation",
+            "equipment_id": args.equipment_id,
+            "frame_count": len(frames),
+            "ground_truth_counts": {
+                truth: sum(frame.ground_truth == truth for frame in frames)
+                for truth in sorted({frame.ground_truth for frame in frames})
+            },
+            "baseline": result,
+            "sqlite": str(args.sqlite),
+            "limitations": [
+                "Synthetic labels and signals only.",
+                "No real equipment field validation.",
+                "No remaining-useful-life claim.",
+            ],
+        }
+        json_path = args.output / "p9-experiment.json"
+        markdown_path = args.output / "p9-experiment.md"
+        json_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+        markdown_path.write_text(
+            "# P9 reproducible simulation experiment\n\n"
+            f"- Experiment: `{config.experiment_id}`\n"
+            f"- Scenario: `{args.scenario}`\n"
+            f"- Seed: `{args.seed}`\n"
+            f"- Frames: `{len(frames)}`\n"
+            f"- Source: deterministic simulation\n"
+            f"- Ground truth counts: `{report['ground_truth_counts']}`\n"
+            f"- Persistence MAE: `{result['persistence_mae']:.6f}`\n"
+            f"- Moving-average MAE: `{result['moving_average_mae']:.6f}`\n",
+            encoding="utf-8",
+        )
+        print(json.dumps({
+            "experiment": config.experiment_id,
+            "scenario": args.scenario,
+            "frames": len(frames),
+            "baseline": result,
+            "json_report": str(json_path),
+            "markdown_report": str(markdown_path),
+            "sqlite": str(args.sqlite),
         }, indent=2))
         return
     report = run_suite(tuple(args.seeds), tuple(args.scenarios))
