@@ -1,0 +1,23 @@
+{
+  "seed": 17,
+  "machines": [
+    {
+      "true_resistance": 1.5,
+      "estimated_resistance": 1.5819670779675752,
+      "identifiability": "identifiable",
+      "hypothesis_status": "ambiguous"
+    },
+    {
+      "true_resistance": 2.0,
+      "estimated_resistance": 2.081831868197459,
+      "identifiability": "identifiable",
+      "hypothesis_status": "ambiguous"
+    },
+    {
+      "true_resistance": 2.5,
+      "estimated_resistance": 2.5815679280205313,
+      "identifiability": "identifiable",
+      "hypothesis_status": "ambiguous"
+    }
+  ]
+}

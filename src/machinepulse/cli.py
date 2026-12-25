@@ -12,6 +12,8 @@ from neurocore import OperatingMode
 from .digital_twin import DCMotorFault, DCMotorParameters, DCMotorState, DCMotorTwin
 from .edge import MachinePulseEdge
 from .experiments import DEFAULT_SCENARIOS, export_csv, export_json, run_suite
+from .fault_hypothesis import rank_hypotheses
+from .intervention_lab import virtual_intervention
 from .platform import (
     CsvMotorAcquisition,
     DataIngestion,
@@ -73,6 +75,11 @@ def parser() -> argparse.ArgumentParser:
     p10.add_argument("--voltage", type=float, default=12.0)
     p10.add_argument("--load", type=float, default=0.05)
     p10.add_argument("--output", type=Path, default=Path("artifacts/p10-digital-twin"))
+    p11 = commands.add_parser("p11-demo", help="run the P11 physical intelligence lab")
+    p11.add_argument("--equipment-id", default="motor-p11-001")
+    p11.add_argument("--seed", type=int, default=17)
+    p11.add_argument("--steps", type=int, default=1000)
+    p11.add_argument("--output", type=Path, default=Path("artifacts/p11-physical-lab"))
     return root
 
 
@@ -220,6 +227,75 @@ def main(argv: list[str] | None = None) -> None:
             "json_report": str(json_path),
             "markdown_report": str(markdown_path),
         }, indent=2))
+        return
+    if args.command == "p11-demo":
+        parameters = DCMotorParameters(2.0, 0.01, 0.1, 0.1, 0.01, 0.02, 2.0, 100.0)
+        twin = DCMotorTwin(parameters)
+        state = DCMotorState(0.0, 0.0, 0.0, 25.0)
+        fault = DCMotorFault(friction_scale=1.5, load_torque_nm=0.05)
+        observations = []
+        for timestep in range(args.steps):
+            state = twin.step_rk4(
+                state,
+                dt_s=0.001,
+                voltage_v=12.0,
+                fault=fault,
+            )
+            observations.append((state.current_a, state.angular_velocity_rad_s, state.temperature_c))
+        _, hypothesis_status = rank_hypotheses(
+            speed_residual=-1.0,
+            current_residual=0.5,
+            temperature_residual=2.0,
+            sensor_health={"speed": 1.0, "current": 1.0, "temperature": 1.0},
+        )
+        intervention = virtual_intervention(
+            parameters,
+            DCMotorState(0.0, 0.0, 0.0, 25.0),
+            steps=100,
+            dt_s=0.001,
+            voltage_v=10.0,
+            load_torque_nm=0.02,
+            cooling_scale=0.8,
+        )
+        report = {
+            "equipment_id": args.equipment_id,
+            "seed": args.seed,
+            "source": "deterministic_simulation",
+            "final_state": {
+                "current_a": state.current_a,
+                "angular_velocity_rad_s": state.angular_velocity_rad_s,
+                "temperature_c": state.temperature_c,
+            },
+            "hypothesis_status": hypothesis_status,
+            "intervention": {
+                "parameters": intervention.intervention,
+                "constraints": intervention.constraints,
+                "final_with_intervention": intervention.final_with_intervention.__dict__,
+                "final_no_intervention": intervention.final_no_intervention.__dict__,
+            },
+            "limitations": [
+                "deterministic twin",
+                "no physical machine validation",
+                "no real intervention",
+                "hypotheses are not calibrated probabilities",
+            ],
+        }
+        args.output.mkdir(parents=True, exist_ok=True)
+        json_path = args.output / "p11-physical-lab.json"
+        markdown_path = args.output / "p11-physical-lab.md"
+        json_path.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+        markdown_path.write_text(
+            "# P11 physical intelligence lab\n\n"
+            f"- Equipment: `{args.equipment_id}`\n"
+            f"- Seed: `{args.seed}`\n"
+            f"- Final speed: `{state.angular_velocity_rad_s:.6f} rad/s`\n"
+            f"- Final current: `{state.current_a:.6f} A`\n"
+            f"- Final temperature: `{state.temperature_c:.6f} C`\n"
+            f"- Hypothesis status: `{hypothesis_status}`\n"
+            "- Source: deterministic simulation\n",
+            encoding="utf-8",
+        )
+        print(json.dumps({"json_report": str(json_path), "markdown_report": str(markdown_path), "final_state": report["final_state"]}, indent=2))
         return
     if args.command == "p10-demo":
         parameters = DCMotorParameters(
