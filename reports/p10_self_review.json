@@ -1,0 +1,20 @@
+[
+  {
+    "finding_id": "P10-SR-001",
+    "severity": "medium",
+    "finding": "DC motor twin is validated against analytical steady state but not physical data.",
+    "status": "documented"
+  },
+  {
+    "finding_id": "P10-SR-002",
+    "severity": "high",
+    "finding": "No real voltage/current/speed/temperature hardware measurement is available.",
+    "status": "blocked"
+  },
+  {
+    "finding_id": "P10-SR-003",
+    "severity": "medium",
+    "finding": "P9 P8/P9 tests remain a software-quality base, not physical validation.",
+    "status": "documented"
+  }
+]

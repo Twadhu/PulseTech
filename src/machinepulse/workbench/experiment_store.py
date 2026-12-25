@@ -16,14 +16,30 @@ def reproducible_baseline(frames: list, *, seed: int) -> dict:
     rng = np.random.default_rng(seed)
     speeds = np.asarray([frame.speed_rpm for frame in frames], dtype=float)
     loads = np.asarray([frame.load_nm for frame in frames], dtype=float)
-    vibrations = np.asarray([frame.vibration_g for frame in frames], dtype=float)
+    vibrations = np.asarray([
+        np.nan if frame.vibration_g is None else frame.vibration_g
+        for frame in frames
+    ], dtype=float)
     split = len(frames) // 2
-    moving = np.convolve(vibrations[:split], np.ones(5) / 5, mode="full")[: split]
-    persistence_mae = float(abs(vibrations[split:] - vibrations[split - 1:-1]).mean())
+    moving_predictions = []
+    persistence_predictions = []
+    for index in range(split, len(vibrations)):
+        history = vibrations[max(0, index - 5):index]
+        history = history[np.isfinite(history)]
+        moving_predictions.append(float(history.mean()) if len(history) else np.nan)
+        persistence_predictions.append(
+            float(vibrations[index - 1]) if np.isfinite(vibrations[index - 1]) else np.nan
+        )
+    moving_predictions = np.asarray(moving_predictions)
+    persistence_predictions = np.asarray(persistence_predictions)
+    targets = vibrations[split:]
+    valid_both = np.isfinite(targets) & np.isfinite(moving_predictions)
+    persistence_both = np.isfinite(targets) & np.isfinite(persistence_predictions)
+    persistence_mae = float(abs(targets[persistence_both] - persistence_predictions[persistence_both]).mean()) if persistence_both.any() else float("nan")
     noise = float(rng.normal(0, 0.001))
     return {
         "seed": seed,
-        "moving_average_mae": float(abs(vibrations[split:] - np.repeat(moving[-1], len(vibrations[split:]))).mean()),
+        "moving_average_mae": float(abs(targets[valid_both] - moving_predictions[valid_both]).mean()) if valid_both.any() else float("nan"),
         "persistence_mae": persistence_mae,
         "synthetic_noise_probe": noise,
         "split": {"train": split, "test": len(frames) - split},

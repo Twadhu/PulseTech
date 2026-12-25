@@ -1,0 +1,11 @@
+{
+  "cpu_demo": {
+    "equivalent_motor_state_fields": 4,
+    "state_float32_bytes": 16,
+    "parameters_float32_bytes": 32,
+    "event_queue_slots": 64,
+    "energy_claim": "not_measured"
+  },
+  "hardware": "estimated-only",
+  "no_physical_hardware_claim": true
+}

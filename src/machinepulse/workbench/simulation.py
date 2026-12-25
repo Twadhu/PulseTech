@@ -13,7 +13,7 @@ class SimulationFrame:
     timestamp_ns: int
     speed_rpm: float
     load_nm: float
-    vibration_g: float
+    vibration_g: float | None
     current_a: float
     temperature_c: float
     context: str
@@ -46,24 +46,27 @@ class P9Simulation:
             sensor_quality = 1.0
             if scenario == "sensor_dropout" and timestep % 37 == 0:
                 sensor_quality = 0.0
-                vibration = 0.0
+                vibration = None
                 context = "unknown"
             if scenario == "gradual_degradation" and timestep > 180:
-                vibration += (timestep - 180) * 0.0008
+                if vibration is not None:
+                    vibration += (timestep - 180) * 0.0008
                 truth = "degrading"
             if scenario == "sudden_fault" and timestep >= 220:
-                vibration += 0.20
+                if vibration is not None:
+                    vibration += 0.20
                 current += 2.0
                 truth = "fault"
-            if scenario == "noise" and timestep % 3 == 0:
+            if scenario == "noise" and timestep % 3 == 0 and vibration is not None:
                 vibration += float(rng.normal(0, 0.04))
-            vibration += float(rng.normal(0, 0.002))
+            if vibration is not None:
+                vibration += float(rng.normal(0, 0.002))
             frames.append(SimulationFrame(
                 timestep=timestep,
                 timestamp_ns=timestep * dt_ns,
                 speed_rpm=float(speed),
                 load_nm=float(load),
-                vibration_g=float(vibration),
+                vibration_g=None if vibration is None else float(vibration),
                 current_a=float(current),
                 temperature_c=float(temperature),
                 context=context,

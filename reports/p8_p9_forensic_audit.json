@@ -1,0 +1,47 @@
+[
+  {
+    "finding_id": "P10-AUD-001",
+    "source": "P9 simulation",
+    "severity": "high",
+    "evidence": "sensor_dropout sets vibration_g to 0.0 and context unknown.",
+    "reproduction": "Replay P9 sensor_dropout and inspect frame.vibration_g.",
+    "proposed_correction": "Represent missing vibration as None and quality 0.0; never substitute 0.0.",
+    "regression_test": "test_missing_sensor_is_none"
+  },
+  {
+    "finding_id": "P10-AUD-002",
+    "source": "P9 reproducible_baseline",
+    "severity": "medium",
+    "evidence": "Moving-average baseline repeats the last training convolution value and does not maintain a real test-time moving window.",
+    "reproduction": "Run reproducible_baseline on changing vibration and inspect MAE.",
+    "proposed_correction": "Compute a chronological baseline over a held-out test window.",
+    "regression_test": "test_moving_average_uses_test_history"
+  },
+  {
+    "finding_id": "P10-AUD-003",
+    "source": "P9 ExperimentStore",
+    "severity": "medium",
+    "evidence": "Experiment results and configs are plaintext SQLite rows without integrity or input hashes.",
+    "reproduction": "Create an experiment and inspect the SQLite tables.",
+    "proposed_correction": "Add config SHA, result SHA, timestamps and foreign-key constraints.",
+    "regression_test": "test_experiment_integrity_hash"
+  },
+  {
+    "finding_id": "P10-AUD-004",
+    "source": "P9 P8 DiagnosticEngine",
+    "severity": "medium",
+    "evidence": "Hard-coded RMS/crest/kurtosis thresholds are not calibrated or equipment-specific.",
+    "reproduction": "Run the P8 diagnostic at unchanged data and observe thresholds.",
+    "proposed_correction": "Make thresholds equipment/model profiles and report calibration limitations.",
+    "regression_test": "test_threshold_is_profile_configured"
+  },
+  {
+    "finding_id": "P10-AUD-005",
+    "source": "P9 Studio",
+    "severity": "low",
+    "evidence": "Studio snapshot is not connected to live equipment inventory or diagnostic tables.",
+    "reproduction": "Use Studio and inspect equipment fields.",
+    "proposed_correction": "Bind Studio to repository SQLite and explicit data provenance.",
+    "regression_test": "test_studio_snapshot_from_store"
+  }
+]
