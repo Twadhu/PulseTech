@@ -1,0 +1,488 @@
+{
+  "schema": "machinepulse.p8-verification-results",
+  "version": 1,
+  "decision": "Redesign",
+  "decision_rule": "Any missed frozen primary criterion means Redesign; no candidate passed all seven.",
+  "pytest_plugin_autoload": "disabled",
+  "tests": {
+    "neurocore": {
+      "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=src python -m pytest -q",
+      "working_directory": ".worktrees/NeuroCore-P8",
+      "exit_code": 0,
+      "summary": "70 passed, 1 xfailed in 10.29s",
+      "passed": 70,
+      "xfailed": 1,
+      "strict_xfail_meaning": "Random-model Q16.16 extended adaptive probe fails its pre-registered numerical target."
+    },
+    "pulsetech": {
+      "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=../NeuroCore-P8/src;src python -m pytest -q",
+      "working_directory": ".worktrees/PulseTech-P8",
+      "exit_code": 0,
+      "summary": "71 passed, 1 skipped in 34.62s",
+      "passed": 71,
+      "skipped": 1
+    },
+    "neurosafe_unchanged": {
+      "command": "PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 PYTHONPATH=<absolute NeuroCore-P8/src>;src python -m pytest -q",
+      "working_directory": "NeuroSafe",
+      "exit_code": 0,
+      "summary": "702 passed, 2 skipped, 267 warnings, 10 subtests passed in 50.91s",
+      "passed": 702,
+      "skipped": 2,
+      "warnings": 267,
+      "subtests": 10,
+      "source_modifications": 0,
+      "safety_interpretation": "Software compatibility only; not medical or physical safety evidence."
+    },
+    "ruff_neurocore": {
+      "command": "python -m ruff check src tests",
+      "exit_code": 0,
+      "summary": "All checks passed!"
+    },
+    "ruff_pulsetech": {
+      "command": "python -m ruff check src tests scripts/generate_p8_figures.py scripts/audit_p8.py scripts/build_p8_verification.py",
+      "exit_code": 0,
+      "summary": "All checks passed!"
+    }
+  },
+  "environment": {
+    "python_executable": "C:\\Users\\My PC\\OneDrive\\Documents\\Kimi\\Workspaces\\PulseTech\\NeuroCore\\.venv\\Scripts\\python.exe",
+    "python_version": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.5.5",
+    "pip_check": "No broken requirements found.",
+    "pywavelets_metadata": "1.10.0",
+    "pywavelets_runtime": "1.8.0",
+    "pywavelets_discrepancy_unresolved": true,
+    "optional_packages": {
+      "PySide6": false,
+      "torch": false,
+      "snntorch": false,
+      "nengo": true,
+      "brian2": true,
+      "lava": false
+    },
+    "host_compiler": "MSVC 14.41",
+    "gcc_clang_arm_cross_compiler_found": false
+  },
+  "independent_audit": {
+    "artifact": "reports/p8/independent_audit.json",
+    "candidates_recomputed": 9,
+    "rollout_initialization_max_abs_squared_error_difference": 0.0,
+    "fault_episode_calibration_rejected": true,
+    "fault_segment_learning_requests": 22,
+    "fault_segment_learning_authorizations": 0,
+    "fault_segment_shared_weights_unchanged": true,
+    "fault_segment_adapter_weights_and_variance_unchanged": true,
+    "fault_segment_monitor_calibration_unchanged": true,
+    "json_checkpoint_next_step_exact_match": true,
+    "transient_session_state_may_change_during_faults": true,
+    "random_model_q16_stress": {
+      "steps": 2000,
+      "max_abs_prediction_error": 0.06667607853931654,
+      "target": 0.005,
+      "target_pass": false,
+      "first_update_decision_mismatch_zero_based_step": 1705,
+      "saturations": 0,
+      "int64_overflows": 0,
+      "finite_state": true,
+      "interpretation": "Deliberate adverse random-model probe; failure is retained and not generalized to the trained conservative probe."
+    },
+    "corrected_findings": [
+      {
+        "finding": "Real-data interval coverage included missing channels and all-missing samples could enter counts.",
+        "impact_on_cached_results": "None: cached real target episodes use all-ones health masks.",
+        "correction": "Filter coverage to healthy channels and abstain all-missing samples; regression added and real artifacts regenerated."
+      }
+    ]
+  },
+  "final_candidates": {
+    "p8_global_rms": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.34132093108834183,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4572559970002839,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2476575199779112,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.1354738669296947,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.21422067608270434,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.08269073908712168,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_global_robust": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.3464050399126582,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.45847207252102623,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2936848170217846,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.1346479035197335,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.21102866011464044,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.07989889330787067,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_entity_robust": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.3552587091705182,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4560919967389075,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.2935394478008124,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.1359554505805271,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.20743265213060855,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.08142617067213229,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_unsigned_sequential": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.4148143039367449,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.37978533178597773,
+          "target": 0.4,
+          "pass": true
+        },
+        "calibration_coverage_error": {
+          "value": 0.2935394478008124,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.135120691525009,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.20264144096576384,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.08219409194475699,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_signed_cusum": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.40382198310161954,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.38929990951441035,
+          "target": 0.4,
+          "pass": true
+        },
+        "calibration_coverage_error": {
+          "value": 0.2935394478008124,
+          "target": 0.1,
+          "pass": false
+        },
+        "h8_rmse": {
+          "value": 0.12549460844607158,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.22181511286045144,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.07146471711265408,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_aux_conservative": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.04078559901684402,
+          "target": 0.05,
+          "pass": true
+        },
+        "missed_deviation_rate": {
+          "value": 0.7704782240282481,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.02017498811871967,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.09414396055387213,
+          "target": 0.11714182897,
+          "pass": true
+        },
+        "update_frequency": {
+          "value": 0.29536013184052734,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.046947188591220504,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_aux_sensitive": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.08639261599861164,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.6781014965418837,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.01620542988509781,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.09439539861080691,
+          "target": 0.11714182897,
+          "pass": true
+        },
+        "update_frequency": {
+          "value": 0.2869776967107868,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.04726331122354798,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_aux_conformal": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.04078559901684402,
+          "target": 0.05,
+          "pass": true
+        },
+        "missed_deviation_rate": {
+          "value": 0.7704782240282481,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.01834399000009692,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.09414396055387213,
+          "target": 0.11714182897,
+          "pass": true
+        },
+        "update_frequency": {
+          "value": 0.29536013184052734,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.046947188591220504,
+          "target": 0.0615401838,
+          "pass": true
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    },
+    "p8_aux_tradeoff": {
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true,
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.2256532156007136,
+          "target": 0.05,
+          "pass": false
+        },
+        "missed_deviation_rate": {
+          "value": 0.4117793630777502,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.09201346636635288,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.12419794649147298,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.2378015432061728,
+          "target": 0.4,
+          "pass": true
+        },
+        "unseen_rmse": {
+          "value": 0.07437897476708215,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.022377180703795074,
+          "target": 0.0390750465,
+          "pass": true
+        }
+      }
+    }
+  },
+  "artifact_sha256": {
+    "synthetic_final.json": "c27eef372e9a904620d5b6e32d1e0d5fbd5fb6d5f935505d24ec2d0cb73d2b5e",
+    "real.json": "59a15835e989c082675e4e779f96bc903952cd90a134bca94a6d739937c69c9e",
+    "numerics.json": "5f3cf1de9efff23cf30eae615c44f4813c70e7ae5c4f8170a726ccfa68ef3731",
+    "independent_audit.json": "4f634ca7fbc1e24e6a6a2af21a2c59ca733a0239dc5ad9b73474cd34ac5a6f04",
+    "synthetic_development.json": "a5e111cb7326627ca16b79b681f8a59ff6bca61b044453a4ab5a10e9d0c658ea",
+    "synthetic-tradeoff.json": "2f1750e081cd5fcbfea8f586a24f434ad8c87b5a3350fbb9a868c84dec265d85",
+    "calibration_forensics.json": "6b5e5dc5a8b01b903cc31068f26c8f30a5944171c5675581079f5f04c7d06db6"
+  },
+  "limitations": [
+    "No independent-bearing validation: CWRU identities unavailable; Paderborn K001 overlaps source/target.",
+    "Passive recordings provide no causal action-effect evidence.",
+    "Random-model Q16.16 extended adaptive stress fails the 0.005 prediction-error target.",
+    "No cross-compiled firmware, physical MCU/FPGA execution, target timing, or energy measurement.",
+    "Array payloads exclude object/allocator/code/serialization overhead; session growth must be bounded in production.",
+    "PyWavelets installed metadata is 1.10.0 while runtime pywt.__version__ is 1.8.0.",
+    "Software tests do not establish medical or physical safety."
+  ],
+  "energy": "not_measured"
+}

@@ -1,0 +1,315 @@
+{
+  "configuration": {
+    "seeds": [
+      1
+    ],
+    "length": 96,
+    "candidates": [
+      "p8_aux_conservative",
+      "p8_aux_sensitive"
+    ],
+    "expanded": true,
+    "thresholds": "normal source calibration only; frozen p95",
+    "physical_prediction": "P7 with monitor-authorized normal-only adaptation",
+    "auxiliary_intervals": "coverage applies to auxiliary detection predictor",
+    "test_labels_used_for_training_calibration_or_thresholds": false,
+    "energy": "not_measured"
+  },
+  "aggregates": {
+    "p8_aux_conservative": {
+      "false_alarm_rate": 0.007142857142857143,
+      "missed_deviation_rate": 0.959349593495935,
+      "calibration_coverage_error": 0.04227799227799234,
+      "h8_rmse": 0.15449051692232263,
+      "update_frequency": 0.4583333333333333,
+      "unseen_rmse": 0.07617200768602744,
+      "retention_rmse": 0.051802847903625375,
+      "novel_physical_rmse": 0.07626507738750406,
+      "novel_auxiliary_rmse": 0.02446430759979769,
+      "pooled_false_alarm_rate": 0.007142857142857143,
+      "pooled_missed_deviation_rate": 0.959349593495935,
+      "seeds": [
+        1
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.007142857142857143,
+          "std": 0.0,
+          "min": 0.007142857142857143,
+          "max": 0.007142857142857143,
+          "descriptive_95_interval": [
+            0.007142857142857143,
+            0.007142857142857143
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.959349593495935,
+          "std": 0.0,
+          "min": 0.959349593495935,
+          "max": 0.959349593495935,
+          "descriptive_95_interval": [
+            0.959349593495935,
+            0.959349593495935
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.04227799227799234,
+          "std": 0.0,
+          "min": 0.04227799227799234,
+          "max": 0.04227799227799234,
+          "descriptive_95_interval": [
+            0.04227799227799234,
+            0.04227799227799234
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.15449051692232263,
+          "std": 0.0,
+          "min": 0.15449051692232263,
+          "max": 0.15449051692232263,
+          "descriptive_95_interval": [
+            0.15449051692232263,
+            0.15449051692232263
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.4583333333333333,
+          "std": 0.0,
+          "min": 0.4583333333333333,
+          "max": 0.4583333333333333,
+          "descriptive_95_interval": [
+            0.4583333333333333,
+            0.4583333333333333
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.07617200768602744,
+          "std": 0.0,
+          "min": 0.07617200768602744,
+          "max": 0.07617200768602744,
+          "descriptive_95_interval": [
+            0.07617200768602744,
+            0.07617200768602744
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.051802847903625375,
+          "std": 0.0,
+          "min": 0.051802847903625375,
+          "max": 0.051802847903625375,
+          "descriptive_95_interval": [
+            0.051802847903625375,
+            0.051802847903625375
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.07626507738750406,
+          "std": 0.0,
+          "min": 0.07626507738750406,
+          "max": 0.07626507738750406,
+          "descriptive_95_interval": [
+            0.07626507738750406,
+            0.07626507738750406
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.02446430759979769,
+          "std": 0.0,
+          "min": 0.02446430759979769,
+          "max": 0.02446430759979769,
+          "descriptive_95_interval": [
+            0.02446430759979769,
+            0.02446430759979769
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.007142857142857143,
+          "target": 0.05,
+          "pass": true
+        },
+        "missed_deviation_rate": {
+          "value": 0.959349593495935,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.04227799227799234,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.15449051692232263,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.4583333333333333,
+          "target": 0.4,
+          "pass": false
+        },
+        "unseen_rmse": {
+          "value": 0.07617200768602744,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.051802847903625375,
+          "target": 0.0390750465,
+          "pass": false
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    },
+    "p8_aux_sensitive": {
+      "false_alarm_rate": 0.0,
+      "missed_deviation_rate": 0.8943089430894309,
+      "calibration_coverage_error": 0.038416988416988485,
+      "h8_rmse": 0.15449051692232263,
+      "update_frequency": 0.4583333333333333,
+      "unseen_rmse": 0.07617200768602744,
+      "retention_rmse": 0.051802847903625375,
+      "novel_physical_rmse": 0.07626507738750406,
+      "novel_auxiliary_rmse": 0.02446430759979769,
+      "pooled_false_alarm_rate": 0.0,
+      "pooled_missed_deviation_rate": 0.8943089430894309,
+      "seeds": [
+        1
+      ],
+      "dispersion": {
+        "false_alarm_rate": {
+          "mean": 0.0,
+          "std": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "descriptive_95_interval": [
+            0.0,
+            0.0
+          ]
+        },
+        "missed_deviation_rate": {
+          "mean": 0.8943089430894309,
+          "std": 0.0,
+          "min": 0.8943089430894309,
+          "max": 0.8943089430894309,
+          "descriptive_95_interval": [
+            0.8943089430894309,
+            0.8943089430894309
+          ]
+        },
+        "calibration_coverage_error": {
+          "mean": 0.038416988416988485,
+          "std": 0.0,
+          "min": 0.038416988416988485,
+          "max": 0.038416988416988485,
+          "descriptive_95_interval": [
+            0.038416988416988485,
+            0.038416988416988485
+          ]
+        },
+        "h8_rmse": {
+          "mean": 0.15449051692232263,
+          "std": 0.0,
+          "min": 0.15449051692232263,
+          "max": 0.15449051692232263,
+          "descriptive_95_interval": [
+            0.15449051692232263,
+            0.15449051692232263
+          ]
+        },
+        "update_frequency": {
+          "mean": 0.4583333333333333,
+          "std": 0.0,
+          "min": 0.4583333333333333,
+          "max": 0.4583333333333333,
+          "descriptive_95_interval": [
+            0.4583333333333333,
+            0.4583333333333333
+          ]
+        },
+        "unseen_rmse": {
+          "mean": 0.07617200768602744,
+          "std": 0.0,
+          "min": 0.07617200768602744,
+          "max": 0.07617200768602744,
+          "descriptive_95_interval": [
+            0.07617200768602744,
+            0.07617200768602744
+          ]
+        },
+        "retention_rmse": {
+          "mean": 0.051802847903625375,
+          "std": 0.0,
+          "min": 0.051802847903625375,
+          "max": 0.051802847903625375,
+          "descriptive_95_interval": [
+            0.051802847903625375,
+            0.051802847903625375
+          ]
+        },
+        "novel_physical_rmse": {
+          "mean": 0.07626507738750406,
+          "std": 0.0,
+          "min": 0.07626507738750406,
+          "max": 0.07626507738750406,
+          "descriptive_95_interval": [
+            0.07626507738750406,
+            0.07626507738750406
+          ]
+        },
+        "novel_auxiliary_rmse": {
+          "mean": 0.02446430759979769,
+          "std": 0.0,
+          "min": 0.02446430759979769,
+          "max": 0.02446430759979769,
+          "descriptive_95_interval": [
+            0.02446430759979769,
+            0.02446430759979769
+          ]
+        }
+      },
+      "acceptance_checks": {
+        "false_alarm_rate": {
+          "value": 0.0,
+          "target": 0.05,
+          "pass": true
+        },
+        "missed_deviation_rate": {
+          "value": 0.8943089430894309,
+          "target": 0.4,
+          "pass": false
+        },
+        "calibration_coverage_error": {
+          "value": 0.038416988416988485,
+          "target": 0.1,
+          "pass": true
+        },
+        "h8_rmse": {
+          "value": 0.15449051692232263,
+          "target": 0.11714182897,
+          "pass": false
+        },
+        "update_frequency": {
+          "value": 0.4583333333333333,
+          "target": 0.4,
+          "pass": false
+        },
+        "unseen_rmse": {
+          "value": 0.07617200768602744,
+          "target": 0.0615401838,
+          "pass": false
+        },
+        "retention_rmse": {
+          "value": 0.051802847903625375,
+          "target": 0.0390750465,
+          "pass": false
+        }
+      },
+      "all_primary_targets_pass": false,
+      "resource_budget_pass": true
+    }
+  }
+}
+Saved C:\Users\My PC\OneDrive\Documents\kimi\Workspaces\PulseTech\.worktrees\PulseTech-P8\reports\p8\smoke.json

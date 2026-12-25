@@ -1,0 +1,5 @@
+steps=2000
+q16_saturations=0
+q16_int64_overflows=0
+double_state_bytes=680
+q16_state_bytes=368
