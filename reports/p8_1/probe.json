@@ -1,0 +1,644 @@
+{
+  "schema": "machinepulse.p8-1-development-probe",
+  "results": [
+    {
+      "seed": 1,
+      "alpha": 0.02,
+      "mode": "level",
+      "novel": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.13333333333333333,
+        "missed": null,
+        "normal_scores_p95": 1.9724091842897589
+      },
+      "deviation": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.12626262626262627,
+        "missed": 0.8045977011494253,
+        "normal_scores_p95": 2.152908188560852
+      },
+      "extended_normal": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.16599732262382866,
+        "missed": null,
+        "normal_scores_p95": 2.056746179586392
+      },
+      "legitimate_transition": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.42276422764227645,
+        "missed": null,
+        "normal_scores_p95": 3.2823603701211863
+      },
+      "sensor_bias": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.5074626865671642,
+        "missed": 0.8421052631578947,
+        "normal_scores_p95": 2.8210177053958208
+      },
+      "sensor_drift": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.0196078431372549,
+        "missed": 1.0,
+        "normal_scores_p95": 1.4832229549247022
+      },
+      "gradual_deviation": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 1.4288678116832925
+      },
+      "combined_disturbance": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.008771929824561403,
+        "missed": 1.0,
+        "normal_scores_p95": 1.5268117328850657
+      },
+      "low_noise": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.06097560975609756,
+        "missed": null,
+        "normal_scores_p95": 1.6398427151727173
+      },
+      "high_noise": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.16129032258064516,
+        "missed": null,
+        "normal_scores_p95": 1.9790823660375845
+      },
+      "variable_action_delay": {
+        "threshold": 1.620814144016816,
+        "false_alarm": 0.6774193548387096,
+        "missed": null,
+        "normal_scores_p95": 2.5585549947702564
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.02,
+      "mode": "innovation",
+      "novel": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.39481573406755
+      },
+      "deviation": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.005050505050505051,
+        "missed": 0.9942528735632183,
+        "normal_scores_p95": 1.854870523656913
+      },
+      "extended_normal": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0321285140562249,
+        "missed": null,
+        "normal_scores_p95": 1.8570624884677467
+      },
+      "legitimate_transition": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.24796747967479674,
+        "missed": null,
+        "normal_scores_p95": 3.1017318954111963
+      },
+      "sensor_bias": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 0.6754385964912281,
+        "normal_scores_p95": 2.105160282871043
+      },
+      "sensor_drift": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 0.9452054794520548,
+        "normal_scores_p95": 1.938056390918688
+      },
+      "gradual_deviation": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 1.3327206939648846
+      },
+      "combined_disturbance": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 1.4777550688799355
+      },
+      "low_noise": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.1842170977890194
+      },
+      "high_noise": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.004032258064516129,
+        "missed": null,
+        "normal_scores_p95": 1.386037916817949
+      },
+      "variable_action_delay": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.04838709677419355,
+        "missed": null,
+        "normal_scores_p95": 1.9711135896409169
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.02,
+      "mode": "opponent",
+      "novel": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.05,
+        "missed": null,
+        "normal_scores_p95": 1.9724091842897589
+      },
+      "deviation": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.04040404040404041,
+        "missed": 0.8390804597701149,
+        "normal_scores_p95": 2.1671525380012864
+      },
+      "extended_normal": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.12315930388219545,
+        "missed": null,
+        "normal_scores_p95": 2.1130203034568265
+      },
+      "legitimate_transition": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.4878048780487805,
+        "missed": null,
+        "normal_scores_p95": 3.292805486964436
+      },
+      "sensor_bias": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.5,
+        "missed": 0.5614035087719298,
+        "normal_scores_p95": 2.8309941313450944
+      },
+      "sensor_drift": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 0.9452054794520548,
+        "normal_scores_p95": 1.938056390918688
+      },
+      "gradual_deviation": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 1.4445705231633987
+      },
+      "combined_disturbance": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 1.5480249423837817
+      },
+      "low_noise": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.6513103796178519
+      },
+      "high_noise": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.06048387096774194,
+        "missed": null,
+        "normal_scores_p95": 1.981808305999809
+      },
+      "variable_action_delay": {
+        "threshold": 1.9725745281627054,
+        "false_alarm": 0.6612903225806451,
+        "missed": null,
+        "normal_scores_p95": 2.5629781573983275
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.05,
+      "mode": "level",
+      "novel": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.13333333333333333,
+        "missed": null,
+        "normal_scores_p95": 1.921200820592009
+      },
+      "deviation": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.030303030303030304,
+        "missed": 0.7471264367816092,
+        "normal_scores_p95": 2.3039179508096175
+      },
+      "extended_normal": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.29451137884872824,
+        "missed": null,
+        "normal_scores_p95": 2.28055911717539
+      },
+      "legitimate_transition": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.5650406504065041,
+        "missed": null,
+        "normal_scores_p95": 3.7528973678785382
+      },
+      "sensor_bias": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.6492537313432836,
+        "missed": 0.7280701754385965,
+        "normal_scores_p95": 3.127162451424096
+      },
+      "sensor_drift": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.23529411764705882,
+        "missed": 1.0,
+        "normal_scores_p95": 1.83863624785151
+      },
+      "gradual_deviation": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.05263157894736842,
+        "missed": 0.8109452736318408,
+        "normal_scores_p95": 1.9025050252351479
+      },
+      "combined_disturbance": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.14912280701754385,
+        "missed": 0.835820895522388,
+        "normal_scores_p95": 2.1469650150547146
+      },
+      "low_noise": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.17073170731707318,
+        "missed": null,
+        "normal_scores_p95": 2.2197879683802078
+      },
+      "high_noise": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.29838709677419356,
+        "missed": null,
+        "normal_scores_p95": 2.5581191247419137
+      },
+      "variable_action_delay": {
+        "threshold": 1.6323809968482514,
+        "false_alarm": 0.6532258064516129,
+        "missed": null,
+        "normal_scores_p95": 2.8582167316217775
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.05,
+      "mode": "innovation",
+      "novel": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.3278712233984797
+      },
+      "deviation": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.05555555555555555,
+        "missed": 0.9770114942528736,
+        "normal_scores_p95": 2.8284618052026493
+      },
+      "extended_normal": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.08701472556894244,
+        "missed": null,
+        "normal_scores_p95": 3.44369696572705
+      },
+      "legitimate_transition": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.17886178861788618,
+        "missed": null,
+        "normal_scores_p95": 3.852441493071219
+      },
+      "sensor_bias": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 0.9736842105263158,
+        "normal_scores_p95": 2.6839496818343322
+      },
+      "sensor_drift": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 2.8406379149295704
+      },
+      "gradual_deviation": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 0.9601990049751243,
+        "normal_scores_p95": 2.63810397449538
+      },
+      "combined_disturbance": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 2.549915013349377
+      },
+      "low_noise": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.6596794410951956
+      },
+      "high_noise": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.7442443764707518
+      },
+      "variable_action_delay": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.03225806451612903,
+        "missed": null,
+        "normal_scores_p95": 2.4842728894557853
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.05,
+      "mode": "opponent",
+      "novel": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.3278712233984797
+      },
+      "deviation": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.05555555555555555,
+        "missed": 0.9712643678160919,
+        "normal_scores_p95": 2.868259827295074
+      },
+      "extended_normal": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.08701472556894244,
+        "missed": null,
+        "normal_scores_p95": 3.44369696572705
+      },
+      "legitimate_transition": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.22357723577235772,
+        "missed": null,
+        "normal_scores_p95": 3.9353989410068824
+      },
+      "sensor_bias": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.11940298507462686,
+        "missed": 0.9736842105263158,
+        "normal_scores_p95": 3.168603625862275
+      },
+      "sensor_drift": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 2.8406379149295704
+      },
+      "gradual_deviation": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 0.9601990049751243,
+        "normal_scores_p95": 2.63810397449538
+      },
+      "combined_disturbance": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 2.5810791974589025
+      },
+      "low_noise": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.2342634685858527
+      },
+      "high_noise": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.565699016100388
+      },
+      "variable_action_delay": {
+        "threshold": 3.0706543670968367,
+        "false_alarm": 0.04032258064516129,
+        "missed": null,
+        "normal_scores_p95": 2.8710011888732607
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.1,
+      "mode": "level",
+      "novel": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.12222222222222222,
+        "missed": null,
+        "normal_scores_p95": 1.9796044747466912
+      },
+      "deviation": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.03535353535353535,
+        "missed": 0.6954022988505747,
+        "normal_scores_p95": 2.4643270077815296
+      },
+      "extended_normal": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.32663989290495316,
+        "missed": null,
+        "normal_scores_p95": 2.515512315651535
+      },
+      "legitimate_transition": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.4959349593495935,
+        "missed": null,
+        "normal_scores_p95": 4.000020889291349
+      },
+      "sensor_bias": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.5895522388059702,
+        "missed": 0.5789473684210527,
+        "normal_scores_p95": 3.245806635706377
+      },
+      "sensor_drift": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.19607843137254902,
+        "missed": 1.0,
+        "normal_scores_p95": 2.0193661288313067
+      },
+      "gradual_deviation": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.04678362573099415,
+        "missed": 0.8208955223880597,
+        "normal_scores_p95": 2.0833411086123608
+      },
+      "combined_disturbance": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.15789473684210525,
+        "missed": 0.8656716417910447,
+        "normal_scores_p95": 2.373386761822173
+      },
+      "low_noise": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.21951219512195122,
+        "missed": null,
+        "normal_scores_p95": 2.374562587335937
+      },
+      "high_noise": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.3387096774193548,
+        "missed": null,
+        "normal_scores_p95": 2.7208754231308645
+      },
+      "variable_action_delay": {
+        "threshold": 1.7895007566674566,
+        "false_alarm": 0.43548387096774194,
+        "missed": null,
+        "normal_scores_p95": 2.940930761152121
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.1,
+      "mode": "innovation",
+      "novel": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.9963449076684068
+      },
+      "deviation": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.08080808080808081,
+        "missed": 0.9712643678160919,
+        "normal_scores_p95": 3.609808885869501
+      },
+      "extended_normal": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.14056224899598393,
+        "missed": null,
+        "normal_scores_p95": 5.130808138883714
+      },
+      "legitimate_transition": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.14227642276422764,
+        "missed": null,
+        "normal_scores_p95": 4.210076420418552
+      },
+      "sensor_bias": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 1.0,
+        "normal_scores_p95": 3.1006988051327546
+      },
+      "sensor_drift": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 0.9863013698630136,
+        "normal_scores_p95": 3.138748202851643
+      },
+      "gradual_deviation": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 0.8656716417910447,
+        "normal_scores_p95": 3.903542903646857
+      },
+      "combined_disturbance": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 0.9552238805970149,
+        "normal_scores_p95": 3.2365401594091145
+      },
+      "low_noise": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.9633991890334475
+      },
+      "high_noise": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 1.943413898615946
+      },
+      "variable_action_delay": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.008064516129032258,
+        "missed": null,
+        "normal_scores_p95": 2.6721497383669064
+      }
+    },
+    {
+      "seed": 1,
+      "alpha": 0.1,
+      "mode": "opponent",
+      "novel": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.9963449076684068
+      },
+      "deviation": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.08080808080808081,
+        "missed": 0.9655172413793104,
+        "normal_scores_p95": 3.65506424361545
+      },
+      "extended_normal": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.14056224899598393,
+        "missed": null,
+        "normal_scores_p95": 5.130808138883714
+      },
+      "legitimate_transition": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.2073170731707317,
+        "missed": null,
+        "normal_scores_p95": 4.261891601192667
+      },
+      "sensor_bias": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.014925373134328358,
+        "missed": 1.0,
+        "normal_scores_p95": 3.2880380865333576
+      },
+      "sensor_drift": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 0.9863013698630136,
+        "normal_scores_p95": 3.138748202851643
+      },
+      "gradual_deviation": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 0.8656716417910447,
+        "normal_scores_p95": 3.903542903646857
+      },
+      "combined_disturbance": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": 0.9552238805970149,
+        "normal_scores_p95": 3.2874351446976964
+      },
+      "low_noise": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.374562587335937
+      },
+      "high_noise": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.0,
+        "missed": null,
+        "normal_scores_p95": 2.7393739393650005
+      },
+      "variable_action_delay": {
+        "threshold": 3.4861634351239497,
+        "false_alarm": 0.016129032258064516,
+        "missed": null,
+        "normal_scores_p95": 2.9527704571455
+      }
+    }
+  ]
+}

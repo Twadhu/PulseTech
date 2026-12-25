@@ -1,0 +1,49 @@
+{
+  "schema": "machinepulse.p8-1-targeted-recovery-summary",
+  "decision": "Redesign",
+  "detector_development": {
+    "seed": 1,
+    "length": 128,
+    "independent_holdout": false,
+    "conservative": {
+      "false_alarm": 0.005555555555555556,
+      "missed_deviation": 0.8160919540229885,
+      "sensor_bias_missed": 0.9122807017543859,
+      "sensor_drift_missed": 0.9931506849315068,
+      "gradual_missed": 0.7960199004975125,
+      "combined_missed": 0.9029850746268657,
+      "legitimate_transition_false_alarm": 0.09349593495934959,
+      "extended_normal_false_alarm": 0.12315930388219545
+    },
+    "euler_consistency_alpha_0_05": {
+      "false_alarm": 0.29285714285714287,
+      "missed_deviation": 0.4676258992805755,
+      "sensor_bias_missed": 0.22448979591836735,
+      "sensor_drift_missed": 0.21428571428571427,
+      "gradual_missed": 0.3157894736842105,
+      "combined_missed": 0.6403508771929824,
+      "legitimate_transition_false_alarm": 0.3076923076923077,
+      "extended_normal_false_alarm": 0.5435139573070608,
+      "accepted": false
+    },
+    "real_data_evaluation": "not run because synthetic evidence did not justify it"
+  },
+  "robust_gate": {
+    "frozen_margin": 0.01,
+    "unguarded_original_maximum_error": 0.06667607853931654,
+    "guarded_original_maximum_error": 0.00017292183121696975,
+    "fresh_holdouts": [
+      {"model_seed": 181, "observation_seed": 183, "maximum_error": 0.0003022686476091274, "update_mismatch": null},
+      {"model_seed": 281, "observation_seed": 283, "maximum_error": 0.0002993716241607748, "update_mismatch": null},
+      {"model_seed": 381, "observation_seed": 383, "maximum_error": 0.00021849563661223426, "update_mismatch": null}
+    ],
+    "saturations": 0,
+    "int64_overflows": 0,
+    "worst_case_equivalence_proven": false
+  },
+  "verification": {
+    "neurocore_full_regression": "71 passed, 1 xfailed",
+    "focused_numerical_regression": "3 passed, 1 xfailed",
+    "ruff": "passed in both repositories"
+  }
+}
