@@ -1,0 +1,113 @@
+{
+ "commissioning, Kt and Ke free, load constant, J unknown (V,i,w)": {
+  "unknowns": 11,
+  "rank": 10,
+  "deficiency": 1,
+  "not_identifiable": [
+   "Kt"
+  ]
+ },
+ "commissioning, reciprocity Kt=Ke, load constant, J unknown (V,i,w)": {
+  "unknowns": 10,
+  "rank": 10,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "friction {Tc,B}, arbitrary load (V,i,w)": {
+  "unknowns": 21,
+  "rank": 21,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "friction {Tc,B}, arbitrary load, no friction heat (V,i,w)": {
+  "unknowns": 21,
+  "rank": 19,
+  "deficiency": 2,
+  "not_identifiable": [
+   "Tc",
+   "B"
+  ]
+ },
+ "friction {Tc,B}, constant load (V,i,w)": {
+  "unknowns": 7,
+  "rank": 7,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "friction {Tc,B}, arbitrary load, +Th, no friction heat (P11 twin)": {
+  "unknowns": 21,
+  "rank": 19,
+  "deficiency": 2,
+  "not_identifiable": [
+   "Tc",
+   "B"
+  ]
+ },
+ "friction {Tc,B}, arbitrary load, +Th, friction heat": {
+  "unknowns": 21,
+  "rank": 21,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "friction {Tc,B}, load known (V,i,w)": {
+  "unknowns": 6,
+  "rank": 6,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "all physical, arbitrary load (V,i,w)": {
+  "unknowns": 24,
+  "rank": 24,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "all physical, arbitrary load, +Th": {
+  "unknowns": 24,
+  "rank": 24,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "all physical, arbitrary load, +Th, constant V": {
+  "unknowns": 24,
+  "rank": 24,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "all eight, arbitrary load, +Th": {
+  "unknowns": 27,
+  "rank": 26,
+  "deficiency": 1,
+  "not_identifiable": [
+   "Ke",
+   "Tc",
+   "B",
+   "s_w"
+  ]
+ },
+ "all eight, arbitrary load, +Th, without s_w": {
+  "unknowns": 26,
+  "rank": 26,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "speed scale and Ke only, arbitrary load, +Th": {
+  "unknowns": 21,
+  "rank": 21,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "all eight, load known, +Th": {
+  "unknowns": 12,
+  "rank": 12,
+  "deficiency": 0,
+  "not_identifiable": []
+ },
+ "all eight, load known (V,i,w)": {
+  "unknowns": 12,
+  "rank": 11,
+  "deficiency": 1,
+  "not_identifiable": [
+   "b_T"
+  ]
+ }
+}

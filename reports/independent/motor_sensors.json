@@ -1,0 +1,154 @@
+{
+ "V+i+w": {
+  "sd_over_design_fault": {
+   "resistance": 0.0218,
+   "magnet": 3.0938,
+   "friction": 0.5869,
+   "cooling": 0.1117,
+   "current_sensor": 0.0423,
+   "speed_sensor": 3.7111,
+   "temperature_sensor": 5.0
+  },
+  "worst_direction_sd_over_design": 5.000000000119918,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.999995185454772
+  ],
+  "relative_extra_cost": 0,
+  "resolved_faults": 3
+ },
+ "V+i+w+Th": {
+  "sd_over_design_fault": {
+   "resistance": 0.0246,
+   "magnet": 3.1472,
+   "friction": 0.6029,
+   "cooling": 0.1652,
+   "current_sensor": 0.0327,
+   "speed_sensor": 3.7758,
+   "temperature_sensor": 0.1471
+  },
+  "worst_direction_sd_over_design": 4.950942704665681,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9999805436251387
+  ],
+  "relative_extra_cost": 1,
+  "resolved_faults": 4
+ },
+ "V+i+w+test": {
+  "sd_over_design_fault": {
+   "resistance": 0.0161,
+   "magnet": 2.6796,
+   "friction": 0.4771,
+   "cooling": 0.065,
+   "current_sensor": 0.0246,
+   "speed_sensor": 3.216,
+   "temperature_sensor": 5.0
+  },
+  "worst_direction_sd_over_design": 5.000000000119918,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9999947490244513
+  ],
+  "relative_extra_cost": 0,
+  "resolved_faults": 3
+ },
+ "V+i+w+torque": {
+  "sd_over_design_fault": {
+   "resistance": 0.0183,
+   "magnet": 0.0667,
+   "friction": 0.043,
+   "cooling": 0.063,
+   "current_sensor": 0.0245,
+   "speed_sensor": 0.083,
+   "temperature_sensor": 5.0
+  },
+  "worst_direction_sd_over_design": 5.000000000119918,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9879513991863472
+  ],
+  "relative_extra_cost": 25,
+  "resolved_faults": 6
+ },
+ "V+i+w+Th+test": {
+  "sd_over_design_fault": {
+   "resistance": 0.0214,
+   "magnet": 2.8862,
+   "friction": 0.5057,
+   "cooling": 0.1098,
+   "current_sensor": 0.0229,
+   "speed_sensor": 3.4637,
+   "temperature_sensor": 0.1461
+  },
+  "worst_direction_sd_over_design": 4.536714433718836,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9999774782289174
+  ],
+  "relative_extra_cost": 1,
+  "resolved_faults": 4
+ },
+ "V+i+w+Th+torque": {
+  "sd_over_design_fault": {
+   "resistance": 0.0239,
+   "magnet": 0.0687,
+   "friction": 0.043,
+   "cooling": 0.1102,
+   "current_sensor": 0.0288,
+   "speed_sensor": 0.0847,
+   "temperature_sensor": 0.1457
+  },
+  "worst_direction_sd_over_design": 0.1791007965337675,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9619804408899626
+  ],
+  "relative_extra_cost": 26,
+  "resolved_faults": 7
+ },
+ "V+i+w+test+torque": {
+  "sd_over_design_fault": {
+   "resistance": 0.0138,
+   "magnet": 0.0471,
+   "friction": 0.0317,
+   "cooling": 0.0614,
+   "current_sensor": 0.0189,
+   "speed_sensor": 0.0589,
+   "temperature_sensor": 5.0
+  },
+  "worst_direction_sd_over_design": 5.000000000119918,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9786122163506115
+  ],
+  "relative_extra_cost": 25,
+  "resolved_faults": 6
+ },
+ "V+i+w+Th+test+torque": {
+  "sd_over_design_fault": {
+   "resistance": 0.0212,
+   "magnet": 0.0487,
+   "friction": 0.0331,
+   "cooling": 0.1081,
+   "current_sensor": 0.0217,
+   "speed_sensor": 0.0623,
+   "temperature_sensor": 0.1455
+  },
+  "worst_direction_sd_over_design": 0.1776547689015843,
+  "most_confused_pair": [
+   "magnet",
+   "speed_sensor",
+   0.9286115419254992
+  ],
+  "relative_extra_cost": 26,
+  "resolved_faults": 7
+ }
+}

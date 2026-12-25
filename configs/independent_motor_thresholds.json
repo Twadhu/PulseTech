@@ -1,0 +1,12 @@
+{
+ "anchored_Vi_w": 4.0,
+ "anchored_+Th": 4.0,
+ "anchored_+Th+test": 4.0,
+ "anchored_+Th+test+torque": 4.0,
+ "ablation_no_margin": 10.342434010176506,
+ "ablation_no_anchor": 0.0,
+ "residual_ewma": 3.4676478593686624,
+ "residual_cusum": 583.0544342938784,
+ "rls": 6.0136989637458855,
+ "neurocore_p8": 3.0077612849844946
+}
