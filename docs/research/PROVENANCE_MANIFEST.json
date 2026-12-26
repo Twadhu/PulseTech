@@ -1,0 +1,526 @@
+{
+  "schema_version": 1,
+  "archive_name": "WCRM and Zone Learning research preservation",
+  "evidence_date": "2026-12-26",
+  "purpose": "Research preservation only; no integration or deployment",
+  "target_repository": "Twadhu/PulseTech",
+  "branch": "research/wcrm-zone-archive",
+  "base": {
+    "branch": "main",
+    "commit": "959cd0765c5ced600812b57c1acd73ba93d42585",
+    "tree": "2cc1d1c412d41ad9eb87f9838ce9dfd873e19ba3",
+    "reason": "Verified default main contains only README.md. A base at any open research head would couple unrelated historical changes. Draft PR targets main without merging or modifying it."
+  },
+  "related_upstream_research": [
+    {
+      "repository": "Twadhu/NeuroCore",
+      "pr": 13,
+      "head": "ef444a1d25f5911923c93a3e8bfa922c6b21eca3",
+      "base": "d4efad668c08187590be338da40b71bea06e7530",
+      "status_at_inspection": "open"
+    },
+    {
+      "repository": "Twadhu/PulseTech",
+      "pr": 18,
+      "head": "05867a1a615395f05848e00980de66f5bd014259",
+      "base": "8246085b2e4ac8978a44e77297030b1abdbf66bf",
+      "status_at_inspection": "open"
+    },
+    {
+      "repository": "Twadhu/PulseTech",
+      "pr": 19,
+      "head": "a670b9da9eb8ad3d1a977cea0bd6ffad4a20c3f2",
+      "base": "4ebdfa30569190d9158ffaff676ef02e1c322a65",
+      "status_at_inspection": "open"
+    }
+  ],
+  "provenance": {
+    "wcrm": {
+      "origin": "ChatGPT independent Master Research Mission 01, generated in this conversation, local original output files",
+      "evidence": "conditional mathematical proofs and exact algebra sanity checks, no industrial diagnosis benchmark, hardware measurements or physical validation",
+      "verification": "replayed standalone Python script in temporary directory; result JSON byte-identical to supplied original"
+    },
+    "zone_learning": {
+      "origin": "Claude Master Research Mission 02; newly supplied report, ZIP and aggregate JSON with original filenames",
+      "evidence": "author-reported simulation results; author states prior closure results known; original split not blind, fresh split confirmation; not independently rerun here",
+      "archive_integrity": "CRC check passed; 36 regular files, 45 entries, no duplicate paths; no supplied SHA manifest, computed member hashes here",
+      "decision": "Do not adopt as main engine; optional second opinion on friction only after real motor tests",
+      "missing_integration_doc": "No separate Zone integration guide supplied. Original README and report section 9 document the stop condition. Existing benchmark integration guide belongs to earlier closure study."
+    }
+  },
+  "external_benchmark_dependency": {
+    "filename": "NeuroCore_Continual_Learning_Code.zip",
+    "bytes": 21378230,
+    "sha256": "7a8a2bbd7f8e807aca98648f200bbbc616fded8d157bf34c4d684cefc54f73ae",
+    "availability": "Previously supplied original benchmark archive verified locally, not included in this two-study commit. Obtain unchanged copy from study owner. Extract under benchmark/ as instructed."
+  },
+  "original_artifacts": [
+    {
+      "path": "docs/research/wcrm/MachinePulse_WCRM_Research_Paper.md",
+      "role": "original supplied artifact",
+      "source": "MachinePulse_WCRM_Research_Paper.md",
+      "bytes": 68659,
+      "sha256": "eff91a5dbc250596152c942ffc19e24d99e229503c305467bde6866b833e54d1",
+      "git_blob_sha1": "e14b623189cb058e128d1c8468a73777ec2d73f2"
+    },
+    {
+      "path": "docs/research/wcrm/MachinePulse_WCRM_Research_Paper.pdf",
+      "role": "original supplied artifact",
+      "source": "MachinePulse_WCRM_Research_Paper.pdf",
+      "bytes": 717545,
+      "sha256": "63e606d87c52c997c80a226fc2e57db104ce189396476222b9a82ba6fade3cdc",
+      "git_blob_sha1": "a8b40480c254842bedf3b6f6c5abe185597e7fba"
+    },
+    {
+      "path": "docs/research/zone_learning/Zone_Learning_Research_Report(1).pdf",
+      "role": "original supplied artifact",
+      "source": "Zone_Learning_Research_Report(1).pdf",
+      "bytes": 614047,
+      "sha256": "e0f19d96e8c2d1c010fce18c25141dc5f4676a71821cf7e7a2a15d0c2da18683",
+      "git_blob_sha1": "7d7427a58868e03e9494d6097fb4a4a857cf672d"
+    },
+    {
+      "path": "experiments/wcrm/wcrm_verification.py",
+      "role": "original supplied artifact",
+      "source": "wcrm_verification.py",
+      "bytes": 3462,
+      "sha256": "10f7eac839c4b7f90012499286de0ac46e412e88536fee409ae6e3db66c9ee8d",
+      "git_blob_sha1": "a36143dd1898f873ce150647244160e0ee3c0b88"
+    },
+    {
+      "path": "experiments/zone_learning/Zone_Learning_Code(1).zip",
+      "role": "original supplied artifact",
+      "source": "Zone_Learning_Code(1).zip",
+      "bytes": 727746,
+      "sha256": "0ac264b01673927dfb3757a3fbbc289d665f7bbcc02ab4f7190a58da7994c416",
+      "git_blob_sha1": "165f25818c1526d43261fd67164deaaa87cbca60"
+    },
+    {
+      "path": "reports/wcrm/wcrm_verification_results.json",
+      "role": "original supplied artifact",
+      "source": "wcrm_verification_results.json",
+      "bytes": 406,
+      "sha256": "56a7137ac998fcc8234eb534e3b15a7665bebebeb1e86175f5e1a351ff4f1695",
+      "git_blob_sha1": "cb3145aab5bc7d49ded3bfbf4fab031706533ccf"
+    },
+    {
+      "path": "reports/zone_learning/zone_learning_results(1).json",
+      "role": "original supplied artifact",
+      "source": "zone_learning_results(1).json",
+      "bytes": 2331379,
+      "sha256": "384af203b803545c2f0c4eab77c840950f35287d0f1e26fa83fc4f34b472624a",
+      "git_blob_sha1": "55cbaea124dc0be0522560560a673f511326a5e8"
+    }
+  ],
+  "zone_archive_members": [
+    {
+      "member": "Zone_Learning_Code/.gitignore",
+      "bytes": 80,
+      "sha256": "f1c5d238f609477018c02ab4cdd1244be41796ecb0fa84bd7379aba0f85b9b20",
+      "crc32": "f88767c3"
+    },
+    {
+      "member": "Zone_Learning_Code/README.md",
+      "bytes": 1984,
+      "sha256": "85667219cccee7f9e39c8f79411aaed9106780a7737277bc6daf627c643f4741",
+      "crc32": "59ad3d65"
+    },
+    {
+      "member": "Zone_Learning_Code/configs/classic.json",
+      "bytes": 57440,
+      "sha256": "be3d74ced03ba1a53f00e0c95c6db8f3d020ce916633c401c703ba05e5900aac",
+      "crc32": "35f7b19b"
+    },
+    {
+      "member": "Zone_Learning_Code/configs/zone.json",
+      "bytes": 1433,
+      "sha256": "ffdc0d7326289694a5979b2c2f2d3d96b83a9d1fe178d23aca232ad050563b67",
+      "crc32": "7df82ed3"
+    },
+    {
+      "member": "Zone_Learning_Code/docs/PREREGISTRATION.md",
+      "bytes": 1592,
+      "sha256": "a6188c6bf2c20566fd1c18d298a6d63ae5ea13b34cca9c7b54181aa21c042e8c",
+      "crc32": "6e49b4c2"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/bench.py",
+      "bytes": 2809,
+      "sha256": "391fa0d1a7fde6a2455f2783dbf4f89e4cf11e3e4821f95c1b78cc22cba889e7",
+      "crc32": "3e619d33"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/calibrate.py",
+      "bytes": 4095,
+      "sha256": "d1825ab5e13969ab4a34f678d8f4c1cf30b77dba5d822c9891b13620975c54bb",
+      "crc32": "4ba29c72"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/compensated.py",
+      "bytes": 3769,
+      "sha256": "bc347795181a1054b44f1fe6acbe7dbf4faf1e1a00505e9f93eb11b8730b56a7",
+      "crc32": "0fa444bb"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/falsify.py",
+      "bytes": 10811,
+      "sha256": "aab42041f3427405a7c75081bc515c3607a0157f082202aacf880c91549b5915",
+      "crc32": "5035c6a5"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/figures.py",
+      "bytes": 6049,
+      "sha256": "eb4e5c3680c02ce54077ee66344dd91a3f25c25e2bf4562c73012877393057e1",
+      "crc32": "7f365bf0"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/footprint.py",
+      "bytes": 3124,
+      "sha256": "1deb089d9615b015789bc5a176abf78b32743dd9be6a917bfc7f74a15c93727a",
+      "crc32": "aa902fc7"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/run.py",
+      "bytes": 3651,
+      "sha256": "47a30ad0643e21b132f7858a6e3c05a5dc9ee094b50ddbdd086194206d39a110",
+      "crc32": "66474149"
+    },
+    {
+      "member": "Zone_Learning_Code/experiments/tune_classic.py",
+      "bytes": 3425,
+      "sha256": "1f826cc6adb199515639d12699ac329fbe1ac0c05c69acc8ceb3d375150ccfc6",
+      "crc32": "49f88069"
+    },
+    {
+      "member": "Zone_Learning_Code/requirements.txt",
+      "bytes": 74,
+      "sha256": "71a2d4f5b42aef855017a172957e7ab544cc827e2ecb5ea552693e1046454fdf",
+      "crc32": "5889d4a3"
+    },
+    {
+      "member": "Zone_Learning_Code/results/bounds_fresh.json",
+      "bytes": 6993,
+      "sha256": "2869164cadd2a34063ae9cd460f7cf03c697bdd8533b6a7e3fbd7dfb478917fd",
+      "crc32": "bbab52f6"
+    },
+    {
+      "member": "Zone_Learning_Code/results/episodes_fresh.json",
+      "bytes": 48891,
+      "sha256": "2a8a472d7dcc01d12d02d0febfd0355a8d72cf764f8ceb5215c37968f80349b2",
+      "crc32": "447d20dc"
+    },
+    {
+      "member": "Zone_Learning_Code/results/episodes_original.json",
+      "bytes": 26873,
+      "sha256": "d0a2d91db1b5084519300a1b41da72e67e1358b1f249f48aa86a78e5e1d74b04",
+      "crc32": "e56f275b"
+    },
+    {
+      "member": "Zone_Learning_Code/results/falsify_fresh.json",
+      "bytes": 46737,
+      "sha256": "272506fde08cc777ed91cab4cf54915a30825f8c91d22cc62a441a54f7996b9c",
+      "crc32": "640c4a67"
+    },
+    {
+      "member": "Zone_Learning_Code/results/figures/limits.png",
+      "bytes": 163566,
+      "sha256": "edd64005bc3728ea2c2f1d921ed96c6e3213ccdcf0d0403f17235524f616ad07",
+      "crc32": "cc1ee002"
+    },
+    {
+      "member": "Zone_Learning_Code/results/figures/missed.png",
+      "bytes": 76323,
+      "sha256": "cf9faac1f39b5fa098ef09c85e7e9cf179ad98c0f0e30a207050f88627564a57",
+      "crc32": "e87b9f07"
+    },
+    {
+      "member": "Zone_Learning_Code/results/figures/trace.png",
+      "bytes": 109484,
+      "sha256": "5236c91a8b310903caec63604254a1d05bc1f670db6b9bedb8a21604e7abc8c7",
+      "crc32": "de1d3a54"
+    },
+    {
+      "member": "Zone_Learning_Code/results/footprint.json",
+      "bytes": 758,
+      "sha256": "df7566e48008646eb0602ba7b18fe50e67762f78b3ac260391e99f01b3ff5692",
+      "crc32": "47cf1eb9"
+    },
+    {
+      "member": "Zone_Learning_Code/results/lifetime_fresh.json",
+      "bytes": 465519,
+      "sha256": "37135fe487855d58aeda9e24c59d603c8102fcea207ab282e0acaf0c54cd40f7",
+      "crc32": "f67877e2"
+    },
+    {
+      "member": "Zone_Learning_Code/results/lifetime_original.json",
+      "bytes": 319798,
+      "sha256": "214a29cd6e4dbea338dff474dcb799b74ff6372a447688fae4cbfea2fdea6042",
+      "crc32": "d5e79f3e"
+    },
+    {
+      "member": "Zone_Learning_Code/results/mismatch_fresh.json",
+      "bytes": 329205,
+      "sha256": "7085c9616d2d3feee11b9cde01c8e2dc68c0d968f746d94b5a3665cbbca1b142",
+      "crc32": "7d8395a2"
+    },
+    {
+      "member": "Zone_Learning_Code/results/mismatch_original.json",
+      "bytes": 327851,
+      "sha256": "243c5a6c3b97f9c7d1a45b08ae7ebb246c0b5c0584de4baf1300e93b9a78456e",
+      "crc32": "c574e05f"
+    },
+    {
+      "member": "Zone_Learning_Code/results/rivals_fresh.json",
+      "bytes": 10605,
+      "sha256": "493984e064cf3cd686334a1d18b58bdc89f7a8c7260621d1af83293db608e094",
+      "crc32": "fdffa1b3"
+    },
+    {
+      "member": "Zone_Learning_Code/results/rivals_mismatch.json",
+      "bytes": 1678,
+      "sha256": "56533aa8de975d99d6a086f4acbddd1e7aadffcdc3fbeb7946e27ff0d3a221ed",
+      "crc32": "bddce2ed"
+    },
+    {
+      "member": "Zone_Learning_Code/src/zone/__init__.py",
+      "bytes": 79,
+      "sha256": "fcff5f9fb4e14810647cceebfa4fd94c96c4413f81ac01916adcbf91d3605298",
+      "crc32": "694af5c5"
+    },
+    {
+      "member": "Zone_Learning_Code/src/zone/charts.py",
+      "bytes": 1747,
+      "sha256": "41f55b0d8e39698a08e74f513ed1569346c329de2e8dad2306c6e312817eb983",
+      "crc32": "998f33fa"
+    },
+    {
+      "member": "Zone_Learning_Code/src/zone/classic.py",
+      "bytes": 1441,
+      "sha256": "8dec42aa47acbc15562ee4c407670b0fdd4f33a05c2372d7098d5c956e40edd0",
+      "crc32": "0ae75a9b"
+    },
+    {
+      "member": "Zone_Learning_Code/src/zone/engine.py",
+      "bytes": 10205,
+      "sha256": "14f324f67adeb87786718b03109ce7af01e13a48da46b0bc964af5d0bb09671c",
+      "crc32": "3247a8b8"
+    },
+    {
+      "member": "Zone_Learning_Code/src/zone/front.py",
+      "bytes": 7717,
+      "sha256": "83c79a6489345c6b953d20f4fb2b9f79a5ca61a3841c6face33f136034a1ce36",
+      "crc32": "d7bf1de2"
+    },
+    {
+      "member": "Zone_Learning_Code/src/zone/monitor.py",
+      "bytes": 16934,
+      "sha256": "6cb988fa12f01b238e55d664e17761edf9f9f5928988d5dcb082c34a5847be43",
+      "crc32": "35c5bdd9"
+    },
+    {
+      "member": "Zone_Learning_Code/tests/conftest.py",
+      "bytes": 131,
+      "sha256": "6c86dc5160d873f56abf9478731c4732dc3a728802ffedaa4558712e66780e82",
+      "crc32": "42d263f7"
+    },
+    {
+      "member": "Zone_Learning_Code/tests/test_engine.py",
+      "bytes": 6831,
+      "sha256": "318ca5ac6f6c2fafe8621b1f82b2cfdb9a17f536a8024789154064eba2a38825",
+      "crc32": "f666226b"
+    }
+  ],
+  "zone_aggregate_consistency": {
+    "bounds_fresh": "exact JSON value equality",
+    "episodes_fresh": "all other values equal; archive has zone_config equal to aggregate top-level configuration",
+    "episodes_original": "all other values equal; archive has zone_config equal to aggregate top-level configuration",
+    "falsify_fresh": "exact JSON value equality",
+    "footprint": "exact JSON value equality",
+    "lifetime_fresh": "all other values equal; archive has zone_config equal to aggregate top-level configuration",
+    "lifetime_original": "all other values equal; archive has zone_config equal to aggregate top-level configuration",
+    "mismatch_fresh": "all other values equal; archive has zone_config equal to aggregate top-level configuration",
+    "mismatch_original": "all other values equal; archive has zone_config equal to aggregate top-level configuration",
+    "rivals_fresh": "exact JSON value equality",
+    "rivals_mismatch": "exact JSON value equality"
+  },
+  "source_mirrors": [
+    {
+      "path": "experiments/zone_learning/source/.gitignore",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/.gitignore",
+      "bytes": 80,
+      "sha256": "f1c5d238f609477018c02ab4cdd1244be41796ecb0fa84bd7379aba0f85b9b20",
+      "git_blob_sha1": "c95b763d4367f7277c6ca13110543f3db0f68ae4"
+    },
+    {
+      "path": "experiments/zone_learning/source/README.md",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/README.md",
+      "bytes": 1984,
+      "sha256": "85667219cccee7f9e39c8f79411aaed9106780a7737277bc6daf627c643f4741",
+      "git_blob_sha1": "b25fed7a7f5fb0df40dcbcb0cfcec64dac22b0f7"
+    },
+    {
+      "path": "experiments/zone_learning/source/configs/classic.json",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/configs/classic.json",
+      "bytes": 57440,
+      "sha256": "be3d74ced03ba1a53f00e0c95c6db8f3d020ce916633c401c703ba05e5900aac",
+      "git_blob_sha1": "22c664a26ddd7f68c26560d35edbdcab48ed173e"
+    },
+    {
+      "path": "experiments/zone_learning/source/configs/zone.json",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/configs/zone.json",
+      "bytes": 1433,
+      "sha256": "ffdc0d7326289694a5979b2c2f2d3d96b83a9d1fe178d23aca232ad050563b67",
+      "git_blob_sha1": "ad6157788eb34a917617845329058c876e356b1f"
+    },
+    {
+      "path": "experiments/zone_learning/source/docs/PREREGISTRATION.md",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/docs/PREREGISTRATION.md",
+      "bytes": 1592,
+      "sha256": "a6188c6bf2c20566fd1c18d298a6d63ae5ea13b34cca9c7b54181aa21c042e8c",
+      "git_blob_sha1": "68d2d40c1e66145345d22a4460c6c2ab02a3ddeb"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/bench.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/bench.py",
+      "bytes": 2809,
+      "sha256": "391fa0d1a7fde6a2455f2783dbf4f89e4cf11e3e4821f95c1b78cc22cba889e7",
+      "git_blob_sha1": "fa85dbd4fb9dc0e8f9729f9ee213ff197dc8fe3c"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/calibrate.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/calibrate.py",
+      "bytes": 4095,
+      "sha256": "d1825ab5e13969ab4a34f678d8f4c1cf30b77dba5d822c9891b13620975c54bb",
+      "git_blob_sha1": "3fd9bbb4b6913f7bbc748aa600f09f5c8fb487b8"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/compensated.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/compensated.py",
+      "bytes": 3769,
+      "sha256": "bc347795181a1054b44f1fe6acbe7dbf4faf1e1a00505e9f93eb11b8730b56a7",
+      "git_blob_sha1": "356033599c3fa41be8dbe01994281bc77ed07fa0"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/falsify.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/falsify.py",
+      "bytes": 10811,
+      "sha256": "aab42041f3427405a7c75081bc515c3607a0157f082202aacf880c91549b5915",
+      "git_blob_sha1": "1f7736bd7d1732fc46d83c0c416a8cc42e53f11b"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/figures.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/figures.py",
+      "bytes": 6049,
+      "sha256": "eb4e5c3680c02ce54077ee66344dd91a3f25c25e2bf4562c73012877393057e1",
+      "git_blob_sha1": "fef3a183455080fe3b671520ba136c83ff8f0057"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/footprint.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/footprint.py",
+      "bytes": 3124,
+      "sha256": "1deb089d9615b015789bc5a176abf78b32743dd9be6a917bfc7f74a15c93727a",
+      "git_blob_sha1": "2212a04357e59df54a3c7a1880ba9879e35b80e4"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/run.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/run.py",
+      "bytes": 3651,
+      "sha256": "47a30ad0643e21b132f7858a6e3c05a5dc9ee094b50ddbdd086194206d39a110",
+      "git_blob_sha1": "3363c6c88e493e7059b67a8cf89e548cf9e4a395"
+    },
+    {
+      "path": "experiments/zone_learning/source/experiments/tune_classic.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/experiments/tune_classic.py",
+      "bytes": 3425,
+      "sha256": "1f826cc6adb199515639d12699ac329fbe1ac0c05c69acc8ceb3d375150ccfc6",
+      "git_blob_sha1": "fdaea343e1ceaf3c813320aa11105a48d3fb9aaf"
+    },
+    {
+      "path": "experiments/zone_learning/source/requirements.txt",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/requirements.txt",
+      "bytes": 74,
+      "sha256": "71a2d4f5b42aef855017a172957e7ab544cc827e2ecb5ea552693e1046454fdf",
+      "git_blob_sha1": "c29ba8ced52f6bd0d20ad58a0d89332a9884ee8b"
+    },
+    {
+      "path": "experiments/zone_learning/source/src/zone/__init__.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/src/zone/__init__.py",
+      "bytes": 79,
+      "sha256": "fcff5f9fb4e14810647cceebfa4fd94c96c4413f81ac01916adcbf91d3605298",
+      "git_blob_sha1": "5cef74584f68d938aeb8f7b0d89605af75594b83"
+    },
+    {
+      "path": "experiments/zone_learning/source/src/zone/charts.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/src/zone/charts.py",
+      "bytes": 1747,
+      "sha256": "41f55b0d8e39698a08e74f513ed1569346c329de2e8dad2306c6e312817eb983",
+      "git_blob_sha1": "b6cb49e73e2558c97242d5d402febf57c50502c8"
+    },
+    {
+      "path": "experiments/zone_learning/source/src/zone/classic.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/src/zone/classic.py",
+      "bytes": 1441,
+      "sha256": "8dec42aa47acbc15562ee4c407670b0fdd4f33a05c2372d7098d5c956e40edd0",
+      "git_blob_sha1": "4c1f881afc1ff3961b2925c9502d3657d491cc16"
+    },
+    {
+      "path": "experiments/zone_learning/source/src/zone/engine.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/src/zone/engine.py",
+      "bytes": 10205,
+      "sha256": "14f324f67adeb87786718b03109ce7af01e13a48da46b0bc964af5d0bb09671c",
+      "git_blob_sha1": "9957cb304ec6b71d5349847d63cddd4720648500"
+    },
+    {
+      "path": "experiments/zone_learning/source/src/zone/front.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/src/zone/front.py",
+      "bytes": 7717,
+      "sha256": "83c79a6489345c6b953d20f4fb2b9f79a5ca61a3841c6face33f136034a1ce36",
+      "git_blob_sha1": "c309b13a807232cbd1fb31510d5d4f8611998724"
+    },
+    {
+      "path": "experiments/zone_learning/source/src/zone/monitor.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/src/zone/monitor.py",
+      "bytes": 16934,
+      "sha256": "6cb988fa12f01b238e55d664e17761edf9f9f5928988d5dcb082c34a5847be43",
+      "git_blob_sha1": "56eaefe639f60b99621ea2aa91e563c91129a1d7"
+    },
+    {
+      "path": "experiments/zone_learning/source/tests/conftest.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/tests/conftest.py",
+      "bytes": 131,
+      "sha256": "6c86dc5160d873f56abf9478731c4732dc3a728802ffedaa4558712e66780e82",
+      "git_blob_sha1": "8fed098e22b296f89fe4fbb97db4f2715748c9eb"
+    },
+    {
+      "path": "experiments/zone_learning/source/tests/test_engine.py",
+      "role": "byte-identical source/configuration/documentation mirror",
+      "source": "Zone_Learning_Code/tests/test_engine.py",
+      "bytes": 6831,
+      "sha256": "318ca5ac6f6c2fafe8621b1f82b2cfdb9a17f536a8024789154064eba2a38825",
+      "git_blob_sha1": "de68e1c39bce87ec004fc60efcdb5cec29c02fc1"
+    }
+  ],
+  "exclusions": "No environment, cache, credentials, benchmark duplicate, or extracted result/figure duplicates. The ZIP retains all original files and figures. Source mirrors are browsing copies; extract original ZIP for exact experiment layout.",
+  "test_boundary": "No Zone tests or benchmark sweeps run; exact pinned dependency versions were not available (Numba and pytest absent, other installed versions differ). No repository integrations, existing results edited or physical/hardware validation."
+}
