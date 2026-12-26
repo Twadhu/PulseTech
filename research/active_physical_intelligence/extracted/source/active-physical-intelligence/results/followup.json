@@ -1,0 +1,82 @@
+{
+ "encoder_main": {
+  "before": {
+   "speed_max": 332.0729598144486,
+   "above_330": 3,
+   "episodes": 200,
+   "solved": 0.74,
+   "cost": 9.776958545236253
+  },
+  "after": {
+   "speed_max": 302.87803525665305,
+   "above_330": 0,
+   "episodes": 200,
+   "solved": 0.745,
+   "cost": 9.936614608294695
+  }
+ },
+ "encoder_regreased": {
+  "before": {
+   "speed_max": 337.1012106325357,
+   "above_330": 2,
+   "episodes": 200,
+   "solved": 0.585,
+   "cost": 11.672795630693008
+  },
+  "after": {
+   "speed_max": 303.68146734362006,
+   "above_330": 0,
+   "episodes": 200,
+   "solved": 0.605,
+   "cost": 11.643076852181204
+  }
+ },
+ "all": {
+  "witness": {
+   "before": {
+    "speed_max": 308.2791095842854,
+    "above_330": 0,
+    "episodes": 256,
+    "solved": 0.8828125,
+    "cost": 7.7682901986814015
+   },
+   "after": {
+    "speed_max": 299.14546354320436,
+    "above_330": 0,
+    "episodes": 256,
+    "solved": 0.8828125,
+    "cost": 7.800366810447331
+   }
+  },
+  "greedy information": {
+   "before": {
+    "speed_max": 296.88002947508335,
+    "above_330": 0,
+    "episodes": 256,
+    "solved": 0.9140625,
+    "cost": 7.95822697167494
+   },
+   "after": {
+    "speed_max": 289.842054780984,
+    "above_330": 0,
+    "episodes": 256,
+    "solved": 0.9140625,
+    "cost": 8.004008986064479
+   }
+  }
+ },
+ "falsifier": {
+  "passive": 0.7125,
+  "without": 0.825,
+  "thermometer": 1.0,
+  "passive_odds": 0.339206849292534,
+  "without_odds": 0.9125798523659623,
+  "thermometer_odds": 24.419888426945274,
+  "runs": 80,
+  "limits": {
+   "20": 20,
+   "30": 29,
+   "40": 38
+  }
+ }
+}
