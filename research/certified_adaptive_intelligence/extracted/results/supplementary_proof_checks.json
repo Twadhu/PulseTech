@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "quorum_width_cases": 1000,
+  "triangle_bound_cases": 2501,
+  "exact_memory_distinct_sets": 56,
+  "minimum_bits": 6,
+  "intersection_amplification_example": true,
+  "scope": "Post-pilot mathematical checks only; no benchmark changes or new measurements."
+}
