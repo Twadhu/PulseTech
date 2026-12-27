@@ -1,0 +1,38 @@
+[
+ {
+  "number": 1,
+  "when": "after 4 of 28 main motors (9001-9004) were finished; the score table of motor 9004 had been printed once to test the analysis script",
+  "why": "Three motors stopped with a singular or indefinite matrix. All three failures were in rival methods: residual bank (2), round 2 (1). One failure ended the whole batch.",
+  "what": [
+   "round 2/round 1 engine: a singular matrix during refinement is treated like any other point outside the model (second start from the prior mean)",
+   "residual bank: a failure of the normal equations ends the refit with its best value so far, as the frozen code does for the goodness of fit",
+   "any method that still fails is recorded as 'open' with the field `failed`, stays in every denominator and is reported"
+  ],
+  "not_changed": "method, thresholds, budgets, families, seeds, metrics, targets",
+  "file": "src/tempo/bench.py",
+  "sha256": "dffca80b77867a353ae304c37d781d7b1b6c6c139f507b84aad7c782c0eb26cf",
+  "check": "48 rows of motors 9001-9004 were repeated with the repaired code: 47 bit-identical; one differs in the cost only, by 0.000015. The frozen code gives the same difference when that episode is repeated alone: the mission 05 engine starts from its previous episode. The repair is not the cause."
+ },
+ {
+  "number": 2,
+  "when": "after 8 of 28 main motors; no score had been read beyond motor 9004",
+  "why": "Round 2 stopped with an IndexError when none of its hypotheses was left inside its model. Again one failure ended the batch.",
+  "what": [
+   "the guard of amendment 1 now covers every kind of failure; the type of failure is stored in the field `failed`"
+  ],
+  "not_changed": "method, thresholds, budgets, families, seeds, metrics, targets",
+  "file": "src/tempo/bench.py",
+  "sha256": "104283069beb6b9b1a1f7b10f811fcc7e468ffcdefedb7e6c634ec95d2f98ca3"
+ },
+ {
+  "number": 3,
+  "when": "after the main results of worlds A and B had been read",
+  "why": "Analysis only.",
+  "what": [
+   "experiments/targets6.py compares the results with the preregistered targets; it was written after these results were visible and uses the preregistered definitions",
+   "the first version of the analysis read the current instead of the speed in the overspeed check; corrected, and the correction turned target T11 from met to missed",
+   "everything under the key `posthoc` was chosen after the results"
+  ],
+  "not_changed": "method, thresholds, budgets, families, seeds, metrics, targets"
+ }
+]
