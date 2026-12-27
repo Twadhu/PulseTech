@@ -1,0 +1,102 @@
+[
+ {
+  "seed": 5622,
+  "scenario": "friction",
+  "reps": 400,
+  "pair": [
+   "friction",
+   "friction+current gain-"
+  ],
+  "stated_bound": 0.3601466665850799,
+  "old_test_error": 0.22625,
+  "llr_mean": [
+   0.2940635381250161,
+   -0.2564994516375473
+  ],
+  "llr_sd": [
+   0.37823405278762035,
+   0.38643256668014647
+  ],
+  "llr_sd_assumed": 0.7161335749818558,
+  "llr_gap_assumed": 0.5128472972162933,
+  "noise_ratio": 0.2850664601980326,
+  "gap_ratio": 1.0735417594106254,
+  "corrected_bound_same_statistic": 0.23577401956058402,
+  "learned_test_error": 0.2525
+ },
+ {
+  "seed": 5627,
+  "scenario": "current offset",
+  "reps": 400,
+  "pair": [
+   "current offset-",
+   "resistance+current offset-"
+  ],
+  "stated_bound": 0.45985033235795153,
+  "old_test_error": 0.445,
+  "llr_mean": [
+   -0.02836937055492946,
+   -0.07246407367321826
+  ],
+  "llr_sd": [
+   0.11371214347087925,
+   0.11923218470811824
+  ],
+  "llr_sd_assumed": 0.20162157139071335,
+  "llr_gap_assumed": 0.04065125805006052,
+  "noise_ratio": 0.33389822043861983,
+  "gap_ratio": 1.084706974234052,
+  "corrected_bound_same_statistic": 0.4249524548161034,
+  "learned_test_error": 0.4025
+ },
+ {
+  "seed": 5623,
+  "scenario": "encoder scale",
+  "reps": 400,
+  "pair": [
+   "encoder scale+",
+   "resistance+encoder scale+"
+  ],
+  "stated_bound": 0.4350150668704297,
+  "old_test_error": 0.38875,
+  "llr_mean": [
+   0.11017855657279707,
+   0.003683213386314076
+  ],
+  "llr_sd": [
+   0.1573556308621806,
+   0.14982179559756403
+  ],
+  "llr_sd_assumed": 0.3272404202591588,
+  "llr_gap_assumed": 0.10708629265139086,
+  "noise_ratio": 0.22041740278465027,
+  "gap_ratio": 0.994481558280931,
+  "corrected_bound_same_statistic": 0.364451265358249,
+  "learned_test_error": 0.35
+ },
+ {
+  "seed": 5601,
+  "scenario": "healthy",
+  "reps": 400,
+  "pair": [
+   "healthy",
+   "current gain+"
+  ],
+  "stated_bound": 0.41781053561919457,
+  "old_test_error": 0.38375,
+  "llr_mean": [
+   0.08616118591935647,
+   -0.07518682077714908
+  ],
+  "llr_sd": [
+   0.31028128246529063,
+   0.30086371078012103
+  ],
+  "llr_sd_assumed": 0.41499570089585247,
+  "llr_gap_assumed": 0.17222143176203983,
+  "noise_ratio": 0.5423060440316866,
+  "gap_ratio": 0.9368636937093974,
+  "corrected_bound_same_statistic": 0.3958984227611474,
+  "learned_test_error": 0.36
+ }
+]

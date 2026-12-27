@@ -1,0 +1,47 @@
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "experiments/run.py", line 62, in job
+    r = Q.investigate(rule(), clone, engine, menu, data, ctx, first, {**Q.SETTINGS, **change})
+  File "src/openw/policy.py", line 285, in investigate
+    belief = engine.update(d)
+  File "src/openw/evidence.py", line 213, in update
+    x0 = self.broad(data)
+  File "src/openw/evidence.py", line 172, in broad
+    H, g, _, _ = data.normal(x, active, 0)
+                 ~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "src/openw/evidence.py", line 45, in normal
+    L = np.linalg.cholesky(C)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 887, in cholesky
+    r = gufunc(a, signature=signature)
+  File "/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py", line 147, in _raise_linalgerror_nonposdef
+    raise LinAlgError("Matrix is not positive definite")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "experiments/run.py", line 138, in <module>
+    out = pool.map(job, work, chunksize=1)
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+numpy.linalg.LinAlgError: Matrix is not positive definite

@@ -1,0 +1,65 @@
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:138: RuntimeWarning: overflow encountered in matmul
+  return .5 * (np.trace(A[:, :-1]) - len(d) + d @ A[:, -1] + np.linalg.slogdet(Cq)[1] - np.linalg.slogdet(Cp)[1])
+src/openw/policy.py:138: RuntimeWarning: invalid value encountered in matmul
+  return .5 * (np.trace(A[:, :-1]) - len(d) + d @ A[:, -1] + np.linalg.slogdet(Cq)[1] - np.linalg.slogdet(Cp)[1])
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+770 s, 1672 rows
+falsify                  {'exact': 0.566, 'open': 0.237, 'localised': 0.066, 'wrong': 0.046, 'qualified': 0.046, 'partial': 0.026, 'detected': 0.007, 'missed': 0.007} cost 15.4
+sparse identification    {'exact': 0.625, 'wrong': 0.25, 'missed': 0.046, 'false alarm': 0.039, 'partial': 0.039} cost 15.4
+bounded memory           {'open': 0.355, 'exact': 0.355, 'wrong': 0.092, 'localised': 0.086, 'qualified': 0.066, 'detected': 0.033, 'partial': 0.013} cost 15.4
+information              {'exact': 0.559, 'open': 0.283, 'qualified': 0.059, 'wrong': 0.046, 'localised': 0.039, 'partial': 0.013} cost 16.6
+long                     {'exact': 0.678, 'open': 0.145, 'wrong': 0.059, 'localised': 0.046, 'qualified': 0.033, 'partial': 0.026, 'detected': 0.007, 'missed': 0.007} cost 20.9
+closed greedy            {'exact': 0.467, 'wrong': 0.336, 'open': 0.125, 'missed': 0.046, 'partial': 0.026} cost 7.0
+open-set rejection       {'exact': 0.454, 'detected': 0.263, 'wrong': 0.178, 'open': 0.053, 'partial': 0.026, 'missed': 0.013, 'unexplained': 0.013} cost 7.0
+old greedy               {'exact': 0.474, 'wrong': 0.224, 'detected': 0.184, 'open': 0.039, 'partial': 0.039, 'missed': 0.039} cost 5.7
+old witness              {'exact': 0.461, 'wrong': 0.23, 'detected': 0.191, 'open': 0.053, 'partial': 0.033, 'missed': 0.033} cost 6.0
+residual bank            {'exact': 0.375, 'detected': 0.237, 'missed': 0.217, 'wrong': 0.132, 'partial': 0.02, 'unexplained': 0.02} cost 34.6
+change detection         {'alarm': 0.592, 'quiet': 0.408} cost 34.6
+finished

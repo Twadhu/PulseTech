@@ -1,0 +1,124 @@
+{
+ "all_passed": true,
+ "checks": {
+  "T4 one matrix holds the evidence of every hypothesis": {
+   "passed": true,
+   "max_error": 2.3092638912203256e-13,
+   "cases": 200.0
+  },
+  "T2b pointwise price: log-loss of the mixture <= |law|^2/2 + information capacity": {
+   "passed": true,
+   "identity_error": 1.7763568394002505e-14,
+   "violations": 0.0,
+   "cases": 300.0
+  },
+  "C1 projection test: valid for fixed designs, broken by an adaptive planner; the full likelihood is valid for both": {
+   "passed": true,
+   "projection_fixed": 0.00674,
+   "projection_adaptive": 0.59979,
+   "full_fixed": 3e-05,
+   "full_adaptive": 0.0,
+   "nominal": 0.05
+  },
+  "C1b E[sign(theta) theta] = sqrt(2/pi) != 0: 'invariant' statistic has a biased mean": {
+   "passed": true,
+   "value": 0.7978845608028654
+  },
+  "T3 coverage cap is attained": {
+   "passed": true,
+   "rows": [
+    [
+     0.25,
+     0.1261875,
+     0.12613489819343038,
+     0.05021
+    ],
+    [
+     1,
+     0.260325,
+     0.2595110228414442,
+     0.050305
+    ],
+    [
+     4,
+     0.6382375,
+     0.6387600313123353,
+     0.050615
+    ],
+    [
+     9,
+     0.9121975,
+     0.9123145367502965,
+     0.0499825
+    ]
+   ]
+  },
+  "T3b expected cost is above kl(1-eps, eps) / information": {
+   "passed": true,
+   "rows": [
+    [
+     0.3,
+     63.6888,
+     58.8887795833288,
+     0.95745
+    ],
+    [
+     0.5,
+     24.0541,
+     21.199960649998367,
+     0.9644
+    ],
+    [
+     1.0,
+     6.82345,
+     5.299990162499592,
+     0.9721
+    ]
+   ]
+  },
+  "T5 an upper noise bound cannot certify impossibility": {
+   "passed": true,
+   "rows": [
+    [
+     0.25,
+     0.016395071849192262,
+     0.23013934044341644
+    ],
+    [
+     0.5,
+     0.08968602177036462,
+     0.23013934044341644
+    ],
+    [
+     1.0,
+     0.23013934044341644,
+     0.23013934044341644
+    ]
+   ]
+  },
+  "T1 posterior equals prior when every library hypothesis predicts the same": {
+   "passed": true
+  },
+  "C2 voltage gain is a gauge": {
+   "passed": true
+  },
+  "C2b ... broken by torque balance: motor torque uses the true K": {
+   "passed": true
+  },
+  "T6 overlapping law spaces: generic laws are localised, a null set is not": {
+   "passed": true,
+   "smallest_distance": 4.15324890465486e-06
+  },
+  "C3 inclusion: a law space inside another can never be named, only ruled out": {
+   "passed": true
+  },
+  "C4 gains are not additive (synergy)": {
+   "passed": true,
+   "single": [
+    0.0,
+    0.00999900009999
+   ],
+   "pair": 50.002499874944895
+  }
+ }
+}

@@ -1,0 +1,297 @@
+{
+ "share_of_random_material_laws_separated": {
+  "friction": {
+   "magnet": 0.993,
+   "resistance": 0.994,
+   "current sensor": 0.994,
+   "voltage sensor": 0.994,
+   "encoder": 0.994,
+   "thermistor": 0.994,
+   "cooling": 0.994,
+   "winding path": 0.994
+  },
+  "magnet": {
+   "friction": 1.0,
+   "resistance": 1.0,
+   "current sensor": 1.0,
+   "voltage sensor": 1.0,
+   "encoder": 1.0,
+   "thermistor": 1.0,
+   "cooling": 1.0,
+   "winding path": 1.0
+  },
+  "resistance": {
+   "friction": 1.0,
+   "magnet": 1.0,
+   "current sensor": 1.0,
+   "voltage sensor": 1.0,
+   "encoder": 1.0,
+   "thermistor": 1.0,
+   "cooling": 1.0,
+   "winding path": 1.0
+  },
+  "current sensor": {
+   "friction": 1.0,
+   "magnet": 1.0,
+   "resistance": 1.0,
+   "voltage sensor": 1.0,
+   "encoder": 1.0,
+   "thermistor": 1.0,
+   "cooling": 1.0,
+   "winding path": 1.0
+  },
+  "voltage sensor": {
+   "friction": 1.0,
+   "magnet": 1.0,
+   "resistance": 1.0,
+   "current sensor": 1.0,
+   "encoder": 1.0,
+   "thermistor": 1.0,
+   "cooling": 1.0,
+   "winding path": 1.0
+  },
+  "encoder": {
+   "friction": 1.0,
+   "magnet": 1.0,
+   "resistance": 1.0,
+   "current sensor": 1.0,
+   "voltage sensor": 1.0,
+   "thermistor": 1.0,
+   "cooling": 1.0,
+   "winding path": 1.0
+  },
+  "thermistor": {
+   "friction": 0.991,
+   "magnet": 0.994,
+   "resistance": 0.993,
+   "current sensor": 0.994,
+   "voltage sensor": 0.993,
+   "encoder": 0.993,
+   "cooling": 0.98,
+   "winding path": 0.992
+  },
+  "cooling": {
+   "friction": 1.0,
+   "magnet": 1.0,
+   "resistance": 1.0,
+   "current sensor": 1.0,
+   "voltage sensor": 1.0,
+   "encoder": 1.0,
+   "thermistor": 1.0,
+   "winding path": 1.0
+  },
+  "winding path": {
+   "friction": 0.25,
+   "magnet": 0.25,
+   "resistance": 0.25,
+   "current sensor": 0.25,
+   "voltage sensor": 0.25,
+   "encoder": 0.25,
+   "thermistor": 0.25,
+   "cooling": 0.25
+  }
+ },
+ "same_with_the_passive_record_only": {
+  "friction": {
+   "magnet": 0.717,
+   "resistance": 0.703,
+   "current sensor": 0.668,
+   "voltage sensor": 0.71,
+   "encoder": 0.717,
+   "thermistor": 0.224,
+   "cooling": 0.055,
+   "winding path": 0.714
+  },
+  "magnet": {
+   "friction": 1.0,
+   "resistance": 0.953,
+   "current sensor": 0.993,
+   "voltage sensor": 0.819,
+   "encoder": 0.835,
+   "thermistor": 1.0,
+   "cooling": 1.0,
+   "winding path": 1.0
+  },
+  "resistance": {
+   "friction": 0.579,
+   "magnet": 0.0,
+   "current sensor": 0.0,
+   "voltage sensor": 0.0,
+   "encoder": 0.0,
+   "thermistor": 0.548,
+   "cooling": 0.577,
+   "winding path": 0.586
+  },
+  "current sensor": {
+   "friction": 0.163,
+   "magnet": 0.0,
+   "resistance": 0.0,
+   "voltage sensor": 0.0,
+   "encoder": 0.0,
+   "thermistor": 0.135,
+   "cooling": 0.161,
+   "winding path": 0.201
+  },
+  "voltage sensor": {
+   "friction": 0.981,
+   "magnet": 0.0,
+   "resistance": 0.527,
+   "current sensor": 0.891,
+   "encoder": 0.0,
+   "thermistor": 0.982,
+   "cooling": 0.982,
+   "winding path": 0.981
+  },
+  "encoder": {
+   "friction": 0.969,
+   "magnet": 0.0,
+   "resistance": 0.17,
+   "current sensor": 0.779,
+   "voltage sensor": 0.0,
+   "thermistor": 0.967,
+   "cooling": 0.966,
+   "winding path": 0.968
+  },
+  "thermistor": {
+   "friction": 0.0,
+   "magnet": 0.453,
+   "resistance": 0.424,
+   "current sensor": 0.339,
+   "voltage sensor": 0.477,
+   "encoder": 0.473,
+   "cooling": 0.0,
+   "winding path": 0.486
+  },
+  "cooling": {
+   "friction": 0.113,
+   "magnet": 0.769,
+   "resistance": 0.755,
+   "current sensor": 0.725,
+   "voltage sensor": 0.769,
+   "encoder": 0.763,
+   "thermistor": 0.129,
+   "winding path": 0.743
+  },
+  "winding path": {
+   "friction": 0.0,
+   "magnet": 0.0,
+   "resistance": 0.0,
+   "current sensor": 0.0,
+   "voltage sensor": 0.0,
+   "encoder": 0.0,
+   "thermistor": 0.0,
+   "cooling": 0.0
+  }
+ },
+ "hardest_law": {
+  "friction": {
+   "magnet": 0.004,
+   "resistance": 0.004,
+   "current sensor": 0.004,
+   "voltage sensor": 0.004,
+   "encoder": 0.003,
+   "thermistor": 0.004,
+   "cooling": 0.004,
+   "winding path": 0.004
+  },
+  "magnet": {
+   "friction": 101.492,
+   "resistance": 101.069,
+   "current sensor": 101.275,
+   "voltage sensor": 94.465,
+   "encoder": 98.398,
+   "thermistor": 101.281,
+   "cooling": 101.448,
+   "winding path": 101.487
+  },
+  "resistance": {
+   "friction": 12.898,
+   "magnet": 12.838,
+   "current sensor": 10.715,
+   "voltage sensor": 12.803,
+   "encoder": 10.931,
+   "thermistor": 12.882,
+   "cooling": 12.882,
+   "winding path": 12.878
+  },
+  "current sensor": {
+   "friction": 13.445,
+   "magnet": 13.591,
+   "resistance": 9.906,
+   "voltage sensor": 13.577,
+   "encoder": 13.184,
+   "thermistor": 13.435,
+   "cooling": 13.557,
+   "winding path": 13.654
+  },
+  "voltage sensor": {
+   "friction": 165.109,
+   "magnet": 160.198,
+   "resistance": 157.16,
+   "current sensor": 164.095,
+   "encoder": 20.67,
+   "thermistor": 164.437,
+   "cooling": 165.234,
+   "winding path": 165.286
+  },
+  "encoder": {
+   "friction": 19.53,
+   "magnet": 19.76,
+   "resistance": 17.148,
+   "current sensor": 19.75,
+   "voltage sensor": 11.465,
+   "thermistor": 19.829,
+   "cooling": 20.132,
+   "winding path": 20.151
+  },
+  "thermistor": {
+   "friction": 14.46,
+   "magnet": 14.611,
+   "resistance": 14.672,
+   "current sensor": 14.388,
+   "voltage sensor": 14.598,
+   "encoder": 14.606,
+   "cooling": 10.046,
+   "winding path": 14.47
+  },
+  "cooling": {
+   "friction": 28.435,
+   "magnet": 28.619,
+   "resistance": 28.611,
+   "current sensor": 28.481,
+   "voltage sensor": 28.599,
+   "encoder": 28.612,
+   "thermistor": 22.344,
+   "winding path": 28.611
+  },
+  "winding path": {
+   "friction": 5.148,
+   "magnet": 5.138,
+   "resistance": 5.137,
+   "current sensor": 5.149,
+   "voltage sensor": 5.15,
+   "encoder": 5.15,
+   "thermistor": 5.067,
+   "cooling": 5.148
+  }
+ },
+ "exclusion_of_the_true_class": {
+  "runs": 250,
+  "steps": 6,
+  "level": 0.05,
+  "rate": {
+   "friction": {
+    "hostile": 0.008,
+    "random": 0.008
+   },
+   "voltage sensor": {
+    "hostile": 0.012,
+    "random": 0.016
+   },
+   "healthy": {
+    "hostile": 0.004,
+    "random": 0.008
+   }
+  }
+ }
+}
