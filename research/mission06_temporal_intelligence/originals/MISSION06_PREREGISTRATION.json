@@ -1,0 +1,548 @@
+{
+ "written": "before any method was run on an evaluation seed or on a family of src/tempo/families_final.py; the commit with this file precedes every commit with results",
+ "status": "The evaluation specification is held out but written by the author of the method. It is NOT independent external validation.",
+ "seen_before_the_freeze": "The families of the specification were simulated without any diagnosis on motors 150-153 to check that they run (peak temperature, stalls, size). One threshold (voltage sensor relay) was lowered because it never triggered.",
+ "development": {
+  "seeds": "101-153",
+  "families": "all families of missions 04 and 05 (both rounds) and src/tempo/families_dev.py",
+  "remark": "every family and seed evaluated in earlier missions is development data here"
+ },
+ "evaluation": {
+  "world_a": "9001-9012",
+  "world_b": "9101-9108",
+  "world_c": "9201-9208",
+  "episodes_per_motor": 52,
+  "families": [
+   {
+    "name": "housing sensor: lag that depends on the level",
+    "group": "sensor",
+    "place": [
+     "thermistor"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "housing sensor: sudden offset",
+    "group": "sensor",
+    "place": [
+     "thermistor"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "current sensor: hysteresis",
+    "group": "sensor",
+    "place": [
+     "current sensor"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "voltage sensor: jumps with temperature",
+    "group": "sensor",
+    "place": [
+     "voltage sensor"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "encoder: slips after a while",
+    "group": "sensor",
+    "place": [
+     "encoder"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "cooling: fan contact at random",
+    "group": "cooling",
+    "place": [
+     "cooling"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "cooling: fan thermostat with hysteresis",
+    "group": "cooling",
+    "place": [
+     "cooling"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "cooling: clogs during the test",
+    "group": "cooling",
+    "place": [
+     "cooling"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "friction: seal fatigue",
+    "group": "friction",
+    "place": [
+     "friction"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "friction: knee in speed",
+    "group": "friction",
+    "place": [
+     "friction"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "friction: jumps to a new level",
+    "group": "friction",
+    "place": [
+     "friction"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "magnet: threshold in winding temperature",
+    "group": "magnet",
+    "place": [
+     "magnet"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "magnet: sudden partial loss",
+    "group": "magnet",
+    "place": [
+     "magnet"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "resistance: bursts",
+    "group": "electric",
+    "place": [
+     "resistance"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "resistance: solder joint creeps",
+    "group": "electric",
+    "place": [
+     "resistance"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "rub + slow housing sensor",
+    "group": "combination",
+    "place": [
+     "friction",
+     "thermistor"
+    ],
+    "known": [
+     "friction"
+    ],
+    "benign": false
+   },
+   {
+    "name": "weak magnet + fan contact",
+    "group": "combination",
+    "place": [
+     "cooling",
+     "magnet"
+    ],
+    "known": [
+     "magnet"
+    ],
+    "benign": false
+   },
+   {
+    "name": "friction jump + current sensor wander",
+    "group": "combination",
+    "place": [
+     "current sensor",
+     "friction"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "speed and voltage sensors share a scale error",
+    "group": "combination",
+    "place": [
+     "encoder",
+     "voltage sensor"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "room warms + rub",
+    "group": "environment + fault",
+    "place": [],
+    "known": [
+     "friction"
+    ],
+    "benign": false
+   },
+   {
+    "name": "load steps + poor cooling",
+    "group": "environment + fault",
+    "place": [],
+    "known": [
+     "cooling"
+    ],
+    "benign": false
+   },
+   {
+    "name": "room warms + joint opens",
+    "group": "environment + fault",
+    "place": [
+     "resistance"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "random composition 1",
+    "group": "random",
+    "place": [
+     "?"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "random composition 2",
+    "group": "random",
+    "place": [
+     "?"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "random composition 3",
+    "group": "random",
+    "place": [
+     "?"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "random composition 4",
+    "group": "random",
+    "place": [
+     "?"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "random composition 5",
+    "group": "random",
+    "place": [
+     "?"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "random composition 6",
+    "group": "random",
+    "place": [
+     "?"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "room swings",
+    "group": "environment",
+    "place": [],
+    "known": [],
+    "benign": true
+   },
+   {
+    "name": "room warms slowly",
+    "group": "environment",
+    "place": [],
+    "known": [],
+    "benign": true
+   },
+   {
+    "name": "door opens",
+    "group": "environment",
+    "place": [],
+    "known": [],
+    "benign": true
+   },
+   {
+    "name": "load comes and goes",
+    "group": "environment",
+    "place": [],
+    "known": [],
+    "benign": true
+   },
+   {
+    "name": "load settles after a change",
+    "group": "environment",
+    "place": [],
+    "known": [],
+    "benign": true
+   },
+   {
+    "name": "load swings",
+    "group": "environment",
+    "place": [],
+    "known": [],
+    "benign": true
+   },
+   {
+    "name": "friction only beyond the permitted speed",
+    "group": "indistinguishable",
+    "place": [
+     "friction"
+    ],
+    "known": [],
+    "benign": false
+   },
+   {
+    "name": "winding path half blocked",
+    "group": "indistinguishable",
+    "place": [
+     "winding path"
+    ],
+    "known": [],
+    "benign": false
+   }
+  ],
+  "ablation": "same episodes, motors 9001-9003, 9101-9102, 9201-9202",
+  "long": "known causes only, 12 experiments and budget 80, all motors: secondary, used for no target"
+ },
+ "methods": {
+  "proposed": "tempo",
+  "rivals": [
+   "mission 04",
+   "round 1",
+   "round 2",
+   "residual bank",
+   "most probable"
+  ],
+  "ablations": [
+   "tempo, greedy",
+   "tempo, passive",
+   "tempo, static laws",
+   "tempo, all hypotheses",
+   "tempo, no material rule"
+  ],
+  "budgets": "round 1, round 2, tempo and its variants: at most 6 experiments, cost 40, each at most once, same menu, same first record. Mission 04 and the residual bank keep their own published rule on the same motors."
+ },
+ "settings": {
+  "confidence": 0.95,
+  "alpha": 0.05,
+  "max_steps": 6,
+  "budget": 40.0,
+  "pairs": true,
+  "stop": true,
+  "added": 10.0
+ },
+ "constants": {
+  "size": [
+   0.5,
+   0.07,
+   0.22,
+   0.12,
+   0.05,
+   0.05,
+   4.0,
+   0.45,
+   0.8,
+   3.0,
+   0.3
+  ],
+  "tau": {
+   "seconds": 8.0,
+   "minutes": 120.0,
+   "slow": 1500.0
+  },
+  "delay": [
+   3.0,
+   100.0,
+   400.0
+  ],
+  "length": [
+   0.25,
+   0.5,
+   0.7
+  ],
+  "clause": 0.5,
+  "beam": 4,
+  "refine": 8
+ },
+ "stop_rule": {
+  "stall_speed": 0.5,
+  "margin_k": 5.0,
+  "current_share": 0.95,
+  "emf_overspeed": 1.1,
+  "two_witnesses": true,
+  "contradiction_k": 10.0
+ },
+ "memory": {
+  "contexts": 4,
+  "dims": 3,
+  "noise": 1.0,
+  "healthy": 2.0,
+  "box": 5.0,
+  "fault": 5.0,
+  "walk": 0.05,
+  "onset": 0.03,
+  "vanish": 0.15,
+  "beam": 32,
+  "confidence": 0.95,
+  "strange": 16.3
+ },
+ "definitions": {
+  "confident_error": "wrong, partial, missed, false alarm: a definite statement that is not completely true. 'incomplete' (one cause named, the other place listed as not verified) is no error but is reported next to it",
+  "distinguishable": "unknown-fault episode in which, after every experiment of the menu was run once, the best hypothesis with an unknown law beats the best one without by ln 20 or more (oracle, evaluator only)",
+  "right_place": "exact, localised, or pair with two places counted apart; the headline counts exact + localised",
+  "exclusion": "a true place is missing from the set of all places that belong to a class with e-value below 20 (field `candidates`); the size of that set is reported",
+  "extra": "share of unknown-fault and known-fault episodes in which a definite statement names a place or cause that is not true",
+  "coverage": "share of episodes with a definite statement",
+  "healthy_clearance": "healthy or qualified on the four healthy listed scenarios",
+  "intervals": "95 % bootstrap over motors, 4000 resamples; a target counts as met by the point estimate and as shown if the whole interval meets it"
+ },
+ "targets": [
+  [
+   "T1",
+   "confident errors on distinguishable unfamiliar faults, each world separately",
+   "< 5 %"
+  ],
+  [
+   "T2",
+   "confident errors on unfamiliar faults (all), against round 2 on the same episodes; reference value of round 2 on its own temporal faults 16.7 %",
+   "at most half of round 2 in each world"
+  ],
+  [
+   "T3",
+   "listed causes exact",
+   ">= 85 % (aspirational), and above round 2 on the same motors"
+  ],
+  [
+   "T4",
+   "healthy clearance",
+   ">= 60 %, false 'healthy' on unfamiliar faults not above round 2"
+  ],
+  [
+   "T5",
+   "false alarms on healthy motors, listed scenarios and environmental families",
+   "< 5 % overall, <= 10 % in each environmental family"
+  ],
+  [
+   "T6",
+   "right place on distinguishable unfamiliar faults",
+   "> 70 %"
+  ],
+  [
+   "T7",
+   "true place excluded",
+   "< 5 %"
+  ],
+  [
+   "T8",
+   "extra components",
+   "reported, no target"
+  ],
+  [
+   "T9",
+   "coverage on distinguishable unfamiliar faults",
+   "reported; at least that of round 2"
+  ],
+  [
+   "T10",
+   "fault assimilation of the causal memory, and healthy adaptation error against the closure filter",
+   "assimilation below the closure filter in every scenario; expected-value error within 25 % of it"
+  ],
+  [
+   "T11",
+   "winding above 80 C or overspeed during investigations",
+   "none"
+  ],
+  [
+   "T12",
+   "advisory stop before 70 C is passed, sensors sound or checked cold",
+   "> 99 % of overloaded motors, unnecessary stops reported"
+  ]
+ ],
+ "changes_against_the_brief": [
+  "T1 and T6 use the operational definition of 'distinguishable' above.",
+  "T7 replaces the definition of mission 05, which counted a class as excluded although another live class contained the same place.",
+  "T12 needs the condition: with a wrong housing sensor and no cold check, development motors showed it cannot be met."
+ ],
+ "expected_failures": "Development motors: T3 about 75 % in world A and 40-60 % in B and C, T4 about 50 %, T1 near 5 to 10 %. Intermittent or slow cooling faults stay open. Cancelling pairs (magnet and voltage sensor) can be missed.",
+ "memory_study": {
+  "lives": "1000-1999, seven scenarios, inspection probability .3, overlooked faults .1; again with no inspections",
+  "in_plant": "motors 9301-9312, world A, 32 visits"
+ },
+ "stop_study": "motors 9401-9440 world A, 9501-9520 B, 9601-9620 C, with --stress",
+ "sha256": {
+  "configs/noise.json": "6053659d6c6a4992125b308bf756cbccf27c87c4afdf82e3d7095ca51cec6607",
+  "experiments/dev6.py": "ad6e0cd23a36b3d3f1b3156fa1e7af1396f8c08c8990e363375a6608c85202ff",
+  "experiments/life_in_plant.py": "e9240f47fe647776403af635d88cd35410a1ea25faea43d95c9ae2ff8623c8ff",
+  "experiments/memory_study.py": "afa0d452c431afd067c2547f1bec89dc2777a3914e3ef95ffabc373de3e1402e",
+  "experiments/run6.py": "01e78a1a3dcc213c9c6437e1acaaa9e6239d9a00478506343fee6b944805f272",
+  "experiments/stop_study.py": "7724a7d16a5a8da60b58dc5a7bb5fcaa6c2390981924c9ec5024aa3bd60fab42",
+  "experiments/stop_study6.py": "7c8a560c3d59339ef51fb5ea172b2eddee0d37280c9c8b50e96aa6ac3bf751fd",
+  "src/openw/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/openw/baselines.py": "4a0779be7763748abda83c27915283bed020b8ec5e0052a144b4c5795886a65f",
+  "src/openw/evidence.py": "017d47e1ac0ee80e07ff37d99b7c7e6ef8e104f28fb7d41e64212f1d34998ea5",
+  "src/openw/faults.py": "5292a6347edfdfd884cb5e2580430c98d21a05ccfb96177fb9bd5ecc33337c12",
+  "src/openw/laws.py": "7bb4b68f4f81fe360bbde102dcac22cdded7292d653afcdc879646797b03fdfd",
+  "src/openw/physics.py": "1c7bac2a2ccec5a07b3d904a18dbb0de439a3e11c885cc0778a6424f537cb23f",
+  "src/openw/policy.py": "2979244b2326ea2641866360b16c856641d95f366982929139e63322dc918913",
+  "src/openw/safety.py": "84c0f1f43530c678a8ec8c3a07516e7d647c098cf918eec1137ba090257275a4",
+  "src/openw/scoring.py": "07d8820a58f0088e77668be8357975a6e3aa12ab12c6e0e4ad4b3c46d4dba6af",
+  "src/openw/world_b.py": "ea73f0d6b9fedfd39e68e779e1ec797c936293954bf9ad41d228306ccf996e59",
+  "src/openw/worlds.py": "7e4a23aa6766e3eee20fefb78dd6ba9bf867f7e55dbf0b751121df02b0ea667b",
+  "src/openw/worlds_study.py": "d05c52041b379bc44c8c316a0ec48c57887c2dda366e3671d80d13fd72a70213",
+  "src/seek/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/seek/infer.py": "22d90fa87ee73f8c6741da5b06bbf73c5d52a3c4638855ae8a904419141f8572",
+  "src/seek/menu.py": "d16086e013fdc9dcdafb0e02df42a50eda4b3a36760a8ea066a33f23477ed007",
+  "src/seek/model.py": "c9134cc5ee73c4d4e7cde658d0ccfc1187b2b1aef9b86ae9a2945c890424dd29",
+  "src/seek/plant.py": "31854e69de66476cb92523888c623807c32e69dba81110c6185d7164abedf3b5",
+  "src/seek/policies.py": "b800359dc16189ee18915e1d6f2f802fdbf963e0dcefee420f190b73d9f864e5",
+  "src/seek/safety.py": "8b123186e3435aa241c5944cc13bce8c8fa71e853be67be62ef0f704bc789580",
+  "src/seek/study.py": "cebf3af4f69c81a1478e72f3b51b296a76abb19036e4a84dfd345f1284c02712",
+  "src/seek/witness.py": "36b3532294e33011cd6db69e3bf94a89a872b3ef96d97cf50c4c1b161a49ccb2",
+  "src/tempo/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/tempo/bench.py": "a6d76a907b5ae98c9513da1e4afa7c700bb6b1f8c50f35eb2ece442e7d116eec",
+  "src/tempo/engine.py": "a3df7d9840f4ca8ade5aeb8323f81cd7bb2ed2a447ed031f67bd384e75680b2b",
+  "src/tempo/families_dev.py": "b04ab87762dc1ba9a0611082c4e7f6a45bed5063ceb359ca614a1f70fb367a5d",
+  "src/tempo/families_final.py": "38d0864b0079ef69a60b0b9911e22af4726dd9c5d3e4d8e2f824b998627978e2",
+  "src/tempo/investigate.py": "9984ef648c1245053777d977295d6c9400f4592c6864cd428b9225a791eb45f1",
+  "src/tempo/mechanisms.py": "9a44baf78f8b9843e0f1893c3f528a82b20997a9f6c600dac5296a8f9b76d85c",
+  "src/tempo/memory.py": "43706bd73b2bb73f0ff5358c4b1b3c2d6d3b91c5e90b36ef388d98eac02bba2f",
+  "src/tempo/ports.py": "a36831cd5553a2f2ac1bc12026b7873b3682f636a54a81e2be2c207c685c8ca4",
+  "src/tempo/safety.py": "a3800d0ac9bcfd3670af26aa0eb3ecdd104bbe336b5fb08393592492b712a553",
+  "src/tempo/world_ab.py": "eb383965590aac482ed2321a54132f26e1a127058cccb463d73e38b6320ab7d1",
+  "src/tempo/world_c.py": "98b3d64a98d1f5fee5589dea0857445233991f127ea40fae1f53a6d75f2f8fd5",
+  "src/tempo/worlds.py": "24ea7daafde05844e41864e4e2766507db597ba22020352c8bad8c257967806d"
+ }
+}
