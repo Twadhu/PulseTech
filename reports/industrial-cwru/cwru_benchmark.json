@@ -1,0 +1,1844 @@
+[
+  {
+    "seed": 1,
+    "representation": "time",
+    "train_windows": 1861,
+    "test_windows": 1980,
+    "train_rpm": [
+      "1772",
+      "1797"
+    ],
+    "test_rpm": [
+      "1730",
+      "1750"
+    ],
+    "models": {
+      "nearest_centroid": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.7887978084228455,
+        "per_class_recall": {
+          "ball": 0.7787356321839081,
+          "inner_race": 0.7077363896848138,
+          "normal": 1.0,
+          "outer_race": 0.6687192118226601
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.07024519549370443,
+        "confusion_matrix": [
+          [
+            271,
+            46,
+            30,
+            1
+          ],
+          [
+            47,
+            247,
+            0,
+            55
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            42,
+            151,
+            76,
+            543
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.06392878786580769
+      },
+      "logistic_regression": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8376245585827321,
+        "per_class_recall": {
+          "ball": 0.9540229885057471,
+          "inner_race": 0.7163323782234957,
+          "normal": 0.9978768577494692,
+          "outer_race": 0.6822660098522167
+        },
+        "normal_false_alarm_rate": 0.0021231422505307855,
+        "missed_fault_rate": 0.0026507620941020544,
+        "confusion_matrix": [
+          [
+            332,
+            12,
+            1,
+            3
+          ],
+          [
+            21,
+            250,
+            0,
+            78
+          ],
+          [
+            1,
+            0,
+            470,
+            0
+          ],
+          [
+            126,
+            129,
+            3,
+            554
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.044800707073223714
+      },
+      "linear_svm": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8629335045944077,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7965616045845272,
+          "normal": 1.0,
+          "outer_race": 0.6724137931034483
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0006626905235255136,
+        "confusion_matrix": [
+          [
+            342,
+            5,
+            1,
+            0
+          ],
+          [
+            8,
+            278,
+            0,
+            63
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            116,
+            150,
+            0,
+            546
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.04657212120946497
+      },
+      "random_forest": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8870779637811057,
+        "per_class_recall": {
+          "ball": 0.9741379310344828,
+          "inner_race": 0.6160458452722063,
+          "normal": 1.0,
+          "outer_race": 0.958128078817734
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            339,
+            2,
+            0,
+            7
+          ],
+          [
+            53,
+            215,
+            0,
+            81
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            22,
+            12,
+            0,
+            778
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.5573229797800645
+      },
+      "spiking_reservoir": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8919361440851412,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7106017191977078,
+          "normal": 1.0,
+          "outer_race": 0.874384236453202
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0019880715705765406,
+        "confusion_matrix": [
+          [
+            342,
+            3,
+            2,
+            1
+          ],
+          [
+            41,
+            248,
+            0,
+            60
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            24,
+            77,
+            1,
+            710
+          ]
+        ],
+        "reservoir_size": 256,
+        "estimated_reservoir_synapses": 1536
+      },
+      "supervised_snn": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8945612258340744,
+        "per_class_recall": {
+          "ball": 0.9281609195402298,
+          "inner_race": 0.7707736389684814,
+          "normal": 1.0,
+          "outer_race": 0.8793103448275862
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.005301524188204109,
+        "confusion_matrix": [
+          [
+            323,
+            0,
+            1,
+            24
+          ],
+          [
+            20,
+            269,
+            0,
+            60
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            29,
+            62,
+            7,
+            714
+          ]
+        ],
+        "population_count": 68,
+        "synapse_count": 640,
+        "timesteps": 8
+      },
+      "normal_behavior_isolation_forest": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.9447983014861996,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.8895966029723992
+        },
+        "normal_false_alarm_rate": 0.11040339702760085,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            1509,
+            0
+          ],
+          [
+            52,
+            419
+          ]
+        ]
+      }
+    },
+    "resources": {}
+  },
+  {
+    "seed": 7,
+    "representation": "time",
+    "train_windows": 1861,
+    "test_windows": 1980,
+    "train_rpm": [
+      "1772",
+      "1797"
+    ],
+    "test_rpm": [
+      "1730",
+      "1750"
+    ],
+    "models": {
+      "nearest_centroid": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.7887978084228455,
+        "per_class_recall": {
+          "ball": 0.7787356321839081,
+          "inner_race": 0.7077363896848138,
+          "normal": 1.0,
+          "outer_race": 0.6687192118226601
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.07024519549370443,
+        "confusion_matrix": [
+          [
+            271,
+            46,
+            30,
+            1
+          ],
+          [
+            47,
+            247,
+            0,
+            55
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            42,
+            151,
+            76,
+            543
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.006558181808537079
+      },
+      "logistic_regression": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8376245585827321,
+        "per_class_recall": {
+          "ball": 0.9540229885057471,
+          "inner_race": 0.7163323782234957,
+          "normal": 0.9978768577494692,
+          "outer_race": 0.6822660098522167
+        },
+        "normal_false_alarm_rate": 0.0021231422505307855,
+        "missed_fault_rate": 0.0026507620941020544,
+        "confusion_matrix": [
+          [
+            332,
+            12,
+            1,
+            3
+          ],
+          [
+            21,
+            250,
+            0,
+            78
+          ],
+          [
+            1,
+            0,
+            470,
+            0
+          ],
+          [
+            126,
+            129,
+            3,
+            554
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.05377702020470881
+      },
+      "linear_svm": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8629335045944077,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7965616045845272,
+          "normal": 1.0,
+          "outer_race": 0.6724137931034483
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0006626905235255136,
+        "confusion_matrix": [
+          [
+            342,
+            5,
+            1,
+            0
+          ],
+          [
+            8,
+            278,
+            0,
+            63
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            116,
+            150,
+            0,
+            546
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.0533541919066185
+      },
+      "random_forest": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8986398506641071,
+        "per_class_recall": {
+          "ball": 0.9741379310344828,
+          "inner_race": 0.664756446991404,
+          "normal": 1.0,
+          "outer_race": 0.9556650246305419
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            339,
+            2,
+            0,
+            7
+          ],
+          [
+            53,
+            232,
+            0,
+            64
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            21,
+            15,
+            0,
+            776
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.651949292931922
+      },
+      "spiking_reservoir": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8898897742082704,
+        "per_class_recall": {
+          "ball": 0.985632183908046,
+          "inner_race": 0.7020057306590258,
+          "normal": 1.0,
+          "outer_race": 0.8719211822660099
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0006626905235255136,
+        "confusion_matrix": [
+          [
+            343,
+            3,
+            1,
+            1
+          ],
+          [
+            43,
+            245,
+            0,
+            61
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            27,
+            77,
+            0,
+            708
+          ]
+        ],
+        "reservoir_size": 256,
+        "estimated_reservoir_synapses": 1536
+      },
+      "supervised_snn": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8869135837320798,
+        "per_class_recall": {
+          "ball": 0.9626436781609196,
+          "inner_race": 0.7020057306590258,
+          "normal": 1.0,
+          "outer_race": 0.8830049261083743
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0026507620941020544,
+        "confusion_matrix": [
+          [
+            335,
+            1,
+            1,
+            11
+          ],
+          [
+            31,
+            245,
+            0,
+            73
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            31,
+            61,
+            3,
+            717
+          ]
+        ],
+        "population_count": 68,
+        "synapse_count": 640,
+        "timesteps": 8
+      },
+      "normal_behavior_isolation_forest": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.9469214437367304,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.8938428874734607
+        },
+        "normal_false_alarm_rate": 0.10615711252653928,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            1509,
+            0
+          ],
+          [
+            50,
+            421
+          ]
+        ]
+      }
+    },
+    "resources": {}
+  },
+  {
+    "seed": 42,
+    "representation": "time",
+    "train_windows": 1861,
+    "test_windows": 1980,
+    "train_rpm": [
+      "1772",
+      "1797"
+    ],
+    "test_rpm": [
+      "1730",
+      "1750"
+    ],
+    "models": {
+      "nearest_centroid": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.7887978084228455,
+        "per_class_recall": {
+          "ball": 0.7787356321839081,
+          "inner_race": 0.7077363896848138,
+          "normal": 1.0,
+          "outer_race": 0.6687192118226601
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.07024519549370443,
+        "confusion_matrix": [
+          [
+            271,
+            46,
+            30,
+            1
+          ],
+          [
+            47,
+            247,
+            0,
+            55
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            42,
+            151,
+            76,
+            543
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.005170101014135236
+      },
+      "logistic_regression": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8376245585827321,
+        "per_class_recall": {
+          "ball": 0.9540229885057471,
+          "inner_race": 0.7163323782234957,
+          "normal": 0.9978768577494692,
+          "outer_race": 0.6822660098522167
+        },
+        "normal_false_alarm_rate": 0.0021231422505307855,
+        "missed_fault_rate": 0.0026507620941020544,
+        "confusion_matrix": [
+          [
+            332,
+            12,
+            1,
+            3
+          ],
+          [
+            21,
+            250,
+            0,
+            78
+          ],
+          [
+            1,
+            0,
+            470,
+            0
+          ],
+          [
+            126,
+            129,
+            3,
+            554
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.049421666666272686
+      },
+      "linear_svm": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8629335045944077,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7965616045845272,
+          "normal": 1.0,
+          "outer_race": 0.6724137931034483
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0006626905235255136,
+        "confusion_matrix": [
+          [
+            342,
+            5,
+            1,
+            0
+          ],
+          [
+            8,
+            278,
+            0,
+            63
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            116,
+            150,
+            0,
+            546
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.055792373740302416
+      },
+      "random_forest": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8835968707214137,
+        "per_class_recall": {
+          "ball": 0.9741379310344828,
+          "inner_race": 0.6045845272206304,
+          "normal": 1.0,
+          "outer_race": 0.9556650246305419
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            339,
+            2,
+            0,
+            7
+          ],
+          [
+            53,
+            211,
+            0,
+            85
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            22,
+            14,
+            0,
+            776
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.6895522222174519
+      },
+      "spiking_reservoir": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8939886892411346,
+        "per_class_recall": {
+          "ball": 0.9798850574712644,
+          "inner_race": 0.7106017191977078,
+          "normal": 1.0,
+          "outer_race": 0.8854679802955665
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0026507620941020544,
+        "confusion_matrix": [
+          [
+            341,
+            5,
+            1,
+            1
+          ],
+          [
+            42,
+            248,
+            0,
+            59
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            24,
+            66,
+            3,
+            719
+          ]
+        ],
+        "reservoir_size": 256,
+        "estimated_reservoir_synapses": 1536
+      },
+      "supervised_snn": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8801196004535596,
+        "per_class_recall": {
+          "ball": 0.985632183908046,
+          "inner_race": 0.7306590257879656,
+          "normal": 1.0,
+          "outer_race": 0.8041871921182266
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.02253147779986746,
+        "confusion_matrix": [
+          [
+            343,
+            1,
+            1,
+            3
+          ],
+          [
+            34,
+            255,
+            0,
+            60
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            59,
+            67,
+            33,
+            653
+          ]
+        ],
+        "population_count": 68,
+        "synapse_count": 640,
+        "timesteps": 8
+      },
+      "normal_behavior_isolation_forest": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.9416135881104034,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.8832271762208068
+        },
+        "normal_false_alarm_rate": 0.11677282377919321,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            1509,
+            0
+          ],
+          [
+            55,
+            416
+          ]
+        ]
+      }
+    },
+    "resources": {}
+  },
+  {
+    "seed": 1,
+    "representation": "fused",
+    "train_windows": 1861,
+    "test_windows": 1980,
+    "train_rpm": [
+      "1772",
+      "1797"
+    ],
+    "test_rpm": [
+      "1730",
+      "1750"
+    ],
+    "models": {
+      "nearest_centroid": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8491979194602453,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7736389684813754,
+          "normal": 1.0,
+          "outer_race": 0.6403940886699507
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            342,
+            6,
+            0,
+            0
+          ],
+          [
+            58,
+            270,
+            0,
+            21
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            119,
+            173,
+            0,
+            520
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.005748888890428299
+      },
+      "logistic_regression": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9412607449856734,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7650429799426934,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            267,
+            0,
+            82
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.04484712121528432
+      },
+      "linear_svm": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9391117478510029,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7564469914040115,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            264,
+            0,
+            85
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.02204429292392851
+      },
+      "random_forest": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9584527220630372,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.833810888252149,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            291,
+            0,
+            58
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.7389880303173524
+      },
+      "spiking_reservoir": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.92042741165234,
+        "per_class_recall": {
+          "ball": 0.9166666666666666,
+          "inner_race": 0.7650429799426934,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            319,
+            0,
+            0,
+            29
+          ],
+          [
+            0,
+            267,
+            0,
+            82
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "reservoir_size": 256,
+        "estimated_reservoir_synapses": 9216
+      },
+      "supervised_snn": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9978510028653296,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.9914040114613181,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            346,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "population_count": 68,
+        "synapse_count": 2560,
+        "timesteps": 8
+      },
+      "normal_behavior_isolation_forest": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.505307855626327,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.010615711252653927
+        },
+        "normal_false_alarm_rate": 0.9893842887473461,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            1509,
+            0
+          ],
+          [
+            466,
+            5
+          ]
+        ]
+      }
+    },
+    "resources": {}
+  },
+  {
+    "seed": 7,
+    "representation": "fused",
+    "train_windows": 1861,
+    "test_windows": 1980,
+    "train_rpm": [
+      "1772",
+      "1797"
+    ],
+    "test_rpm": [
+      "1730",
+      "1750"
+    ],
+    "models": {
+      "nearest_centroid": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8491979194602453,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7736389684813754,
+          "normal": 1.0,
+          "outer_race": 0.6403940886699507
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            342,
+            6,
+            0,
+            0
+          ],
+          [
+            58,
+            270,
+            0,
+            21
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            119,
+            173,
+            0,
+            520
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.007549848471006209
+      },
+      "logistic_regression": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9412607449856734,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7650429799426934,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            267,
+            0,
+            82
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.03548818181805087
+      },
+      "linear_svm": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9391117478510029,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7564469914040115,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            264,
+            0,
+            85
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.019442525250141066
+      },
+      "random_forest": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9570200573065902,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.828080229226361,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            289,
+            0,
+            60
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.6927400505207856
+      },
+      "spiking_reservoir": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9792263610315186,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.9169054441260746,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            320,
+            0,
+            29
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "reservoir_size": 256,
+        "estimated_reservoir_synapses": 9216
+      },
+      "supervised_snn": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9949856733524356,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.9799426934097422,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            342,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "population_count": 68,
+        "synapse_count": 2560,
+        "timesteps": 8
+      },
+      "normal_behavior_isolation_forest": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.5021231422505308,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.004246284501061571
+        },
+        "normal_false_alarm_rate": 0.9957537154989384,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            1509,
+            0
+          ],
+          [
+            469,
+            2
+          ]
+        ]
+      }
+    },
+    "resources": {}
+  },
+  {
+    "seed": 42,
+    "representation": "fused",
+    "train_windows": 1861,
+    "test_windows": 1980,
+    "train_rpm": [
+      "1772",
+      "1797"
+    ],
+    "test_rpm": [
+      "1730",
+      "1750"
+    ],
+    "models": {
+      "nearest_centroid": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.8491979194602453,
+        "per_class_recall": {
+          "ball": 0.9827586206896551,
+          "inner_race": 0.7736389684813754,
+          "normal": 1.0,
+          "outer_race": 0.6403940886699507
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            342,
+            6,
+            0,
+            0
+          ],
+          [
+            58,
+            270,
+            0,
+            21
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            119,
+            173,
+            0,
+            520
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.0052203535398637705
+      },
+      "logistic_regression": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9412607449856734,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7650429799426934,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            267,
+            0,
+            82
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.028909444444427133
+      },
+      "linear_svm": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9391117478510029,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7564469914040115,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            264,
+            0,
+            85
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.02214646465474307
+      },
+      "random_forest": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9620343839541547,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.8481375358166189,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            296,
+            0,
+            53
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "mean_inference_ms_per_window": 0.6482842929233242
+      },
+      "spiking_reservoir": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9434097421203438,
+        "per_class_recall": {
+          "ball": 1.0,
+          "inner_race": 0.7736389684813754,
+          "normal": 1.0,
+          "outer_race": 1.0
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            348,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            270,
+            0,
+            79
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            812
+          ]
+        ],
+        "reservoir_size": 256,
+        "estimated_reservoir_synapses": 9216
+      },
+      "supervised_snn": {
+        "labels": [
+          "ball",
+          "inner_race",
+          "normal",
+          "outer_race"
+        ],
+        "balanced_accuracy": 0.9989737274220033,
+        "per_class_recall": {
+          "ball": 0.9971264367816092,
+          "inner_race": 1.0,
+          "normal": 1.0,
+          "outer_race": 0.9987684729064039
+        },
+        "normal_false_alarm_rate": 0.0,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            347,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            349,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            471,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            811
+          ]
+        ],
+        "population_count": 68,
+        "synapse_count": 2560,
+        "timesteps": 8
+      },
+      "normal_behavior_isolation_forest": {
+        "labels": [
+          "fault",
+          "normal"
+        ],
+        "balanced_accuracy": 0.5010615711252654,
+        "per_class_recall": {
+          "fault": 1.0,
+          "normal": 0.0021231422505307855
+        },
+        "normal_false_alarm_rate": 0.9978768577494692,
+        "missed_fault_rate": 0.0,
+        "confusion_matrix": [
+          [
+            1509,
+            0
+          ],
+          [
+            470,
+            1
+          ]
+        ]
+      }
+    },
+    "resources": {}
+  }
+]

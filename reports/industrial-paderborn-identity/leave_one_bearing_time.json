@@ -1,0 +1,261 @@
+{
+  "dataset": "Paderborn leave-one-bearing-out binary normal/fault",
+  "representation": "time",
+  "seed": 7,
+  "identities": [
+    "K001",
+    "KA01",
+    "KI01",
+    "KI05"
+  ],
+  "folds": {
+    "K001": {
+      "held_bearing": "K001",
+      "held_damage_class": "normal",
+      "train_windows": 7458,
+      "test_windows": 2484,
+      "status": "not_trainable_binary_fold",
+      "models": {}
+    },
+    "KA01": {
+      "held_bearing": "KA01",
+      "held_damage_class": "outer_race",
+      "train_windows": 7457,
+      "test_windows": 4969,
+      "models": {
+        "logistic": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.6651550202989271,
+          "per_class_recall": {
+            "fault": 0.5098591549295775,
+            "normal": 0.820450885668277
+          },
+          "normal_false_alarm_rate": 0.17954911433172302,
+          "missed_fault_rate": 0.49014084507042255,
+          "confusion_matrix": [
+            [
+              1267,
+              1218
+            ],
+            [
+              446,
+              2038
+            ]
+          ]
+        },
+        "random_forest": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.9997987927565393,
+          "per_class_recall": {
+            "fault": 0.9995975855130784,
+            "normal": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.00040241448692152917,
+          "confusion_matrix": [
+            [
+              2484,
+              1
+            ],
+            [
+              0,
+              2484
+            ]
+          ]
+        },
+        "supervised_snn": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.9744454650608967,
+          "per_class_recall": {
+            "fault": 0.9549295774647887,
+            "normal": 0.9939613526570048
+          },
+          "normal_false_alarm_rate": 0.006038647342995169,
+          "missed_fault_rate": 0.04507042253521127,
+          "confusion_matrix": [
+            [
+              2373,
+              112
+            ],
+            [
+              15,
+              2469
+            ]
+          ],
+          "population_count": 34,
+          "synapse_count": 256,
+          "timesteps": 8
+        }
+      }
+    },
+    "KI01": {
+      "held_bearing": "KI01",
+      "held_damage_class": "inner_race",
+      "train_windows": 7461,
+      "test_windows": 4965,
+      "models": {
+        "logistic": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.49219576024160433,
+          "per_class_recall": {
+            "fault": 0.0761789600967352,
+            "normal": 0.9082125603864735
+          },
+          "normal_false_alarm_rate": 0.09178743961352658,
+          "missed_fault_rate": 0.9238210399032648,
+          "confusion_matrix": [
+            [
+              189,
+              2292
+            ],
+            [
+              228,
+              2256
+            ]
+          ]
+        },
+        "random_forest": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.8595324465941152,
+          "per_class_recall": {
+            "fault": 0.7190648931882305,
+            "normal": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.2809351068117695,
+          "confusion_matrix": [
+            [
+              1784,
+              697
+            ],
+            [
+              0,
+              2484
+            ]
+          ]
+        },
+        "supervised_snn": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.7412336170353625,
+          "per_class_recall": {
+            "fault": 0.48286981056025796,
+            "normal": 0.999597423510467
+          },
+          "normal_false_alarm_rate": 0.00040257648953301127,
+          "missed_fault_rate": 0.5171301894397421,
+          "confusion_matrix": [
+            [
+              1198,
+              1283
+            ],
+            [
+              1,
+              2483
+            ]
+          ],
+          "population_count": 34,
+          "synapse_count": 256,
+          "timesteps": 8
+        }
+      }
+    },
+    "KI05": {
+      "held_bearing": "KI05",
+      "held_damage_class": "inner_race",
+      "train_windows": 7450,
+      "test_windows": 4976,
+      "models": {
+        "logistic": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.4677777260825624,
+          "per_class_recall": {
+            "fault": 0.010032102728731942,
+            "normal": 0.9255233494363929
+          },
+          "normal_false_alarm_rate": 0.07447665056360708,
+          "missed_fault_rate": 0.9899678972712681,
+          "confusion_matrix": [
+            [
+              25,
+              2467
+            ],
+            [
+              185,
+              2299
+            ]
+          ]
+        },
+        "random_forest": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.810593900481541,
+          "per_class_recall": {
+            "fault": 0.6211878009630819,
+            "normal": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.37881219903691815,
+          "confusion_matrix": [
+            [
+              1548,
+              944
+            ],
+            [
+              0,
+              2484
+            ]
+          ]
+        },
+        "supervised_snn": {
+          "labels": [
+            "fault",
+            "normal"
+          ],
+          "balanced_accuracy": 0.6611019998294058,
+          "per_class_recall": {
+            "fault": 0.3306581059390048,
+            "normal": 0.9915458937198067
+          },
+          "normal_false_alarm_rate": 0.008454106280193236,
+          "missed_fault_rate": 0.6693418940609952,
+          "confusion_matrix": [
+            [
+              824,
+              1668
+            ],
+            [
+              21,
+              2463
+            ]
+          ],
+          "population_count": 34,
+          "synapse_count": 256,
+          "timesteps": 8
+        }
+      }
+    }
+  }
+}

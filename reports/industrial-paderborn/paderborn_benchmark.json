@@ -1,0 +1,89 @@
+{
+  "dataset": "Paderborn K001 healthy + KI01 real inner-race damage",
+  "held_condition": "N15_M07_F10",
+  "train_condition_ids": [
+    "N09_M07_F10",
+    "N15_M01_F10",
+    "N15_M07_F04"
+  ],
+  "test_condition_ids": [
+    "N15_M07_F10"
+  ],
+  "train_windows": 7445,
+  "test_windows": 2480,
+  "seed": 7,
+  "models": {
+    "logistic_regression": {
+      "labels": [
+        "inner_race",
+        "normal"
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_recall": {
+        "inner_race": 1.0,
+        "normal": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          1240,
+          0
+        ],
+        [
+          0,
+          1240
+        ]
+      ]
+    },
+    "random_forest": {
+      "labels": [
+        "inner_race",
+        "normal"
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_recall": {
+        "inner_race": 1.0,
+        "normal": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          1240,
+          0
+        ],
+        [
+          0,
+          1240
+        ]
+      ]
+    },
+    "supervised_snn": {
+      "labels": [
+        "inner_race",
+        "normal"
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_recall": {
+        "inner_race": 1.0,
+        "normal": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          1240,
+          0
+        ],
+        [
+          0,
+          1240
+        ]
+      ],
+      "population_count": 34,
+      "synapse_count": 1216,
+      "timesteps": 8
+    }
+  }
+}

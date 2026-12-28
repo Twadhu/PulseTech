@@ -1,0 +1,1480 @@
+{
+  "seed": 7,
+  "splits": {
+    "load_forward": {
+      "representation": "fused",
+      "train_windows": 931,
+      "test_windows": 991,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9414285714285714,
+          "per_class_recall": {
+            "ball": 1.0,
+            "inner_race": 0.7657142857142857,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              174,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              134,
+              0,
+              41
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.989975369458128,
+          "per_class_recall": {
+            "ball": 0.9827586206896551,
+            "inner_race": 0.9771428571428571,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              171,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              171,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "parameter_count": 2628
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9914285714285714,
+          "per_class_recall": {
+            "ball": 1.0,
+            "inner_race": 0.9657142857142857,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              174,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              169,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "timesteps": 8
+        }
+      }
+    },
+    "load_reverse": {
+      "representation": "fused",
+      "train_windows": 991,
+      "test_windows": 931,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9745484400656814,
+          "per_class_recall": {
+            "ball": 0.9080459770114943,
+            "inner_race": 1.0,
+            "normal": 1.0,
+            "outer_race": 0.9901477832512315
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              158,
+              8,
+              0,
+              8
+            ],
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              177,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              402
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9439655172413793,
+          "per_class_recall": {
+            "ball": 0.8793103448275862,
+            "inner_race": 0.896551724137931,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              153,
+              2,
+              0,
+              19
+            ],
+            [
+              0,
+              156,
+              0,
+              18
+            ],
+            [
+              0,
+              0,
+              177,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "parameter_count": 2628
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9813218390804598,
+          "per_class_recall": {
+            "ball": 0.9252873563218391,
+            "inner_race": 1.0,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              161,
+              1,
+              0,
+              12
+            ],
+            [
+              0,
+              174,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              177,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "timesteps": 8
+        }
+      }
+    },
+    "unseen_21_mil": {
+      "representation": "fused",
+      "train_windows": 1342,
+      "test_windows": 993,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.4353448275862069,
+          "per_class_recall": {
+            "ball": 0.16379310344827586,
+            "inner_race": 0.5775862068965517,
+            "normal": 1.0,
+            "outer_race": 0.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              19,
+              0,
+              0,
+              97
+            ],
+            [
+              19,
+              67,
+              0,
+              30
+            ],
+            [
+              0,
+              0,
+              413,
+              0
+            ],
+            [
+              0,
+              348,
+              0,
+              0
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.5107758620689655,
+          "per_class_recall": {
+            "ball": 0.2413793103448276,
+            "inner_race": 0.8017241379310345,
+            "normal": 1.0,
+            "outer_race": 0.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              28,
+              0,
+              0,
+              88
+            ],
+            [
+              9,
+              93,
+              0,
+              14
+            ],
+            [
+              0,
+              0,
+              413,
+              0
+            ],
+            [
+              0,
+              348,
+              0,
+              0
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "parameter_count": 2628
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.540948275862069,
+          "per_class_recall": {
+            "ball": 0.46551724137931033,
+            "inner_race": 0.6982758620689655,
+            "normal": 1.0,
+            "outer_race": 0.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              54,
+              0,
+              0,
+              62
+            ],
+            [
+              14,
+              81,
+              0,
+              21
+            ],
+            [
+              0,
+              0,
+              413,
+              0
+            ],
+            [
+              0,
+              348,
+              0,
+              0
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "timesteps": 8
+        }
+      }
+    },
+    "recording_level": {
+      "representation": "fused",
+      "train_windows": 901,
+      "test_windows": 1021,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9065065681444993,
+          "per_class_recall": {
+            "ball": 0.9852216748768473,
+            "inner_race": 1.0,
+            "normal": 1.0,
+            "outer_race": 0.6408045977011494
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              200,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              175,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              295,
+              0
+            ],
+            [
+              0,
+              125,
+              0,
+              223
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9097906403940886,
+          "per_class_recall": {
+            "ball": 0.9753694581280788,
+            "inner_race": 1.0,
+            "normal": 1.0,
+            "outer_race": 0.6637931034482759
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              198,
+              0,
+              0,
+              5
+            ],
+            [
+              0,
+              175,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              295,
+              0
+            ],
+            [
+              0,
+              117,
+              0,
+              231
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "parameter_count": 2628
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9129720853858785,
+          "per_class_recall": {
+            "ball": 0.9852216748768473,
+            "inner_race": 1.0,
+            "normal": 1.0,
+            "outer_race": 0.6666666666666666
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              200,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              175,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              295,
+              0
+            ],
+            [
+              0,
+              116,
+              0,
+              232
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "timesteps": 8
+        }
+      }
+    }
+  },
+  "feature_ablation": {
+    "time": {
+      "representation": "time",
+      "train_windows": 931,
+      "test_windows": 991,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.83759420834377,
+          "per_class_recall": {
+            "ball": 0.9540229885057471,
+            "inner_race": 0.7257142857142858,
+            "normal": 0.9957627118644068,
+            "outer_race": 0.6748768472906403
+          },
+          "normal_false_alarm_rate": 0.00423728813559322,
+          "missed_fault_rate": 0.003973509933774834,
+          "confusion_matrix": [
+            [
+              166,
+              7,
+              0,
+              1
+            ],
+            [
+              7,
+              127,
+              0,
+              41
+            ],
+            [
+              1,
+              0,
+              235,
+              0
+            ],
+            [
+              61,
+              68,
+              3,
+              274
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.8112641590826863,
+          "per_class_recall": {
+            "ball": 0.8850574712643678,
+            "inner_race": 0.6228571428571429,
+            "normal": 0.9957627118644068,
+            "outer_race": 0.7413793103448276
+          },
+          "normal_false_alarm_rate": 0.00423728813559322,
+          "missed_fault_rate": 0.038410596026490065,
+          "confusion_matrix": [
+            [
+              154,
+              7,
+              12,
+              1
+            ],
+            [
+              1,
+              109,
+              0,
+              65
+            ],
+            [
+              1,
+              0,
+              235,
+              0
+            ],
+            [
+              41,
+              47,
+              17,
+              301
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 640,
+          "parameter_count": 708
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.887504105090312,
+          "per_class_recall": {
+            "ball": 0.9770114942528736,
+            "inner_race": 0.7257142857142858,
+            "normal": 1.0,
+            "outer_race": 0.8472906403940886
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.007947019867549669,
+          "confusion_matrix": [
+            [
+              170,
+              0,
+              2,
+              2
+            ],
+            [
+              17,
+              127,
+              0,
+              31
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              21,
+              37,
+              4,
+              344
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 640,
+          "timesteps": 8
+        }
+      }
+    },
+    "fft": {
+      "representation": "fft",
+      "train_windows": 931,
+      "test_windows": 991,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.8470935960591133,
+          "per_class_recall": {
+            "ball": 0.9655172413793104,
+            "inner_race": 0.4228571428571429,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              168,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              74,
+              0,
+              101
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.8470853858784892,
+          "per_class_recall": {
+            "ball": 0.9597701149425287,
+            "inner_race": 0.42857142857142855,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              167,
+              0,
+              0,
+              7
+            ],
+            [
+              0,
+              75,
+              0,
+              100
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 1280,
+          "parameter_count": 1348
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9214285714285715,
+          "per_class_recall": {
+            "ball": 1.0,
+            "inner_race": 0.6857142857142857,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              174,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              120,
+              0,
+              55
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 1280,
+          "timesteps": 8
+        }
+      }
+    },
+    "envelope": {
+      "representation": "envelope",
+      "train_windows": 931,
+      "test_windows": 991,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.8748193760262726,
+          "per_class_recall": {
+            "ball": 0.9942528735632183,
+            "inner_race": 0.6971428571428572,
+            "normal": 1.0,
+            "outer_race": 0.8078817733990148
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              173,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              122,
+              0,
+              53
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              55,
+              23,
+              0,
+              328
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9299507389162562,
+          "per_class_recall": {
+            "ball": 0.9655172413793104,
+            "inner_race": 0.7542857142857143,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              168,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              132,
+              0,
+              43
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 768,
+          "parameter_count": 836
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9815270935960592,
+          "per_class_recall": {
+            "ball": 1.0,
+            "inner_race": 1.0,
+            "normal": 1.0,
+            "outer_race": 0.9261083743842364
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              174,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              175,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              9,
+              21,
+              0,
+              376
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 768,
+          "timesteps": 8
+        }
+      }
+    },
+    "wavelet": {
+      "representation": "wavelet",
+      "train_windows": 931,
+      "test_windows": 991,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.7687274220032841,
+          "per_class_recall": {
+            "ball": 0.9712643678160919,
+            "inner_race": 0.5371428571428571,
+            "normal": 1.0,
+            "outer_race": 0.5665024630541872
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              169,
+              5,
+              0,
+              0
+            ],
+            [
+              28,
+              94,
+              0,
+              53
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              58,
+              118,
+              0,
+              230
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.6392528735632184,
+          "per_class_recall": {
+            "ball": 0.47701149425287354,
+            "inner_race": 0.22285714285714286,
+            "normal": 1.0,
+            "outer_race": 0.8571428571428571
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.003973509933774834,
+          "confusion_matrix": [
+            [
+              83,
+              9,
+              3,
+              79
+            ],
+            [
+              0,
+              39,
+              0,
+              136
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              58,
+              0,
+              0,
+              348
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 640,
+          "parameter_count": 708
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.8776436781609196,
+          "per_class_recall": {
+            "ball": 0.9022988505747126,
+            "inner_race": 0.7314285714285714,
+            "normal": 1.0,
+            "outer_race": 0.8768472906403941
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              157,
+              9,
+              0,
+              8
+            ],
+            [
+              23,
+              128,
+              0,
+              24
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              46,
+              4,
+              0,
+              356
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 640,
+          "timesteps": 8
+        }
+      }
+    },
+    "fused": {
+      "representation": "fused",
+      "train_windows": 931,
+      "test_windows": 991,
+      "seed": 7,
+      "models": {
+        "logistic": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9414285714285714,
+          "per_class_recall": {
+            "ball": 1.0,
+            "inner_race": 0.7657142857142857,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              174,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              134,
+              0,
+              41
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ]
+        },
+        "equivalent_ann": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.989975369458128,
+          "per_class_recall": {
+            "ball": 0.9827586206896551,
+            "inner_race": 0.9771428571428571,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              171,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              171,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "parameter_count": 2628
+        },
+        "snn": {
+          "labels": [
+            "ball",
+            "inner_race",
+            "normal",
+            "outer_race"
+          ],
+          "balanced_accuracy": 0.9914285714285714,
+          "per_class_recall": {
+            "ball": 1.0,
+            "inner_race": 0.9657142857142857,
+            "normal": 1.0,
+            "outer_race": 1.0
+          },
+          "normal_false_alarm_rate": 0.0,
+          "missed_fault_rate": 0.0,
+          "confusion_matrix": [
+            [
+              174,
+              0,
+              0,
+              0
+            ],
+            [
+              4,
+              169,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              236,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              406
+            ]
+          ],
+          "population_count": 68,
+          "synapse_count": 2560,
+          "timesteps": 8
+        }
+      }
+    }
+  },
+  "population_scaling": {
+    "64": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 0.9914285714285714,
+      "per_class_recall": {
+        "ball": 1.0,
+        "inner_race": 0.9657142857142857,
+        "normal": 1.0,
+        "outer_race": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          174,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          169,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          406
+        ]
+      ],
+      "population_count": 68,
+      "synapse_count": 2560,
+      "timesteps": 8
+    },
+    "32": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 1.0,
+      "per_class_recall": {
+        "ball": 1.0,
+        "inner_race": 1.0,
+        "normal": 1.0,
+        "outer_race": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          174,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          175,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          406
+        ]
+      ],
+      "population_count": 36,
+      "synapse_count": 1280,
+      "timesteps": 8
+    },
+    "16": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 0.9171428571428571,
+      "per_class_recall": {
+        "ball": 1.0,
+        "inner_race": 0.6685714285714286,
+        "normal": 1.0,
+        "outer_race": 1.0
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          174,
+          0,
+          0,
+          0
+        ],
+        [
+          48,
+          117,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          406
+        ]
+      ],
+      "population_count": 20,
+      "synapse_count": 640,
+      "timesteps": 8
+    },
+    "8": {
+      "labels": [
+        "ball",
+        "inner_race",
+        "normal",
+        "outer_race"
+      ],
+      "balanced_accuracy": 0.8635632183908046,
+      "per_class_recall": {
+        "ball": 0.9252873563218391,
+        "inner_race": 0.5314285714285715,
+        "normal": 1.0,
+        "outer_race": 0.9975369458128078
+      },
+      "normal_false_alarm_rate": 0.0,
+      "missed_fault_rate": 0.0,
+      "confusion_matrix": [
+        [
+          161,
+          0,
+          0,
+          13
+        ],
+        [
+          10,
+          93,
+          0,
+          72
+        ],
+        [
+          0,
+          0,
+          236,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          405
+        ]
+      ],
+      "population_count": 12,
+      "synapse_count": 320,
+      "timesteps": 8
+    }
+  }
+}
