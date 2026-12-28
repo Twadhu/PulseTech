@@ -1,0 +1,163 @@
+{
+  "purpose": "Research preservation only; no production integration, no new performance or hardware claim.",
+  "source": "Original user-uploaded and Library-recovered research artifacts",
+  "date": "2026-12-28",
+  "files": {
+    "MachinePulse_Test_Results.pdf": {
+      "sha256": "a9ab6d8c17cf6cfe54fe4aa16e9b146380a8e609ec7bd0b72306de643f15fd42",
+      "bytes": 54042,
+      "original_filename": "MachinePulse_Test_Results.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Product_Brief.pdf": {
+      "sha256": "30421cedee3d5e08c9efe4a694c04e9340134ccf366c5ed94ec19b6dc4826e15",
+      "bytes": 221667,
+      "original_filename": "MachinePulse_UMIL_Product_Brief.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_Test_Results.pdf": {
+      "sha256": "7862c4912b21b052dcb99126d416875d24681046375850737ba61f6f6fb6c9eb",
+      "bytes": 70782,
+      "original_filename": "MachinePulse_Studio2_Test_Results.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio_v1_Competition_Package.zip": {
+      "sha256": "ebdc16d7d5b27f7380d42ef2c867ddfac3ff459ae4008efdc60556383da95a32",
+      "bytes": 371690,
+      "original_filename": "MachinePulse_Studio_v1_Competition_Package.zip",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_UMIL_Competition_Package.zip": {
+      "sha256": "e418aa111c0c067c7782eec6f779ebd5a217ce0f0b4f7efc71d54bdc2c3619a1",
+      "bytes": 7009962,
+      "original_filename": "MachinePulse_Studio2_UMIL_Competition_Package.zip",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_UMIL_Integration.patch": {
+      "sha256": "3c470ad3dcc0f64e88094d17c89c2a875248570c75adaee7909e3cd8143ad5f9",
+      "bytes": 7539622,
+      "original_filename": "MachinePulse_Studio2_UMIL_Integration.patch",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Introduction_Slide.pdf": {
+      "sha256": "9a7a7725007264490af69c39855ca862db89ce799d6021f96d06060155aad980",
+      "bytes": 212861,
+      "original_filename": "MachinePulse_UMIL_Introduction_Slide.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_UMIL_SHA256SUMS.txt": {
+      "sha256": "6ce9d0db5885cb4e2158fbe958ab6062f578d6c64fbc284ae95674cd9e6173f1",
+      "bytes": 867,
+      "original_filename": "MachinePulse_Studio2_UMIL_SHA256SUMS.txt",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Live_Screenshot.png": {
+      "sha256": "1481f60b9a26f51a11bb1fed7a309b936321ad74440d37a3ec67b25b338e80c2",
+      "bytes": 159517,
+      "original_filename": "MachinePulse_UMIL_Live_Screenshot.png",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio_v2_Checkpoint.zip": {
+      "sha256": "d384f233cef88896fb29e3650648cb459e2e398981991741f6da58890f0698a7",
+      "bytes": 1543747,
+      "original_filename": "MachinePulse_Studio_v2_Checkpoint.zip",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_Supplemental_QA.zip": {
+      "sha256": "56b8d4f2ab525024bf8ef1d8490ffcdfd5858c9ed0766a72116f4696c297da60",
+      "bytes": 94357,
+      "original_filename": "MachinePulse_Studio2_Supplemental_QA.zip",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_Product_Brief.pdf": {
+      "sha256": "1a716e38388a9a905e2b3cf8d357732e1c350bb8bf7280730a436edb9eafd380",
+      "bytes": 70273,
+      "original_filename": "MachinePulse_Studio2_Product_Brief.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Judge_Quick_Start.pdf": {
+      "sha256": "28e209ab8706b37ca520adec0732cdf0bca9a34fd727c0d87adf197a7919fd0c",
+      "bytes": 50317,
+      "original_filename": "MachinePulse_UMIL_Judge_Quick_Start.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Test_Results.pdf": {
+      "sha256": "8db6ffe64d9b430659e4c7d725619ba626757715dde9219548204db830c708fd",
+      "bytes": 56499,
+      "original_filename": "MachinePulse_UMIL_Test_Results.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Verification.md": {
+      "sha256": "bea1df15526595dd0fe3597d9e81e1f9ba95ec3e1536a3ffc3ae99173f6aa92c",
+      "bytes": 6138,
+      "original_filename": "MachinePulse_UMIL_Verification.md",
+      "zip_crc": null
+    },
+    "frontend_logic_results.json": {
+      "sha256": "a1dcea6465f781e6b10b078ddbec83e75a5bd280889d0ba4cf813f79f960efe2",
+      "bytes": 1959,
+      "original_filename": "frontend_logic_results.json",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Quick_Start.md": {
+      "sha256": "0214b9552e946942c9c19197aa6c58ca59b2a0c010f6f62ad6829a3d79fec0e8",
+      "bytes": 5531,
+      "original_filename": "MachinePulse_UMIL_Quick_Start.md",
+      "zip_crc": null
+    },
+    "MachinePulse_Product_Brief.pdf": {
+      "sha256": "8a434ddd9e21ff465c60d06aadb4bb1dc03819258f676bc0fb8bf24b7682ae49",
+      "bytes": 349744,
+      "original_filename": "MachinePulse_Product_Brief.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_SHA256SUMS.txt": {
+      "sha256": "12857f3f97f19b86fd167b97c1b0d770012e3361fd6179dcbb3d4460c727ea16",
+      "bytes": 1352,
+      "original_filename": "MachinePulse_Studio2_SHA256SUMS.txt",
+      "zip_crc": null
+    },
+    "MachinePulse_Competition_Overview.pdf": {
+      "sha256": "8e5c996a84ecbf7cde912a226494829ad7025e6468a9f5f9a7dd5142a27c9f4a",
+      "bytes": 28662,
+      "original_filename": "MachinePulse_Competition_Overview.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_Introduction_Slide.pdf": {
+      "sha256": "14db257e2a74ce5bc62118544f7f59d3bfa33244a911cda0eb935449cb7fbcd1",
+      "bytes": 342072,
+      "original_filename": "MachinePulse_Introduction_Slide.pdf",
+      "zip_crc": null
+    },
+    "MachinePulse_UMIL_Competition_Demo_EN.md": {
+      "sha256": "a106367d70343e28d3eaec1f4e96ab02b8830a0098a817b8569f6c2423c7b903",
+      "bytes": 3302,
+      "original_filename": "MachinePulse_UMIL_Competition_Demo_EN.md",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_Integration.patch": {
+      "sha256": "4a120c89be7a4835e6d0500e01006d0252d95b981d638e9fee79d4656a2806cf",
+      "bytes": 2816952,
+      "original_filename": "MachinePulse_Studio2_Integration.patch",
+      "zip_crc": null
+    },
+    "machinepulse_umil_verification_results.json": {
+      "sha256": "e0b09455f52bb5604b7e83bfa76def04dfd23cfc6295c8e2e3850e90751fd002",
+      "bytes": 6365,
+      "original_filename": "machinepulse_umil_verification_results.json",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio_v1.patch": {
+      "sha256": "984b68881bf8e6d9f1d766b4cddc879bc56418dce60a9cff1c9e2af8991549f7",
+      "bytes": 671654,
+      "original_filename": "MachinePulse_Studio_v1.patch",
+      "zip_crc": null
+    },
+    "MachinePulse_Studio2_Competition_Package.zip": {
+      "sha256": "a2075bb9b4f610bdfbbf6d13c32fb8728ec6d104999d5f027c327f596b1f127b",
+      "bytes": 1745014,
+      "original_filename": "MachinePulse_Studio2_Competition_Package.zip",
+      "zip_crc": null
+    }
+  }
+}
