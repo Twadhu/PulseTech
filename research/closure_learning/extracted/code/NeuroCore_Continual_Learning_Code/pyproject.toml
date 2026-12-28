@@ -1,0 +1,28 @@
+[project]
+name = "closure"
+version = "0.1.0"
+description = "Continual healthy-model learning without fault assimilation (isolated research code)"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "numba>=0.61"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+report = ["matplotlib>=3.9", "reportlab>=4.2"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 140
+exclude = ["src/closure/frozen"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E741", "B023"]
+
+[tool.ruff.lint.per-file-ignores]
+"experiments/*" = ["F403", "F405", "I001", "E402"]

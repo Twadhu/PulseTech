@@ -1,0 +1,3034 @@
+{
+ "seeds": [
+  101,
+  102,
+  103
+ ],
+ "baseline_grid": {
+  "columns": [
+   "healthy_false_alarm_pct",
+   "miss_friction",
+   "miss_cooling",
+   "miss_resistance",
+   "miss_temperature_sensor",
+   "miss_stay",
+   "error_friction_x100",
+   "error_cooling_x100"
+  ],
+  "rows": {
+   "ema gate0 tau1200": [
+    3.95,
+    99.06,
+    99.96,
+    99.64,
+    99.79,
+    99.38,
+    12.56,
+    22.82
+   ],
+   "ema gate0 tau2400": [
+    6.05,
+    95.71,
+    98.42,
+    98.28,
+    97.6,
+    97.46,
+    13.5,
+    22.75
+   ],
+   "ema gate0 tau9600": [
+    7.86,
+    86.22,
+    86.2,
+    55.21,
+    82.53,
+    81.91,
+    14.72,
+    22.45
+   ],
+   "ctx gate0 ns6": [
+    1.95,
+    89.61,
+    86.28,
+    43.64,
+    72.63,
+    99.24,
+    5.76,
+    17.81
+   ],
+   "ctx gate0 ns6 tight": [
+    5.21,
+    78.23,
+    75.15,
+    37.82,
+    64.16,
+    96.31,
+    5.76,
+    17.81
+   ],
+   "ctx gate0 ns60": [
+    1.94,
+    89.84,
+    86.86,
+    43.37,
+    72.6,
+    99.32,
+    5.91,
+    17.99
+   ],
+   "ctx gate0 ns60 tight": [
+    5.4,
+    78.46,
+    75.77,
+    37.46,
+    64.27,
+    96.41,
+    5.91,
+    17.99
+   ],
+   "ctx gate0 ns600": [
+    1.9,
+    89.7,
+    85.96,
+    41.93,
+    72.64,
+    99.28,
+    6.42,
+    18.21
+   ],
+   "ctx gate0 ns600 tight": [
+    5.48,
+    78.11,
+    74.67,
+    35.46,
+    63.96,
+    95.06,
+    6.42,
+    18.21
+   ],
+   "ema gate1 tau1200": [
+    8.29,
+    97.72,
+    99.93,
+    99.04,
+    99.33,
+    95.05,
+    13.64,
+    22.04
+   ],
+   "ema gate1 tau2400": [
+    8.5,
+    92.65,
+    97.06,
+    97.43,
+    96.26,
+    73.81,
+    13.88,
+    21.89
+   ],
+   "ema gate1 tau9600": [
+    8.94,
+    82.94,
+    76.13,
+    48.39,
+    76.34,
+    44.75,
+    14.8,
+    22.11
+   ],
+   "ctx gate1 ns6": [
+    4.73,
+    86.78,
+    80.76,
+    43.23,
+    69.05,
+    95.22,
+    6.36,
+    18.57
+   ],
+   "ctx gate1 ns6 tight": [
+    11.15,
+    73.8,
+    59.53,
+    31.81,
+    57.82,
+    87.83,
+    6.48,
+    20.43
+   ],
+   "ctx gate1 ns60": [
+    2.92,
+    86.89,
+    83.27,
+    42.62,
+    70.87,
+    98.41,
+    5.97,
+    18.05
+   ],
+   "ctx gate1 ns60 tight": [
+    7.65,
+    75.72,
+    62.91,
+    31.82,
+    60.13,
+    93.78,
+    5.99,
+    19.04
+   ],
+   "ctx gate1 ns600": [
+    2.8,
+    87.0,
+    82.55,
+    40.2,
+    71.2,
+    97.96,
+    6.46,
+    18.28
+   ],
+   "ctx gate1 ns600 tight": [
+    8.34,
+    75.57,
+    65.56,
+    30.66,
+    60.07,
+    87.09,
+    6.41,
+    19.22
+   ],
+   "dual fast150": [
+    14.37,
+    83.87,
+    77.47,
+    67.22,
+    79.45,
+    28.17,
+    16.6,
+    21.62
+   ],
+   "dual fast300": [
+    14.14,
+    82.83,
+    78.2,
+    65.22,
+    81.64,
+    28.79,
+    16.36,
+    21.62
+   ],
+   "dual fast900": [
+    13.06,
+    81.01,
+    77.4,
+    57.08,
+    83.31,
+    30.58,
+    15.84,
+    21.7
+   ]
+  }
+ },
+ "note": "Each entry is [false alarm %, missed %] averaged over the seeds. th = slow thermal walk ratio x1000; D = discrepancy sd (cooling x100 / degC); iN = commissioning covariance inflated by N; fresh = fault state restarted at a jump.",
+ "round_1": {
+  "now": {
+   "A_healthy": [
+    2.94,
+    0.0
+   ],
+   "E_healthy": [
+    13.12,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.69,
+    0.0
+   ],
+   "C_transient_rub": [
+    34.64,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.06
+   ],
+   "B_cooling": [
+    0.0,
+    33.94
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    44.09
+   ],
+   "F_stay_fault": [
+    0.0,
+    60.27
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    49.56
+   ],
+   "D_symptom_vanishes": [
+    26.08,
+    23.33
+   ],
+   "ep_FA": [
+    0.32,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    10.95
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.46
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    29.3
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    33.54
+   ]
+  },
+  "fresh": {
+   "A_healthy": [
+    2.94,
+    0.0
+   ],
+   "E_healthy": [
+    13.12,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.69,
+    0.0
+   ],
+   "C_transient_rub": [
+    4.24,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.06
+   ],
+   "B_cooling": [
+    0.0,
+    33.94
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    44.09
+   ],
+   "F_stay_fault": [
+    0.0,
+    60.31
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    49.56
+   ],
+   "D_symptom_vanishes": [
+    23.55,
+    23.35
+   ],
+   "ep_FA": [
+    0.32,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    10.94
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.46
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    29.28
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    33.54
+   ]
+  },
+  "fresh th.003": {
+   "A_healthy": [
+    0.83,
+    0.0
+   ],
+   "E_healthy": [
+    7.91,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.43,
+    0.0
+   ],
+   "C_transient_rub": [
+    2.95,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.23
+   ],
+   "B_cooling": [
+    0.0,
+    37.01
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    48.11
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.34
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    49.8
+   ],
+   "D_symptom_vanishes": [
+    26.91,
+    23.47
+   ],
+   "ep_FA": [
+    0.2,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.2
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.76
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    30.03
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    35.09
+   ]
+  },
+  "fresh th.006": {
+   "A_healthy": [
+    0.54,
+    0.0
+   ],
+   "E_healthy": [
+    5.14,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.98,
+    0.0
+   ],
+   "C_transient_rub": [
+    1.82,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.27
+   ],
+   "B_cooling": [
+    0.0,
+    43.41
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    51.75
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.41
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    51.31
+   ],
+   "D_symptom_vanishes": [
+    8.64,
+    24.07
+   ],
+   "ep_FA": [
+    0.15,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.52
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.76
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    31.34
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    37.26
+   ]
+  },
+  "fresh .002/.004": {
+   "A_healthy": [
+    0.71,
+    0.0
+   ],
+   "E_healthy": [
+    5.56,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.16,
+    0.0
+   ],
+   "C_transient_rub": [
+    2.27,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    45.95
+   ],
+   "B_cooling": [
+    0.0,
+    41.03
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    50.35
+   ],
+   "F_stay_fault": [
+    0.0,
+    55.7
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    53.07
+   ],
+   "D_symptom_vanishes": [
+    13.95,
+    21.87
+   ],
+   "ep_FA": [
+    0.2,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.84
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.55
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    34.98
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    38.52
+   ]
+  },
+  "fresh D.03/.5": {
+   "A_healthy": [
+    0.0,
+    0.0
+   ],
+   "E_healthy": [
+    7.82,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.72,
+    0.0
+   ],
+   "C_transient_rub": [
+    0.89,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.22
+   ],
+   "B_cooling": [
+    0.0,
+    40.5
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    51.8
+   ],
+   "F_stay_fault": [
+    0.0,
+    60.31
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    54.65
+   ],
+   "D_symptom_vanishes": [
+    15.98,
+    23.77
+   ],
+   "ep_FA": [
+    0.24,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.38
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.46
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    29.65
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    38.4
+   ]
+  },
+  "fresh D.05/.8": {
+   "A_healthy": [
+    0.0,
+    0.0
+   ],
+   "E_healthy": [
+    3.48,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.04,
+    0.0
+   ],
+   "C_transient_rub": [
+    0.89,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.27
+   ],
+   "B_cooling": [
+    0.0,
+    46.17
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    62.58
+   ],
+   "F_stay_fault": [
+    0.0,
+    60.31
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    60.37
+   ],
+   "D_symptom_vanishes": [
+    11.5,
+    24.02
+   ],
+   "ep_FA": [
+    0.23,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.84
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.46
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    30.26
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    43.45
+   ]
+  }
+ },
+ "round_2": {
+  "i1 th3": {
+   "A_healthy": [
+    0.83,
+    0.0
+   ],
+   "E_healthy": [
+    7.91,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.43,
+    0.0
+   ],
+   "C_transient_rub": [
+    2.95,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.23
+   ],
+   "B_cooling": [
+    0.0,
+    37.01
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    48.11
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.34
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    49.8
+   ],
+   "D_symptom_vanishes": [
+    26.91,
+    23.47
+   ],
+   "ep_FA": [
+    0.2,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.2
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.76
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    30.03
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    35.09
+   ]
+  },
+  "i4 th1": {
+   "A_healthy": [
+    3.09,
+    0.0
+   ],
+   "E_healthy": [
+    9.43,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.67,
+    0.0
+   ],
+   "C_transient_rub": [
+    4.24,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    47.4
+   ],
+   "B_cooling": [
+    0.0,
+    39.01
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    48.21
+   ],
+   "F_stay_fault": [
+    0.0,
+    59.46
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.51
+   ],
+   "D_symptom_vanishes": [
+    20.44,
+    25.21
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    13.86
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.63
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    33.89
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    59.98
+   ]
+  },
+  "i4 th3": {
+   "A_healthy": [
+    0.81,
+    0.0
+   ],
+   "E_healthy": [
+    5.91,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.05,
+    0.0
+   ],
+   "C_transient_rub": [
+    2.54,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    47.25
+   ],
+   "B_cooling": [
+    0.0,
+    41.47
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    50.44
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.48
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    51.24
+   ],
+   "D_symptom_vanishes": [
+    24.06,
+    26.41
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    14.53
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.9
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    34.53
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    65.48
+   ]
+  },
+  "i10 th3": {
+   "A_healthy": [
+    0.8,
+    0.0
+   ],
+   "E_healthy": [
+    5.35,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.68,
+    0.0
+   ],
+   "C_transient_rub": [
+    2.7,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    48.91
+   ],
+   "B_cooling": [
+    0.0,
+    44.13
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    53.24
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.94
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.49
+   ],
+   "D_symptom_vanishes": [
+    20.36,
+    29.92
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    17.74
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    24.11
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    41.31
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    79.52
+   ]
+  },
+  "i4 th3 D3/.5": {
+   "A_healthy": [
+    0.23,
+    0.0
+   ],
+   "E_healthy": [
+    3.05,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.64,
+    0.0
+   ],
+   "C_transient_rub": [
+    1.24,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    47.3
+   ],
+   "B_cooling": [
+    0.0,
+    43.98
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    54.89
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.49
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.95
+   ],
+   "D_symptom_vanishes": [
+    18.67,
+    26.58
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    15.14
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.91
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    35.02
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    71.78
+   ]
+  },
+  "i4 th3 D4/1": {
+   "A_healthy": [
+    0.0,
+    0.0
+   ],
+   "E_healthy": [
+    0.78,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.17,
+    0.0
+   ],
+   "C_transient_rub": [
+    0.89,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    47.32
+   ],
+   "B_cooling": [
+    0.0,
+    45.32
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    59.76
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.5
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    54.97
+   ],
+   "D_symptom_vanishes": [
+    13.79,
+    26.72
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    15.81
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.92
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    35.48
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    77.54
+   ]
+  },
+  "i4 th3 Df": {
+   "A_healthy": [
+    0.81,
+    0.0
+   ],
+   "E_healthy": [
+    4.87,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.05,
+    0.0
+   ],
+   "C_transient_rub": [
+    2.54,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    47.25
+   ],
+   "B_cooling": [
+    0.0,
+    41.47
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    50.44
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.49
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    51.24
+   ],
+   "D_symptom_vanishes": [
+    24.05,
+    26.41
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    15.07
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.91
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    34.56
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    67.99
+   ]
+  }
+ },
+ "round_3": {
+  "th3 D2/.4": {
+   "A_healthy": [
+    0.42,
+    0.0
+   ],
+   "E_healthy": [
+    5.27,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.1,
+    0.0
+   ],
+   "C_transient_rub": [
+    1.9,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.32
+   ],
+   "B_cooling": [
+    0.0,
+    39.04
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    50.56
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.35
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    51.04
+   ],
+   "D_symptom_vanishes": [
+    22.54,
+    23.61
+   ],
+   "ep_FA": [
+    0.2,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.49
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.76
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    30.28
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    37.86
+   ]
+  },
+  "th3 D3/.5": {
+   "A_healthy": [
+    0.15,
+    0.0
+   ],
+   "E_healthy": [
+    4.01,
+    0.0
+   ],
+   "F_stay_healthy": [
+    1.01,
+    0.0
+   ],
+   "C_transient_rub": [
+    1.45,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.37
+   ],
+   "B_cooling": [
+    0.0,
+    41.08
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    52.83
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.35
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.08
+   ],
+   "D_symptom_vanishes": [
+    20.14,
+    23.72
+   ],
+   "ep_FA": [
+    0.2,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.79
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.76
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    30.43
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    41.07
+   ]
+  },
+  "th3 D3/.8": {
+   "A_healthy": [
+    0.0,
+    0.0
+   ],
+   "E_healthy": [
+    2.53,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.95,
+    0.0
+   ],
+   "C_transient_rub": [
+    0.89,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.42
+   ],
+   "B_cooling": [
+    0.0,
+    41.15
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    54.49
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.35
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.09
+   ],
+   "D_symptom_vanishes": [
+    18.77,
+    23.75
+   ],
+   "ep_FA": [
+    0.2,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    11.84
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.76
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    30.44
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    41.16
+   ]
+  },
+  "th4 D4/.8": {
+   "A_healthy": [
+    0.0,
+    0.0
+   ],
+   "E_healthy": [
+    2.11,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.82,
+    0.0
+   ],
+   "C_transient_rub": [
+    0.97,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.43
+   ],
+   "B_cooling": [
+    0.0,
+    44.39
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    56.58
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.4
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    53.48
+   ],
+   "D_symptom_vanishes": [
+    13.24,
+    24.11
+   ],
+   "ep_FA": [
+    0.19,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    12.43
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.78
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    31.16
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    47.18
+   ]
+  },
+  "th6 D3/.5": {
+   "A_healthy": [
+    0.23,
+    0.0
+   ],
+   "E_healthy": [
+    3.55,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.72,
+    0.0
+   ],
+   "C_transient_rub": [
+    1.49,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.38
+   ],
+   "B_cooling": [
+    0.0,
+    45.02
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    54.58
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.43
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.99
+   ],
+   "D_symptom_vanishes": [
+    7.44,
+    24.19
+   ],
+   "ep_FA": [
+    0.15,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    12.21
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.79
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    32.14
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    43.92
+   ]
+  },
+  "i2 th3 D3/.5": {
+   "A_healthy": [
+    0.17,
+    0.0
+   ],
+   "E_healthy": [
+    3.39,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.95,
+    0.0
+   ],
+   "C_transient_rub": [
+    1.27,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.89
+   ],
+   "B_cooling": [
+    0.0,
+    42.82
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    53.65
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.47
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    52.45
+   ],
+   "D_symptom_vanishes": [
+    19.8,
+    24.7
+   ],
+   "ep_FA": [
+    0.02,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    12.87
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.81
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    31.12
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    50.26
+   ]
+  },
+  "i2 th4 D4/.8": {
+   "A_healthy": [
+    0.0,
+    0.0
+   ],
+   "E_healthy": [
+    1.64,
+    0.0
+   ],
+   "F_stay_healthy": [
+    0.59,
+    0.0
+   ],
+   "C_transient_rub": [
+    0.9,
+    16.25
+   ],
+   "B_friction": [
+    0.0,
+    46.91
+   ],
+   "B_cooling": [
+    0.0,
+    45.28
+   ],
+   "B_temperature_sensor": [
+    0.0,
+    57.23
+   ],
+   "F_stay_fault": [
+    0.0,
+    61.54
+   ],
+   "F_thermistor_hides_cooling": [
+    0.0,
+    53.91
+   ],
+   "D_symptom_vanishes": [
+    12.17,
+    24.92
+   ],
+   "ep_FA": [
+    0.0,
+    0.0
+   ],
+   "ep_miss": [
+    0.0,
+    13.74
+   ],
+   "ep_resistance_gradual": [
+    0.0,
+    23.84
+   ],
+   "ep_friction_gradual": [
+    0.0,
+    32.06
+   ],
+   "ep_cooling_abrupt": [
+    0.0,
+    59.47
+   ]
+  }
+ },
+ "chosen": "fresh, slow thermal walk .003, discrepancy .03/.8, no inflation (round_3 'th3 D3/.8')",
+ "round_4_verdict_rule": {
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106
+  ],
+  "columns": "E0: discrepancy used when isolating, eqT: larger thermal discrepancy, 0: raw posterior; and: causes fitting both timescales, or: either, fast: fast member first",
+  "counts": {
+   "frozen": {
+    "exact": 330,
+    "in_ambiguity_set": 107,
+    "undecided": 2,
+    "wrong": 11
+   },
+   "E0 and": {
+    "exact": 351,
+    "wrong": 14,
+    "in_ambiguity_set": 83,
+    "undecided": 2
+   },
+   "E0 or": {
+    "exact": 308,
+    "in_ambiguity_set": 137,
+    "wrong": 3,
+    "undecided": 2
+   },
+   "E0 fast": {
+    "exact": 314,
+    "in_ambiguity_set": 126,
+    "wrong": 8,
+    "undecided": 2
+   },
+   "eqT and": {
+    "exact": 323,
+    "wrong": 35,
+    "in_ambiguity_set": 90,
+    "undecided": 2
+   },
+   "eqT or": {
+    "exact": 280,
+    "in_ambiguity_set": 147,
+    "wrong": 21,
+    "undecided": 2
+   },
+   "eqT fast": {
+    "exact": 285,
+    "in_ambiguity_set": 129,
+    "wrong": 34,
+    "undecided": 2
+   },
+   "0 and": {
+    "exact": 359,
+    "wrong": 9,
+    "in_ambiguity_set": 81,
+    "undecided": 1
+   },
+   "0 or": {
+    "exact": 322,
+    "in_ambiguity_set": 124,
+    "wrong": 3,
+    "undecided": 1
+   },
+   "0 fast": {
+    "exact": 331,
+    "in_ambiguity_set": 113,
+    "wrong": 5,
+    "undecided": 1
+   }
+  },
+  "chosen": "0 and (default); 0 or is available as cautious=True",
+  "reason": "First held-out round (seeds 50011-50018) showed 20 wrong verdicts against 16 for the frozen monitor, all temperature-sensor drift read as cooling loss.",
+  "superseded_by": "round_5_isolation_matched_physics"
+ },
+ "episode_benchmark_correction": "Rounds 1 to 4 (columns ep_*) and held-out round 1 commissioned machines under the new physics but ran episodes under the old physics. Their episode numbers are therefore invalid as a matched comparison. Lifetime numbers were not affected. Round 5 repeats the isolation choice with matched physics.",
+ "round_5_isolation_matched_physics": {
+  "seeds": [
+   101,
+   102,
+   103,
+   104,
+   105,
+   106
+  ],
+  "counts": {
+   "frozen": {
+    "exact": 333,
+    "in_ambiguity_set": 106,
+    "undecided": 5,
+    "wrong": 6
+   },
+   "both": {
+    "exact": 357,
+    "in_ambiguity_set": 82,
+    "wrong": 9,
+    "undecided": 2
+   },
+   "either": {
+    "exact": 327,
+    "in_ambiguity_set": 120,
+    "undecided": 2,
+    "wrong": 1
+   },
+   "fast": {
+    "exact": 333,
+    "in_ambiguity_set": 113,
+    "undecided": 2,
+    "wrong": 2
+   }
+  },
+  "chosen": "fast"
+ },
+ "matched_episode_development": {
+  "frozen": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.16981375224312403,
+   "verdicts": {
+    "exact": 333,
+    "in_ambiguity_set": 106,
+    "wrong": 6,
+    "undecided": 5
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.06382875448985535,
+     "median_latency_s": 37.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.3005690384708915,
+     "median_latency_s": 202.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.12753834915997078,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.4047320135200386,
+     "median_latency_s": 293.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.6957761715100556,
+     "median_latency_s": 426.0,
+     "undetected": 3,
+     "verdicts": {
+      "exact": 1,
+      "in_ambiguity_set": 24,
+      "undecided": 5
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.0019891072697134737,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.14460178673256036,
+     "median_latency_s": 99.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.29059141057815235,
+     "median_latency_s": 141.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.19796369224858323,
+     "median_latency_s": 134.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 2,
+      "in_ambiguity_set": 22,
+      "wrong": 6
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.14272048976468338,
+     "median_latency_s": 115.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.0714390065741417,
+     "median_latency_s": 39.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.0034429250315197364,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.10186799501867995,
+     "median_latency_s": 42.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "frozen_tight": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.13093400946541964,
+   "verdicts": {
+    "exact": 335,
+    "in_ambiguity_set": 106,
+    "wrong": 9,
+    "undecided": 0
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.03048247742937579,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.2516900928943145,
+     "median_latency_s": 167.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.12476260043827611,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.38116851762433607,
+     "median_latency_s": 267.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.4478536657324089,
+     "median_latency_s": 290.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 3,
+      "in_ambiguity_set": 27
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.0019891072697134737,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.12164987644934423,
+     "median_latency_s": 76.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.21492494909796866,
+     "median_latency_s": 124.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.14302180386130053,
+     "median_latency_s": 98.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 2,
+      "in_ambiguity_set": 19,
+      "wrong": 9
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.1395159747465085,
+     "median_latency_s": 103.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.029900170440710982,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.003151973620405392,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.07008717310087173,
+     "median_latency_s": 30.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "closure": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.12633661197256382,
+   "verdicts": {
+    "exact": 357,
+    "in_ambiguity_set": 82,
+    "wrong": 9,
+    "undecided": 2
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.015726628482671586,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.24113613151111327,
+     "median_latency_s": 163.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.12602873143413684,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.33143408981168515,
+     "median_latency_s": 250.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 28,
+      "in_ambiguity_set": 2
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.5028273590008359,
+     "median_latency_s": 326.5,
+     "undetected": 1,
+     "verdicts": {
+      "exact": 28,
+      "in_ambiguity_set": 1,
+      "undecided": 1
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.001941747572815534,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.09038205664322373,
+     "median_latency_s": 65.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.20625976608740945,
+     "median_latency_s": 123.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.1800019210450485,
+     "median_latency_s": 121.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 3,
+      "in_ambiguity_set": 17,
+      "undecided": 1,
+      "wrong": 9
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.1387028888463746,
+     "median_latency_s": 102.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.022400779157535914,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.002909514111143439,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.03163138231631382,
+     "median_latency_s": 22.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "ablate_no_learning": {
+   "false_alarm": 8.771929824561403e-05,
+   "missed": 0.11413917195297574,
+   "verdicts": {
+    "exact": 358,
+    "in_ambiguity_set": 77,
+    "wrong": 15,
+    "undecided": 0
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.015144160761091156,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.24074704537717037,
+     "median_latency_s": 163.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.1223764304845386,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.3268469338483824,
+     "median_latency_s": 243.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.3706544721443674,
+     "median_latency_s": 238.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.001894387875917594,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.09023949819425965,
+     "median_latency_s": 65.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.20199820067238033,
+     "median_latency_s": 123.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.1449908750360196,
+     "median_latency_s": 100.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 15,
+      "wrong": 15
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.13358523053376697,
+     "median_latency_s": 101.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.022400779157535914,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.002909514111143439,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.03272727272727273,
+     "median_latency_s": 23.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "ablate_frozen_margins": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.16761009429980703,
+   "verdicts": {
+    "exact": 335,
+    "in_ambiguity_set": 85,
+    "wrong": 16,
+    "undecided": 14
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.0367440054363654,
+     "median_latency_s": 25.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.2640435776470016,
+     "median_latency_s": 176.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.1303627952276601,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.38208594881699665,
+     "median_latency_s": 277.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.8262280572355805,
+     "median_latency_s": 607.0,
+     "undetected": 11,
+     "verdicts": {
+      "exact": 13,
+      "in_ambiguity_set": 6,
+      "undecided": 11
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.001941747572815534,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.10649116137616423,
+     "median_latency_s": 73.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.25725649888725793,
+     "median_latency_s": 140.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.25799635001440785,
+     "median_latency_s": 168.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 1,
+      "in_ambiguity_set": 10,
+      "undecided": 3,
+      "wrong": 16
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.14061603214080734,
+     "median_latency_s": 103.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.050206963720477234,
+     "median_latency_s": 27.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.0033944331296673455,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 24,
+      "in_ambiguity_set": 6
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.05808219178082192,
+     "median_latency_s": 35.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    }
+   }
+  },
+  "ablate_no_restart": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.12636238574967865,
+   "verdicts": {
+    "exact": 360,
+    "in_ambiguity_set": 79,
+    "wrong": 9,
+    "undecided": 2
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.01592078438986506,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.24113613151111327,
+     "median_latency_s": 163.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.12602873143413684,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.33182037662964753,
+     "median_latency_s": 250.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.5028273590008359,
+     "median_latency_s": 326.5,
+     "undetected": 1,
+     "verdicts": {
+      "exact": 28,
+      "in_ambiguity_set": 1,
+      "undecided": 1
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.001941747572815534,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.09038205664322373,
+     "median_latency_s": 65.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.20621241536057577,
+     "median_latency_s": 123.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.1800019210450485,
+     "median_latency_s": 121.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 3,
+      "in_ambiguity_set": 17,
+      "undecided": 1,
+      "wrong": 9
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.1387028888463746,
+     "median_latency_s": 102.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.0224981738495252,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.002909514111143439,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.03138231631382316,
+     "median_latency_s": 22.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "ablate_no_discrepancy": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.11865280467020842,
+   "verdicts": {
+    "exact": 357,
+    "in_ambiguity_set": 82,
+    "wrong": 9,
+    "undecided": 2
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.015726628482671586,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.24074704537717037,
+     "median_latency_s": 161.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.1226199172145118,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.3282472235634959,
+     "median_latency_s": 250.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 28,
+      "in_ambiguity_set": 2
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.42469390765599646,
+     "median_latency_s": 280.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 28,
+      "in_ambiguity_set": 1,
+      "undecided": 1
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.001941747572815534,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.09038205664322373,
+     "median_latency_s": 65.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.2054074530044036,
+     "median_latency_s": 123.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.15051387955047546,
+     "median_latency_s": 103.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 3,
+      "in_ambiguity_set": 17,
+      "undecided": 1,
+      "wrong": 9
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.1379854601109623,
+     "median_latency_s": 98.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.022400779157535914,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.002909514111143439,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.03138231631382316,
+     "median_latency_s": 22.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "ablate_fast_only": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.15243256130131802,
+   "verdicts": {
+    "exact": 333,
+    "in_ambiguity_set": 109,
+    "wrong": 2,
+    "undecided": 6
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.03222988059411708,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.2535868877972861,
+     "median_latency_s": 176.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.12748965181397615,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.38005794302269436,
+     "median_latency_s": 267.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.7049712346953828,
+     "median_latency_s": 425.5,
+     "undetected": 3,
+     "verdicts": {
+      "exact": 1,
+      "in_ambiguity_set": 24,
+      "undecided": 5
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.0019891072697134737,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.12350313628587721,
+     "median_latency_s": 76.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.21591931436147546,
+     "median_latency_s": 125.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.20324656613197578,
+     "median_latency_s": 138.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 3,
+      "in_ambiguity_set": 25,
+      "undecided": 1,
+      "wrong": 1
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.14095083221733307,
+     "median_latency_s": 106.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.029315802288775263,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.003151973620405392,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "wrong": 1
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.07028642590286426,
+     "median_latency_s": 29.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  },
+  "ablate_cautious_verdict": {
+   "false_alarm": 7.3099415204678366e-06,
+   "missed": 0.12633661197256382,
+   "verdicts": {
+    "exact": 331,
+    "in_ambiguity_set": 116,
+    "wrong": 1,
+    "undecided": 2
+   },
+   "scenarios": {
+    "resistance_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.015726628482671586,
+     "median_latency_s": 2.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.24113613151111327,
+     "median_latency_s": 163.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.12602873143413684,
+     "median_latency_s": 76.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "friction_gradual": {
+     "false_alarm": 0.0,
+     "missed": 0.33143408981168515,
+     "median_latency_s": 250.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 28,
+      "in_ambiguity_set": 2
+     }
+    },
+    "cooling_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.5028273590008359,
+     "median_latency_s": 326.5,
+     "undetected": 1,
+     "verdicts": {
+      "exact": 5,
+      "in_ambiguity_set": 24,
+      "undecided": 1
+     }
+    },
+    "magnet_abrupt": {
+     "false_alarm": 0.0,
+     "missed": 0.001941747572815534,
+     "median_latency_s": 1.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "current_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.09038205664322373,
+     "median_latency_s": 65.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "current_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.20625976608740945,
+     "median_latency_s": 123.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_bias": {
+     "false_alarm": 0.0,
+     "missed": 0.00433065245324323,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "temperature_drift": {
+     "false_alarm": 0.0,
+     "missed": 0.1800019210450485,
+     "median_latency_s": 121.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 28,
+      "undecided": 1,
+      "wrong": 1
+     }
+    },
+    "encoder_scale": {
+     "false_alarm": 0.0,
+     "missed": 0.0029909291493012994,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "in_ambiguity_set": 30
+     }
+    },
+    "friction_with_load_rise": {
+     "false_alarm": 0.0,
+     "missed": 0.1387028888463746,
+     "median_latency_s": 102.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_missing_data": {
+     "false_alarm": 0.0,
+     "missed": 0.022400779157535914,
+     "median_latency_s": 3.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    },
+    "resistance_and_temperature_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.002909514111143439,
+     "median_latency_s": 2.0,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 29,
+      "in_ambiguity_set": 1
+     }
+    },
+    "friction_and_current_sensor": {
+     "false_alarm": 0.0,
+     "missed": 0.03163138231631382,
+     "median_latency_s": 22.5,
+     "undetected": 0,
+     "verdicts": {
+      "exact": 30
+     }
+    }
+   }
+  }
+ }
+}
