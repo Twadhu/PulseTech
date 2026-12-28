@@ -1,0 +1,34 @@
+{
+  "Mission06_Round2_Two_Faults_Code.zip": {
+    "size": 11218117,
+    "sha256": "d37dc4568fb0fa697bad1011e6c4794b73d2b65d4bca129b7a2ec54f1a43946b",
+    "parts": [
+      {
+        "name": "Mission06_Round2_Two_Faults_Code.zip.part01",
+        "size": 6000000,
+        "sha256": "d7292168d46ac83d0f98f7ca628af8b20a3c3abfa3ea8ab0fba84f79661cb55a"
+      },
+      {
+        "name": "Mission06_Round2_Two_Faults_Code.zip.part02",
+        "size": 5218117,
+        "sha256": "e8056f1a17ae01595f706d8deddc29f9087f68d9fa2add81ca02b4894eb13c47"
+      }
+    ]
+  },
+  "Mission06_Round2_Fix1_Code.zip": {
+    "size": 11230676,
+    "sha256": "764be292580adb5fe939ce3098dfa6cd20de23bc7fea697caaed6e65c83f4230",
+    "parts": [
+      {
+        "name": "Mission06_Round2_Fix1_Code.zip.part01",
+        "size": 6000000,
+        "sha256": "7c2aac3e8bf17b350ce425458ac843109f9eb2542013ca115e1c0ee3a10a0289"
+      },
+      {
+        "name": "Mission06_Round2_Fix1_Code.zip.part02",
+        "size": 5230676,
+        "sha256": "6001fbb1095d9f646c365278ff4c526a7210e9c6783b552cea3e828557634903"
+      }
+    ]
+  }
+}

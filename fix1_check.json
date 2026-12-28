@@ -1,0 +1,2391 @@
+{
+ "summary": {
+  "episodes": 103,
+  "without_crash": 101,
+  "identical": 101,
+  "second_level_open": 29,
+  "crashed_before": [
+   {
+    "motor": "a10006",
+    "family": "random pair 6",
+    "opened": null,
+    "crashed": "ValueError",
+    "same": false,
+    "now": {
+     "kind": "ambiguous",
+     "score": "open",
+     "steps": [],
+     "ended": "no hypothesis fits",
+     "failed": null
+    },
+    "before": {
+     "kind": "ambiguous",
+     "score": "open"
+    }
+   },
+   {
+    "motor": "c10204",
+    "family": "seal fails early, magnet cracks later",
+    "opened": null,
+    "crashed": "ValueError",
+    "same": false,
+    "now": {
+     "kind": "ambiguous",
+     "score": "open",
+     "steps": [
+      "speed dither 5%",
+      "loaded coast-down"
+     ],
+     "ended": "no hypothesis fits",
+     "failed": null
+    },
+    "before": {
+     "kind": "ambiguous",
+     "score": "open"
+    }
+   }
+  ],
+  "different": [],
+  "crashes_now": 0
+ },
+ "rows": [
+  {
+   "motor": "a10002",
+   "family": "encoder scale + housing sensor offset",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "air temperature at motor",
+     "speed dither 15%",
+     "reference thermometer",
+     "reference tachometer",
+     "rest 10 min"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10002",
+   "family": "weak magnet + current gain",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "reference current clamp",
+     "standstill zero",
+     "known extra load",
+     "reference tachometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10002",
+   "family": "fan stops and recovers",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "air temperature at motor",
+     "idle coast-down",
+     "speed dither 5%",
+     "watch 1 min",
+     "speed +10%, 1 min",
+     "reference thermometer"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10001",
+   "family": "healthy, warm surroundings",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "exact",
+    "steps": [
+     "air temperature at motor",
+     "speed dither 5%",
+     "reference current clamp",
+     "idle coast-down",
+     "watch 10 min",
+     "rest 10 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10001",
+   "family": "random pair 5",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10001",
+   "family": "random single 7",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "idle coast-down",
+     "standstill zero",
+     "known extra load"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10001",
+   "family": "voltage sensor walks",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%"
+    ],
+    "ended": "no useful permitted experiment",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "a10003",
+   "family": "healthy, new load",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "loaded coast-down",
+     "speed dither 5%",
+     "standstill zero",
+     "reference current clamp",
+     "reference thermometer",
+     "speed dither 15%"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10003",
+   "family": "friction + new load",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "reference voltmeter"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10003",
+   "family": "random pair 4",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "air temperature at motor",
+     "watch 1 min"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10003",
+   "family": "hot winding + fan that recovers",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "a10003",
+   "family": "random single 7",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "air temperature at motor",
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10005",
+   "family": "friction + new load",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "speed dither 15%",
+     "reference current clamp",
+     "reference thermometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10005",
+   "family": "random pair 2",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10005",
+   "family": "random pair 4",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10005",
+   "family": "weak magnet + current gain",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "watch 1 min",
+     "loaded coast-down",
+     "speed -15%, 1 min",
+     "known extra load"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10005",
+   "family": "load saw tooth",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10007",
+   "family": "healthy, aged",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "air temperature at motor",
+     "idle coast-down",
+     "speed dither 5%",
+     "reference current clamp",
+     "reference thermometer",
+     "idle, two speeds"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10007",
+   "family": "resistance",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "speed dither 15%",
+     "reference current clamp",
+     "locked rotor, 1.5 A",
+     "reference voltmeter"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10007",
+   "family": "friction + current offset",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "standstill zero",
+     "idle coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10004",
+   "family": "thermistor",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "air temperature at motor",
+     "watch 1 min",
+     "idle coast-down",
+     "reference thermometer",
+     "rest 10 min"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10004",
+   "family": "fan fails early, voltage sensor jumps later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10004",
+   "family": "random single 1",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "localised",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "reference current clamp",
+     "standstill zero",
+     "reference tachometer",
+     "locked rotor, 1.5 A"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "localised",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "a10004",
+   "family": "rub in spikes",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "reference thermometer",
+     "loaded coast-down",
+     "speed -15%, 1 min",
+     "air temperature at motor"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10006",
+   "family": "random pair 3",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10006",
+   "family": "random pair 6",
+   "opened": null,
+   "crashed": "ValueError",
+   "same": false,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [],
+    "ended": "no hypothesis fits",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10006",
+   "family": "random single 3",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "air temperature at motor",
+     "loaded coast-down",
+     "speed -15%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10006",
+   "family": "random single 4",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "standstill zero",
+     "reference current clamp",
+     "reference thermometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10006",
+   "family": "room warms and load steps",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "false alarm",
+    "steps": [
+     "loaded coast-down",
+     "speed dither 5%",
+     "idle coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "false alarm"
+   }
+  },
+  {
+   "motor": "a10008",
+   "family": "random pair 1",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10008",
+   "family": "random pair 2",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "watch 1 min"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10008",
+   "family": "random pair 3",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "wrong",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "wrong"
+   }
+  },
+  {
+   "motor": "a10008",
+   "family": "random pair 4",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10008",
+   "family": "fan fails early, voltage sensor jumps later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "a10008",
+   "family": "load saw tooth",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "exact",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10009",
+   "family": "resistance + thermistor",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "loaded coast-down",
+     "air temperature at motor",
+     "watch 1 min",
+     "speed -15%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "a10009",
+   "family": "random pair 4",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10009",
+   "family": "fan fails early, voltage sensor jumps later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10009",
+   "family": "poor cooling + current offset",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "air temperature at motor",
+     "idle coast-down",
+     "standstill zero",
+     "speed dither 15%",
+     "reference thermometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "a10009",
+   "family": "random single 4",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "localised",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "watch 1 min",
+     "speed dither 15%",
+     "speed -15%, 1 min",
+     "reference current clamp"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "localised",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "b10102",
+   "family": "current offset",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "loaded coast-down",
+     "speed dither 5%",
+     "standstill zero",
+     "idle coast-down",
+     "reference current clamp",
+     "speed +10%, 1 min"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10102",
+   "family": "friction + current offset",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "localised",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "standstill zero",
+     "air temperature at motor",
+     "idle coast-down",
+     "reference current clamp"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "localised",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "b10102",
+   "family": "random pair 8",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10102",
+   "family": "hot joint behind a voltage sensor that sags with current",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "watch 1 min",
+     "speed -15%, 1 min",
+     "air temperature at motor",
+     "speed +10%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "a10010",
+   "family": "random pair 3",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10010",
+   "family": "current and voltage readings droop together",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "wrong",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "wrong"
+   }
+  },
+  {
+   "motor": "a10010",
+   "family": "voltage and housing readings drift together",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "air temperature at motor",
+     "reference thermometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10010",
+   "family": "seal fails early, magnet cracks later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "reference thermometer",
+     "standstill zero",
+     "locked rotor, 1.5 A",
+     "reference current clamp"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "a10010",
+   "family": "housing sensor offset + magnet cracks",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "air temperature at motor",
+     "reference thermometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10101",
+   "family": "resistance",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "rest 10 min",
+     "reference current clamp",
+     "speed dither 15%",
+     "watch 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "b10101",
+   "family": "random pair 1",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10101",
+   "family": "seal fails early, magnet cracks later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "reference thermometer",
+     "standstill zero",
+     "reference current clamp"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10101",
+   "family": "random single 1",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10101",
+   "family": "load walks",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "reference current clamp"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10106",
+   "family": "thermistor",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "reference thermometer",
+     "idle coast-down",
+     "rest 10 min",
+     "idle, two speeds",
+     "known extra load"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10106",
+   "family": "random pair 7",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "loaded coast-down",
+     "speed dither 5%"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10106",
+   "family": "random pair 8",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "loaded coast-down",
+     "reference current clamp",
+     "idle coast-down",
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10106",
+   "family": "random single 3",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "open",
+    "steps": [
+     "loaded coast-down",
+     "speed dither 5%",
+     "reference current clamp",
+     "standstill zero",
+     "speed dither 15%",
+     "idle coast-down"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "b10104",
+   "family": "healthy, aged",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "idle coast-down",
+     "standstill zero",
+     "speed dither 5%",
+     "reference thermometer",
+     "idle, two speeds",
+     "speed -15%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "b10104",
+   "family": "random pair 1",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10104",
+   "family": "random pair 3",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "loaded coast-down",
+     "idle coast-down",
+     "air temperature at motor"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10104",
+   "family": "encoder slips early, joint opens later",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10103",
+   "family": "healthy",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "localised",
+    "score": "false alarm",
+    "steps": [
+     "loaded coast-down",
+     "speed dither 5%",
+     "air temperature at motor",
+     "reference current clamp",
+     "reference thermometer",
+     "speed dither 15%"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "localised",
+    "score": "false alarm"
+   }
+  },
+  {
+   "motor": "b10103",
+   "family": "cooling",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "air temperature at motor",
+     "reference thermometer",
+     "idle, two speeds",
+     "standstill zero"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "b10103",
+   "family": "random pair 5",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "air temperature at motor",
+     "speed dither 15%",
+     "watch 1 min",
+     "rest 10 min"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10103",
+   "family": "seal fails early, magnet cracks later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "standstill zero",
+     "speed dither 5%",
+     "speed dither 15%",
+     "loaded coast-down",
+     "idle coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10107",
+   "family": "healthy, warm surroundings",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "loaded coast-down",
+     "air temperature at motor",
+     "speed dither 5%",
+     "speed dither 15%",
+     "watch 1 min",
+     "speed +10%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "b10107",
+   "family": "friction + new load",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "speed dither 15%",
+     "reference thermometer",
+     "standstill zero",
+     "reference current clamp"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "b10107",
+   "family": "weak magnet behind a voltage sensor that reads high",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "standstill zero",
+     "reference current clamp",
+     "reference thermometer",
+     "speed dither 15%",
+     "idle coast-down"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "c10202",
+   "family": "random pair 7",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10202",
+   "family": "poor cooling behind a housing sensor that reads low",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "localised",
+    "score": "localised",
+    "steps": [
+     "speed dither 5%",
+     "reference thermometer",
+     "air temperature at motor",
+     "idle coast-down"
+    ],
+    "ended": "no useful permitted experiment",
+    "failed": null
+   },
+   "before": {
+    "kind": "localised",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "c10202",
+   "family": "encoder slips early, joint opens later",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed -15%, 1 min",
+     "loaded coast-down",
+     "standstill zero",
+     "air temperature at motor",
+     "reference voltmeter",
+     "locked rotor, 1.5 A"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10202",
+   "family": "random single 6",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "localised",
+    "steps": [],
+    "ended": "no useful permitted experiment",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "localised"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "random pair 2",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "random pair 4",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "random pair 8",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "voltage and housing readings drift together",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "air temperature at motor",
+     "speed dither 5%",
+     "loaded coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "seal fails early, magnet cracks later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "loaded coast-down",
+     "speed -15%, 1 min",
+     "air temperature at motor"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "random single 1",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "standstill zero",
+     "reference current clamp",
+     "reference thermometer",
+     "reference tachometer"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "b10105",
+   "family": "random single 5",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "reference current clamp",
+     "watch 1 min",
+     "standstill zero",
+     "loaded coast-down"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "c10203",
+   "family": "healthy, aged",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "reference current clamp",
+     "idle coast-down",
+     "reference tachometer",
+     "air temperature at motor",
+     "standstill zero"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "c10203",
+   "family": "magnet",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "reference tachometer",
+     "loaded coast-down",
+     "reference voltmeter",
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10203",
+   "family": "random pair 5",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "localised",
+    "score": "partial",
+    "steps": [
+     "loaded coast-down",
+     "idle coast-down",
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "air temperature at motor"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "localised",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10203",
+   "family": "poor cooling + current offset",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "standstill zero",
+     "air temperature at motor",
+     "watch 1 min",
+     "reference thermometer"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "c10201",
+   "family": "encoder scale",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "known",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "reference voltmeter",
+     "idle, two speeds",
+     "reference thermometer",
+     "idle coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "known",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10201",
+   "family": "random pair 2",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10201",
+   "family": "random pair 6",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "speed -15%, 1 min",
+     "speed dither 15%"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10201",
+   "family": "hot joint behind a voltage sensor that sags with current",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "speed dither 15%",
+     "speed +10%, 1 min",
+     "air temperature at motor",
+     "idle coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10201",
+   "family": "seal fails early, magnet cracks later",
+   "opened": 2,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "speed dither 15%",
+     "reference thermometer",
+     "standstill zero",
+     "idle coast-down",
+     "reference current clamp"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10201",
+   "family": "room drifts at random",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "air temperature at motor",
+     "idle coast-down",
+     "speed dither 15%",
+     "speed -15%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "c10205",
+   "family": "random pair 5",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10205",
+   "family": "encoder slips early, joint opens later",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "idle coast-down",
+     "idle, two speeds",
+     "loaded coast-down",
+     "watch 1 min",
+     "reference tachometer"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "c10205",
+   "family": "fan stops and recovers",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "missed",
+    "steps": [
+     "speed dither 5%",
+     "reference current clamp"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "missed"
+   }
+  },
+  {
+   "motor": "c10204",
+   "family": "healthy",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "healthy",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "reference current clamp",
+     "idle coast-down",
+     "rest 10 min",
+     "speed +10%, 1 min",
+     "watch 10 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "healthy",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10204",
+   "family": "random pair 1",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "exact",
+    "steps": [
+     "speed dither 5%",
+     "idle, two speeds",
+     "watch 1 min",
+     "loaded coast-down",
+     "idle coast-down"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "exact"
+   }
+  },
+  {
+   "motor": "c10204",
+   "family": "voltage and housing readings drift together",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "reference thermometer",
+     "idle coast-down",
+     "idle, two speeds",
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10204",
+   "family": "seal fails early, magnet cracks later",
+   "opened": null,
+   "crashed": "ValueError",
+   "same": false,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down"
+    ],
+    "ended": "no hypothesis fits",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "c10206",
+   "family": "random pair 2",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "partial",
+    "steps": [
+     "speed dither 5%",
+     "loaded coast-down",
+     "speed dither 15%"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "partial"
+   }
+  },
+  {
+   "motor": "c10206",
+   "family": "random single 4",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "speed dither 5%",
+     "reference current clamp",
+     "idle coast-down",
+     "watch 10 min",
+     "watch 1 min",
+     "speed dither 15%"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  },
+  {
+   "motor": "c10206",
+   "family": "room warms and load steps",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "open",
+    "score": "false alarm",
+    "steps": [
+     "idle coast-down",
+     "speed dither 5%",
+     "standstill zero"
+    ],
+    "ended": "stated",
+    "failed": null
+   },
+   "before": {
+    "kind": "open",
+    "score": "false alarm"
+   }
+  },
+  {
+   "motor": "c10207",
+   "family": "magnet + cooling",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "air temperature at motor",
+     "idle coast-down",
+     "reference thermometer",
+     "known extra load",
+     "watch 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "c10207",
+   "family": "voltage and housing readings drift together",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "at least",
+    "score": "incomplete",
+    "steps": [
+     "speed dither 5%",
+     "watch 1 min",
+     "reference thermometer",
+     "rest 10 min",
+     "speed dither 15%",
+     "speed -15%, 1 min"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "at least",
+    "score": "incomplete"
+   }
+  },
+  {
+   "motor": "c10207",
+   "family": "fan stops and recovers",
+   "opened": 1,
+   "crashed": null,
+   "same": true,
+   "now": {
+    "kind": "ambiguous",
+    "score": "open",
+    "steps": [
+     "idle coast-down",
+     "speed dither 5%",
+     "air temperature at motor",
+     "speed dither 15%",
+     "reference current clamp",
+     "reference thermometer"
+    ],
+    "ended": "budget",
+    "failed": null
+   },
+   "before": {
+    "kind": "ambiguous",
+    "score": "open"
+   }
+  }
+ ]
+}

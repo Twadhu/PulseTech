@@ -1,0 +1,55 @@
+{
+  "purpose": "Research preservation only; no production integration, no new performance or hardware claim.",
+  "source": "Original user-uploaded and Library-recovered research artifacts",
+  "date": "2026-12-28",
+  "files": {
+    "Mission06_Round2_Two_Faults_Code.zip": {
+      "sha256": "d37dc4568fb0fa697bad1011e6c4794b73d2b65d4bca129b7a2ec54f1a43946b",
+      "bytes": 11218117,
+      "original_filename": "Mission06_Round2_Two_Faults_Code.zip",
+      "zip_crc": null
+    },
+    "fix1_check.json": {
+      "sha256": "e5a18fe6533dde390b763e899465ccb2d5db9add0f5da2141463d401c4f30604",
+      "bytes": 43575,
+      "original_filename": "fix1_check.json",
+      "zip_crc": null
+    },
+    "fix1_source_changes.patch": {
+      "sha256": "d39045b3bd0a1798d577b2defa24a83530c97183573d23299f7e9ef02600be73",
+      "bytes": 4856,
+      "original_filename": "fix1_source_changes.patch",
+      "zip_crc": null
+    },
+    "FIX1.json": {
+      "sha256": "30593a5b30fb9755918d7b682c0bed4c747589a001ac88668f4b4faa56f0d733",
+      "bytes": 847,
+      "original_filename": "FIX1.json",
+      "zip_crc": null
+    },
+    "Mission06_Round2_Two_Faults_Report.pdf": {
+      "sha256": "acb4cce245de502141820ec37c0cbca2539e67a13aab17980132d46360336faa",
+      "bytes": 585172,
+      "original_filename": "Mission06_Round2_Two_Faults_Report.pdf",
+      "zip_crc": null
+    },
+    "two_faults_results.json": {
+      "sha256": "26ea39d13dccda7c49c40dfcc2776f0be2e3a1ae996036a28203c254d8e69883",
+      "bytes": 225002,
+      "original_filename": "two_faults_results.json",
+      "zip_crc": null
+    },
+    "FIX1.md": {
+      "sha256": "cbc9dd1d5e96fe7dfdeeb8b26f2d14a8a3de8824950907bbd38fd5d8b11c04a4",
+      "bytes": 2615,
+      "original_filename": "FIX1.md",
+      "zip_crc": null
+    },
+    "Mission06_Round2_Fix1_Code.zip": {
+      "sha256": "764be292580adb5fe939ce3098dfa6cd20de23bc7fea697caaed6e65c83f4230",
+      "bytes": 11230676,
+      "original_filename": "Mission06_Round2_Fix1_Code.zip",
+      "zip_crc": null
+    }
+  }
+}
