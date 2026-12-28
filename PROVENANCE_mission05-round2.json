@@ -1,0 +1,43 @@
+{
+  "purpose": "Research preservation only; no production integration, no new performance or hardware claim.",
+  "source": "Original user-uploaded and Library-recovered research artifacts",
+  "date": "2026-12-28",
+  "files": {
+    "ROUND2.md": {
+      "sha256": "22d966bdbb87240ab75b454d2401ac3c8c0a00b99cf72092252c9d6cbfda7d46",
+      "bytes": 1211,
+      "original_filename": "ROUND2.md",
+      "zip_crc": null
+    },
+    "Open_World_Round2_Code.zip": {
+      "sha256": "3d11b800e5777fd75dd5d6b9344f04c3e0a52da449ffb5e28041fc37d41ac9f6",
+      "bytes": 3421118,
+      "original_filename": "Open_World_Round2_Code.zip",
+      "zip_crc": null
+    },
+    "Round2_Wider_Laws_and_Stop_Rule_Report.md": {
+      "sha256": "748704de4be4728d2f43d8d7fae0230d64cb8e9e80a8dfe3fbde8fcbff4108ed",
+      "bytes": 10512,
+      "original_filename": "Round2_Wider_Laws_and_Stop_Rule_Report.md",
+      "zip_crc": null
+    },
+    "Round2_Wider_Laws_and_Stop_Rule_Report.pdf": {
+      "sha256": "a13ae6b99467cb2fb7aa3ce8daa4019ff5df14a814a1bde50fce85d6ddf69689",
+      "bytes": 376431,
+      "original_filename": "Round2_Wider_Laws_and_Stop_Rule_Report.pdf",
+      "zip_crc": null
+    },
+    "round2_results.json": {
+      "sha256": "fc8a35392ee779025076bafb18fcbc564eedf380085ac62db7f0ba3d2ddf6ed9",
+      "bytes": 99466,
+      "original_filename": "round2_results.json",
+      "zip_crc": null
+    },
+    "preregistered_round2.json": {
+      "sha256": "e0b17d1a90811ec8e81d63d650fa65a9f54535976773111a25a8040de8514b94",
+      "bytes": 3869,
+      "original_filename": "preregistered_round2.json",
+      "zip_crc": null
+    }
+  }
+}
