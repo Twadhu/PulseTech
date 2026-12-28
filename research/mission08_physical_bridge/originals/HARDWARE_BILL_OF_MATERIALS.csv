@@ -1,0 +1,14 @@
+item,quantity,low_unit_usd,high_unit_usd,mandatory,status,selection_constraint
+RP2350 Pico 2 board,1,5,9,yes,planning estimate,verified board and USB adapter
+6-12V brushed PMDC motor with encoder,1,10,22,yes,planning estimate,low inertia and <=1A rated running target only after rating review
+INA226 module plus rated precision shunt,1,4,10,yes,planning estimate,verified common mode current inrush shunt power Kelvin and I2C voltage
+DS18B20 temperature probe,2,2,5,yes,planning estimate,housing and ambient distinct sensors with confirmed calibration
+Encoder interface pullups and passives,1,3,7,yes,planning estimate,3.3V compatible after verification
+Rated DC independent safety cutout and manual reset assembly,1,18,40,yes,planning estimate,supervisor-selected DC rated independent stop no auto restart
+Fuse holder fuses rated connectors cable transient protection,1,8,18,yes,planning estimate,component selection by supervisor from ratings and interrupt capacity
+Guard enclosure fixed motor mount strain relief,1,10,25,yes,planning estimate,qualified mechanical protection no accessible shaft
+USB cable isolation or reference architecture items,1,6,20,yes,planning estimate,supervisor review isolation not guaranteed by price
+Current limited isolated bench supply,1,35,90,yes,existing lab resource if available,rated approved supply and current limit
+Reference DMM tachometer temperature reference,1,0,0,yes,borrow from university lab,calibrated traceable independent measurement; if unavailable gate blocked cost extra
+ADXL345 module mounting and interface,1,4,10,no,optional planning estimate,validate bandwidth mounting and anti-alias
+DAQ torque/load fixture,1,0,0,no,borrow or cost TBD,independent safe calibrated reference if attribution studied
