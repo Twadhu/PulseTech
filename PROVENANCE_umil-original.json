@@ -1,0 +1,73 @@
+{
+  "purpose": "Research preservation only; no production integration, no new performance or hardware claim.",
+  "source": "Original user-uploaded and Library-recovered research artifacts",
+  "date": "2026-12-28",
+  "files": {
+    "UNIFIED_MATHEMATICAL_INTELLIGENCE.md": {
+      "sha256": "1b96321f77d689df5ac76b07673f1539e5cfe9a3ba4d9deb00ebf4e3a32e8110",
+      "bytes": 8107,
+      "original_filename": "UNIFIED_MATHEMATICAL_INTELLIGENCE(1).md",
+      "zip_crc": null
+    },
+    "TEST_AND_VERIFICATION_REPORT.md": {
+      "sha256": "9d8334d1159829cdf8288c706570af0a656ad6dabf9e0d9e038b3eea0a72e310",
+      "bytes": 6532,
+      "original_filename": "TEST_AND_VERIFICATION_REPORT(1).md",
+      "zip_crc": null
+    },
+    "HANDOVER.md": {
+      "sha256": "f9557fa63da6ad48ad58e69c7a83dfb47c505e248224f6ac1acc38922d8f10ea",
+      "bytes": 2602,
+      "original_filename": "HANDOVER(1).md",
+      "zip_crc": null
+    },
+    "STUDIO2_RESEARCH_INTEGRATION_GUIDE.md": {
+      "sha256": "7bb80d273237ef5fba07f4c02e6fa88d9ce8b56f2e888c211fbbdbc5e39bd626",
+      "bytes": 5463,
+      "original_filename": "STUDIO2_RESEARCH_INTEGRATION_GUIDE(1).md",
+      "zip_crc": null
+    },
+    "SCIENTIFIC_CONTRIBUTION_SUMMARY.md": {
+      "sha256": "aabcaebda750edf960a6b566829925a6a7be4baf42c060882ca2151804c5f196",
+      "bytes": 4202,
+      "original_filename": "SCIENTIFIC_CONTRIBUTION_SUMMARY(1).md",
+      "zip_crc": null
+    },
+    "RESEARCH_INTEGRATION_MATRIX.json": {
+      "sha256": "f217eb8032099b548398fdf864d86e26d36654e6bdbc9c81b1fdc206cb6d212c",
+      "bytes": 10879,
+      "original_filename": "RESEARCH_INTEGRATION_MATRIX(1).json",
+      "zip_crc": null
+    },
+    "COMMITTEE_QA.md": {
+      "sha256": "808c26c31ad3fe4e4f2b697e576c25636cc5e554d28505ccd5292b73caa198c4",
+      "bytes": 3827,
+      "original_filename": "COMMITTEE_QA(1).md",
+      "zip_crc": null
+    },
+    "HARDWARE_AND_OBSERVABILITY_ROADMAP.md": {
+      "sha256": "a8635d8e4864d3fc7260c19bb33a7d917a5aa4658680503fb6089c4d3b067f85",
+      "bytes": 5501,
+      "original_filename": "HARDWARE_AND_OBSERVABILITY_ROADMAP(1).md",
+      "zip_crc": null
+    },
+    "SHA256SUMS_UMIL_ORIGINAL.txt": {
+      "sha256": "06a9d4be7c54efe6475080bec45d4c80f84b03d36950cee61959d1a76e3e8115",
+      "bytes": 3472,
+      "original_filename": "SHA256SUMS (9)(1).txt",
+      "zip_crc": null
+    },
+    "COUNTEREXAMPLES_AND_LIMITATIONS.md": {
+      "sha256": "2fb0c83805ed7da4548499375667158fa891f2079df2c2c6cf061c6351a73ede",
+      "bytes": 4307,
+      "original_filename": "COUNTEREXAMPLES_AND_LIMITATIONS(1).md",
+      "zip_crc": null
+    },
+    "unified_mathematical_intelligence_laboratory.zip": {
+      "sha256": "3c75b92529e81d7f4d78eddd656f7338e0a2c842868ac6ab7011070b941929d2",
+      "bytes": 4585814,
+      "original_filename": "unified_mathematical_intelligence_laboratory(1).zip",
+      "zip_crc": null
+    }
+  }
+}
