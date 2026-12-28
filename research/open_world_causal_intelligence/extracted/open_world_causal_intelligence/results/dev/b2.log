@@ -1,0 +1,4 @@
+136 s, 252 rows
+falsify                  {'open': 0.44, 'exact': 0.44, 'localised': 0.083, 'wrong': 0.024, 'qualified': 0.012} cost 18.5
+sparse identification    {'exact': 0.5, 'wrong': 0.381, 'false alarm': 0.107, 'missed': 0.012} cost 18.5
+bounded memory           {'open': 0.488, 'exact': 0.369, 'localised': 0.107, 'wrong': 0.024, 'false alarm': 0.012} cost 18.5

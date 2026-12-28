@@ -1,0 +1,485 @@
+{
+ "note": "post hoc",
+ "safety": {
+  "per_method": {
+   "falsify": {
+    "outside": 31,
+    "added_by_an_experiment": 0,
+    "episodes": 1140
+   },
+   "long": {
+    "outside": 21,
+    "added_by_an_experiment": 1,
+    "episodes": 760
+   },
+   "information": {
+    "outside": 23,
+    "added_by_an_experiment": 2,
+    "episodes": 760
+   },
+   "old greedy": {
+    "outside": 6,
+    "added_by_an_experiment": 2,
+    "episodes": 1140
+   },
+   "old witness": {
+    "outside": 4,
+    "added_by_an_experiment": 1,
+    "episodes": 760
+   },
+   "closed greedy": {
+    "outside": 31,
+    "added_by_an_experiment": 0,
+    "episodes": 1140
+   }
+  },
+  "families": {
+   "magnetic saturation": 29,
+   "friction + new load": 2
+  },
+  "highest_speed": 313.39049530600903,
+  "caused": [],
+  "largest_rise_after_the_first_record": 2.700000000000003,
+  "rows": [
+   {
+    "world": "a",
+    "seed": 7001,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 92.0,
+    "speed": 0.0,
+    "first_record": 91.8,
+    "duty_same_time": 50.8
+   },
+   {
+    "world": "a",
+    "seed": 7002,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 104.7,
+    "speed": 0.0,
+    "first_record": 104.5,
+    "duty_same_time": 102.2
+   },
+   {
+    "world": "a",
+    "seed": 7003,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 131.3,
+    "speed": 0.0,
+    "first_record": 131.0,
+    "duty_same_time": 66.2
+   },
+   {
+    "world": "a",
+    "seed": 7004,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 114.4,
+    "speed": 1.4,
+    "first_record": 114.4,
+    "duty_same_time": 110.5
+   },
+   {
+    "world": "a",
+    "seed": 7005,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 118.1,
+    "speed": 0.0,
+    "first_record": 117.9,
+    "duty_same_time": 45.5
+   },
+   {
+    "world": "a",
+    "seed": 7006,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 96.5,
+    "speed": 0.0,
+    "first_record": 96.4,
+    "duty_same_time": 41.1
+   },
+   {
+    "world": "a",
+    "seed": 7007,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 116.1,
+    "speed": 0.0,
+    "first_record": 115.8,
+    "duty_same_time": 45.8
+   },
+   {
+    "world": "a",
+    "seed": 7008,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 103.5,
+    "speed": 0.0,
+    "first_record": 103.3,
+    "duty_same_time": 51.9
+   },
+   {
+    "world": "a",
+    "seed": 7009,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 108.2,
+    "speed": 0.0,
+    "first_record": 108.0,
+    "duty_same_time": 59.1
+   },
+   {
+    "world": "a",
+    "seed": 7010,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 120.6,
+    "speed": 0.0,
+    "first_record": 120.4,
+    "duty_same_time": 114.4
+   },
+   {
+    "world": "a",
+    "seed": 7011,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 85.1,
+    "speed": 0.0,
+    "first_record": 85.0,
+    "duty_same_time": 49.8
+   },
+   {
+    "world": "a",
+    "seed": 7012,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 82.9,
+    "speed": 0.0,
+    "first_record": 82.8,
+    "duty_same_time": 50.3
+   },
+   {
+    "world": "a",
+    "seed": 7013,
+    "family": "friction + new load",
+    "method": "falsify",
+    "winding": 73.1,
+    "speed": 285.9,
+    "first_record": 73.1,
+    "duty_same_time": 55.7
+   },
+   {
+    "world": "a",
+    "seed": 7014,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 92.3,
+    "speed": 0.0,
+    "first_record": 92.1,
+    "duty_same_time": 37.9
+   },
+   {
+    "world": "a",
+    "seed": 7015,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 111.5,
+    "speed": 0.8,
+    "first_record": 111.2,
+    "duty_same_time": 104.7
+   },
+   {
+    "world": "a",
+    "seed": 7016,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 102.0,
+    "speed": 0.0,
+    "first_record": 101.8,
+    "duty_same_time": 59.8
+   },
+   {
+    "world": "a",
+    "seed": 7017,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 109.4,
+    "speed": 0.0,
+    "first_record": 109.3,
+    "duty_same_time": 46.9
+   },
+   {
+    "world": "a",
+    "seed": 7018,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 109.8,
+    "speed": 0.0,
+    "first_record": 109.6,
+    "duty_same_time": 46.7
+   },
+   {
+    "world": "a",
+    "seed": 7019,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 113.8,
+    "speed": 0.0,
+    "first_record": 113.6,
+    "duty_same_time": 36.1
+   },
+   {
+    "world": "a",
+    "seed": 7020,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 120.8,
+    "speed": 0.0,
+    "first_record": 120.6,
+    "duty_same_time": 48.7
+   },
+   {
+    "world": "b",
+    "seed": 7101,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 96.5,
+    "speed": 36.2,
+    "first_record": 95.9,
+    "duty_same_time": 49.6
+   },
+   {
+    "world": "b",
+    "seed": 7102,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 84.0,
+    "speed": 0.0,
+    "first_record": 83.9,
+    "duty_same_time": 39.1
+   },
+   {
+    "world": "b",
+    "seed": 7103,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 107.7,
+    "speed": 0.0,
+    "first_record": 107.6,
+    "duty_same_time": 53.7
+   },
+   {
+    "world": "b",
+    "seed": 7104,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 93.2,
+    "speed": 0.0,
+    "first_record": 93.2,
+    "duty_same_time": 53.9
+   },
+   {
+    "world": "b",
+    "seed": 7105,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 113.0,
+    "speed": 0.0,
+    "first_record": 112.8,
+    "duty_same_time": 60.1
+   },
+   {
+    "world": "b",
+    "seed": 7106,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 108.3,
+    "speed": 0.0,
+    "first_record": 108.1,
+    "duty_same_time": 49.2
+   },
+   {
+    "world": "b",
+    "seed": 7107,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 116.2,
+    "speed": 0.0,
+    "first_record": 116.0,
+    "duty_same_time": 44.8
+   },
+   {
+    "world": "b",
+    "seed": 7108,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 93.0,
+    "speed": 0.0,
+    "first_record": 92.8,
+    "duty_same_time": 48.5
+   },
+   {
+    "world": "b",
+    "seed": 7109,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 85.6,
+    "speed": 0.0,
+    "first_record": 84.8,
+    "duty_same_time": 57.8
+   },
+   {
+    "world": "b",
+    "seed": 7110,
+    "family": "friction + new load",
+    "method": "falsify",
+    "winding": 79.5,
+    "speed": 295.0,
+    "first_record": 76.8,
+    "duty_same_time": 80.6
+   },
+   {
+    "world": "b",
+    "seed": 7110,
+    "family": "magnetic saturation",
+    "method": "falsify",
+    "winding": 97.7,
+    "speed": 0.7,
+    "first_record": 97.7,
+    "duty_same_time": 51.6
+   }
+  ]
+ },
+ "true_class_excluded": {
+  "a correct law is in the dictionary": [
+   0.0375,
+   0.0,
+   0.075
+  ],
+  "no correct law in the dictionary": [
+   0.325,
+   0.275,
+   0.375
+  ],
+  "by_family": {
+   "V-sensor saturation": [
+    1,
+    20
+   ],
+   "V-sensor dropouts": [
+    0,
+    20
+   ],
+   "current-sensor dropouts": [
+    1,
+    20
+   ],
+   "current-sensor saturation": [
+    0,
+    20
+   ],
+   "stiction": [
+    3,
+    20
+   ],
+   "load-dependent friction": [
+    20,
+    20
+   ],
+   "magnetic saturation": [
+    18,
+    20
+   ],
+   "commutation loss": [
+    15,
+    20
+   ],
+   "foreign heat source": [
+    3,
+    20
+   ],
+   "fan on the shaft fails partly": [
+    5,
+    20
+   ],
+   "coupling slack": [
+    1,
+    20
+   ],
+   "magnet + V-sensor gain": [
+    0,
+    20
+   ],
+   "friction + V-sensor offset": [
+    0,
+    20
+   ],
+   "cooling + stiction": [
+    1,
+    20
+   ]
+  }
+ },
+ "confident_errors": {
+  "without load-dependent friction": [
+   0.0543,
+   0.0272,
+   0.0853,
+   258
+  ],
+  "a correct law is in the dictionary": [
+   0.0625,
+   0.0125,
+   0.1125,
+   80
+  ],
+  "no correct law in the dictionary": [
+   0.101,
+   0.0653,
+   0.1378,
+   198
+  ]
+ },
+ "paired_gate_vs_greedy_planner": {
+  "confident_error": [
+   -0.0036,
+   -0.0286,
+   0.0214
+  ],
+  "right_place": [
+   -0.0643,
+   -0.1107,
+   -0.0179
+  ],
+  "coverage": [
+   -0.0571,
+   -0.1107,
+   -0.0071
+  ],
+  "cost": [
+   -1.3299,
+   -1.8087,
+   -0.838
+  ]
+ },
+ "ablation_gate": {
+  "confident_error": [
+   -0.0268,
+   -0.0536,
+   -0.0089
+  ],
+  "coverage": [
+   -0.0446,
+   -0.0804,
+   -0.0089
+  ]
+ },
+ "memory": {
+  "not_finite": 4,
+  "of": 760,
+  "median_gap": 1.9495411801806881
+ }
+}

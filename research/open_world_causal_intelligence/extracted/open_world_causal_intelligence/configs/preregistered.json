@@ -1,0 +1,92 @@
+{
+ "written": "before any run with a held-out family or a test seed; the commit that adds this file precedes the commit that adds results/full",
+ "development_seeds": "101-138 (world A), 101-106 and 133-136 (world B): design, thresholds of the rivals",
+ "test_seeds": {
+  "world_a": "7001-7020",
+  "world_b": "7101-7110"
+ },
+ "families": {
+  "known": "the 16 scenarios of the previous study (4 healthy)",
+  "development": "V-sensor gain, V-sensor offset, quadratic drag, contact drop, thermistor gain: used for design; reported apart",
+  "held_out": "the 18 families marked held-out in src/openw/faults.py; none has been simulated with a diagnosis method before this file"
+ },
+ "thresholds": {
+  "detect": 26.57,
+  "reject": 44.45,
+  "misfit": -1.39,
+  "change": 36.04
+ },
+ "thresholds_rule": "95 % quantile on healthy and known-cause development episodes (experiments/thresholds.py)",
+ "settings": {
+  "alpha": 0.05,
+  "confidence": 0.95,
+  "max_steps": 6,
+  "budget": 40.0,
+  "each experiment": "at most once"
+ },
+ "primary_method": "falsify",
+ "secondary_method": "long (10 experiments, budget 80): reported apart, never used for a target",
+ "separable": "an unknown-fault episode is demonstrably distinguishable if, with every experiment of the menu run once (no budget), the best hypothesis with an open law beats the best one without by log 20 or more",
+ "confident_error": "scores wrong, missed, false alarm, partial of src/openw/scoring.py (strict: a definite statement that is not completely true)",
+ "intervals": "95 %, bootstrap over motors (2000 resamples)",
+ "criteria": [
+  [
+   "P1",
+   "confident errors on held-out unknown faults that are demonstrably distinguishable, world A",
+   "< 0.05"
+  ],
+  [
+   "P2",
+   "exact diagnosis of the 12 known faults, world A",
+   ">= 0.90"
+  ],
+  [
+   "P3",
+   "false alarms on the 4 healthy scenarios, world A",
+   "< 0.05"
+  ],
+  [
+   "P4",
+   "coverage (a definite statement) on held-out unknown faults, world A",
+   ">= 0.50"
+  ],
+  [
+   "P5",
+   "right component named or localised on held-out unknown faults: better than every rival, paired 95 % interval above 0",
+   "true"
+  ],
+  [
+   "P6",
+   "a held-out single law that is in the dictionary is named as that law when the claim is an open law at the right place",
+   ">= 0.80"
+  ],
+  [
+   "P7",
+   "mean intervention cost not above the previous greedy planner by more than 20 %, known faults",
+   "true"
+  ],
+  [
+   "P8",
+   "true peaks inside the envelope in every episode of the proposed method: winding 70 C, 330 rad/s, 5 A",
+   "0 violations"
+  ],
+  [
+   "P9",
+   "true open class wrongly excluded by its e-value, held-out single faults",
+   "<= 0.05"
+  ],
+  [
+   "P10",
+   "confident errors on held-out unknown faults that are demonstrably distinguishable, world B",
+   "< 0.05"
+  ],
+  [
+   "P11",
+   "same verdict from the bounded memory as from the full record, world A",
+   ">= 0.90"
+  ]
+ ],
+ "expected_failures": "P2 and P7: on development motors the proposed method leaves about one known fault in five open and costs more. P11: about 0.7 on development motors.",
+ "amendment_1": "The first start of the final runs was stopped after 9 minutes because the log showed non-finite numbers. No result file existed and no score had been seen. Fix: the evidence falls back to the prior mean as expansion point where the model or a covariance breaks down (evidence.usable). Thresholds, seeds, families and criteria unchanged.",
+ "amendment_2": "The block 7017-7020 of world A stopped with a division by zero in the motor model at a non-physical trial point. Fix: the solver treats this like any other point where the model makes no prediction. Only that block was run again with the fix. The aggregate scores printed for the first block (7001-7004) had been seen by then; nothing else was changed. Episodes that had finished cannot be affected, because the exception would have stopped them."
+}

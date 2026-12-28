@@ -1,0 +1,510 @@
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/evidence.py:247: RuntimeWarning: invalid value encountered in sqrt
+  if np.max(np.abs(step) / np.sqrt(np.diag(S))) < .1:
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+753 s, 1672 rows
+falsify                  {'exact': 0.474, 'open': 0.336, 'localised': 0.132, 'qualified': 0.039, 'wrong': 0.02} cost 15.8
+sparse identification    {'exact': 0.638, 'wrong': 0.283, 'missed': 0.026, 'partial': 0.026, 'false alarm': 0.026} cost 15.8
+bounded memory           {'open': 0.414, 'exact': 0.342, 'localised': 0.092, 'wrong': 0.072, 'qualified': 0.066, 'detected': 0.013} cost 15.8
+information              {'exact': 0.559, 'open': 0.283, 'localised': 0.079, 'qualified': 0.046, 'wrong': 0.026, 'partial': 0.007} cost 18.1
+long                     {'exact': 0.632, 'open': 0.217, 'localised': 0.112, 'wrong': 0.026, 'qualified': 0.013} cost 23.7
+closed greedy            {'exact': 0.454, 'wrong': 0.368, 'open': 0.138, 'missed': 0.033, 'partial': 0.007} cost 8.2
+open-set rejection       {'exact': 0.421, 'detected': 0.283, 'wrong': 0.151, 'open': 0.099, 'unexplained': 0.033, 'missed': 0.007, 'partial': 0.007} cost 8.2
+old greedy               {'exact': 0.474, 'wrong': 0.23, 'detected': 0.197, 'open': 0.053, 'missed': 0.033, 'partial': 0.013} cost 6.3
+old witness              {'exact': 0.467, 'wrong': 0.211, 'detected': 0.197, 'open': 0.099, 'missed': 0.026} cost 6.5
+residual bank            {'exact': 0.375, 'detected': 0.243, 'missed': 0.178, 'wrong': 0.151, 'unexplained': 0.053} cost 34.9
+change detection         {'alarm': 0.586, 'quiet': 0.414} cost 34.9
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/seek/model.py:201: RuntimeWarning: invalid value encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:234: RuntimeWarning: invalid value encountered in add
+  return C + np.outer(v, v) * (same + .25 * both)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in add
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+757 s, 1672 rows
+falsify                  {'exact': 0.52, 'open': 0.336, 'localised': 0.079, 'qualified': 0.039, 'wrong': 0.02, 'detected': 0.007} cost 16.3
+sparse identification    {'exact': 0.625, 'wrong': 0.283, 'false alarm': 0.033, 'partial': 0.033, 'missed': 0.026} cost 16.3
+bounded memory           {'exact': 0.434, 'open': 0.368, 'localised': 0.066, 'wrong': 0.046, 'detected': 0.039, 'qualified': 0.039, 'false alarm': 0.007} cost 16.3
+information              {'exact': 0.533, 'open': 0.289, 'localised': 0.086, 'qualified': 0.059, 'wrong': 0.02, 'detected': 0.007, 'partial': 0.007} cost 17.1
+long                     {'exact': 0.658, 'open': 0.204, 'localised': 0.079, 'wrong': 0.033, 'qualified': 0.02, 'detected': 0.007} cost 22.6
+closed greedy            {'exact': 0.48, 'wrong': 0.375, 'open': 0.092, 'partial': 0.039, 'missed': 0.013} cost 7.9
+open-set rejection       {'exact': 0.454, 'detected': 0.257, 'wrong': 0.171, 'open': 0.053, 'partial': 0.039, 'unexplained': 0.026} cost 7.9
+old greedy               {'exact': 0.467, 'wrong': 0.224, 'detected': 0.224, 'open': 0.046, 'partial': 0.02, 'missed': 0.013, 'unexplained': 0.007} cost 6.6
+old witness              {'exact': 0.461, 'detected': 0.224, 'wrong': 0.211, 'open': 0.059, 'partial': 0.026, 'missed': 0.013, 'unexplained': 0.007} cost 6.5
+residual bank            {'exact': 0.382, 'missed': 0.211, 'detected': 0.211, 'wrong': 0.138, 'unexplained': 0.046, 'partial': 0.013} cost 34.7
+change detection         {'alarm': 0.618, 'quiet': 0.382} cost 34.7
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:183: RuntimeWarning: overflow encountered in divide
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: invalid value encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in add
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+832 s, 1672 rows
+falsify                  {'exact': 0.566, 'open': 0.289, 'localised': 0.079, 'qualified': 0.033, 'wrong': 0.02, 'detected': 0.007, 'missed': 0.007} cost 16.4
+sparse identification    {'exact': 0.651, 'wrong': 0.257, 'missed': 0.039, 'false alarm': 0.026, 'partial': 0.026} cost 16.4
+bounded memory           {'exact': 0.408, 'open': 0.362, 'localised': 0.079, 'qualified': 0.066, 'wrong': 0.046, 'detected': 0.039} cost 16.4
+information              {'exact': 0.533, 'open': 0.309, 'localised': 0.092, 'qualified': 0.046, 'wrong': 0.02} cost 18.3
+long                     {'exact': 0.743, 'open': 0.138, 'localised': 0.072, 'qualified': 0.02, 'wrong': 0.013, 'detected': 0.007, 'missed': 0.007} cost 23.3
+closed greedy            {'exact': 0.454, 'wrong': 0.349, 'open': 0.112, 'missed': 0.066, 'partial': 0.02} cost 7.9
+open-set rejection       {'exact': 0.414, 'detected': 0.27, 'wrong': 0.158, 'open': 0.053, 'missed': 0.046, 'unexplained': 0.039, 'partial': 0.02} cost 7.9
+old greedy               {'exact': 0.474, 'detected': 0.243, 'wrong': 0.191, 'open': 0.033, 'missed': 0.033, 'partial': 0.02, 'unexplained': 0.007} cost 6.6
+old witness              {'exact': 0.461, 'detected': 0.243, 'wrong': 0.178, 'open': 0.072, 'missed': 0.026, 'partial': 0.02} cost 6.8
+residual bank            {'exact': 0.375, 'missed': 0.237, 'detected': 0.224, 'wrong': 0.125, 'unexplained': 0.026, 'partial': 0.013} cost 34.7
+change detection         {'alarm': 0.586, 'quiet': 0.414} cost 34.7
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:234: RuntimeWarning: invalid value encountered in add
+  return C + np.outer(v, v) * (same + .25 * both)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+758 s, 1672 rows
+falsify                  {'exact': 0.526, 'open': 0.27, 'localised': 0.105, 'qualified': 0.053, 'wrong': 0.033, 'partial': 0.007, 'detected': 0.007} cost 16.4
+sparse identification    {'exact': 0.645, 'wrong': 0.283, 'partial': 0.033, 'false alarm': 0.026, 'missed': 0.013} cost 16.4
+bounded memory           {'open': 0.428, 'exact': 0.362, 'localised': 0.059, 'qualified': 0.046, 'wrong': 0.046, 'detected': 0.046, 'partial': 0.013} cost 16.4
+information              {'exact': 0.546, 'open': 0.283, 'localised': 0.079, 'qualified': 0.046, 'wrong': 0.039, 'partial': 0.007} cost 17.9
+long                     {'exact': 0.717, 'open': 0.118, 'localised': 0.066, 'wrong': 0.053, 'qualified': 0.026, 'missed': 0.007, 'partial': 0.007, 'detected': 0.007} cost 23.3
+closed greedy            {'exact': 0.474, 'wrong': 0.342, 'open': 0.105, 'missed': 0.046, 'partial': 0.033} cost 7.3
+open-set rejection       {'exact': 0.461, 'detected': 0.289, 'wrong': 0.151, 'open': 0.046, 'partial': 0.033, 'unexplained': 0.013, 'missed': 0.007} cost 7.3
+old greedy               {'exact': 0.474, 'detected': 0.217, 'wrong': 0.197, 'open': 0.046, 'missed': 0.033, 'partial': 0.033} cost 6.2
+old witness              {'exact': 0.454, 'detected': 0.23, 'wrong': 0.191, 'open': 0.072, 'partial': 0.033, 'missed': 0.02} cost 6.3
+residual bank            {'exact': 0.395, 'detected': 0.23, 'missed': 0.217, 'wrong': 0.138, 'unexplained': 0.02} cost 34.8
+change detection         {'alarm': 0.599, 'quiet': 0.401} cost 34.8
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:138: RuntimeWarning: overflow encountered in matmul
+  return .5 * (np.trace(A[:, :-1]) - len(d) + d @ A[:, -1] + np.linalg.slogdet(Cq)[1] - np.linalg.slogdet(Cp)[1])
+src/openw/policy.py:138: RuntimeWarning: invalid value encountered in matmul
+  return .5 * (np.trace(A[:, :-1]) - len(d) + d @ A[:, -1] + np.linalg.slogdet(Cq)[1] - np.linalg.slogdet(Cp)[1])
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "experiments/run.py", line 59, in job
+    first = engine.update(data)
+  File "src/openw/evidence.py", line 298, in update
+    value, x, C, fit, _ = self.refined(data, self.labels[j], self.start(self.labels[j], marg, x0))
+                          ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/openw/evidence.py", line 224, in refined
+    H, g, c, n = safe(data.normal, x, active, v)
+                 ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "src/openw/evidence.py", line 147, in safe
+    out = f(x, active, v)
+  File "src/openw/evidence.py", line 40, in normal
+    y0, S, A = s.linear(self.base, x, active)
+               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "src/openw/physics.py", line 177, in linear
+    big, ends = _sens(base, x, STEP_X, active, *self._args())
+                ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ZeroDivisionError: division by zero
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "experiments/run.py", line 142, in <module>
+    out = pool.map(job, work, chunksize=1)
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 774, in get
+    raise self._value
+ZeroDivisionError: division by zero
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:25: RuntimeWarning: invalid value encountered in reduce
+  return -np.inf if a.size == 0 else float(np.logaddexp.reduce(a))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/evidence.py:243: RuntimeWarning: overflow encountered in multiply
+  D = damp * np.diag(np.diag(Ha + Q))
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:138: RuntimeWarning: overflow encountered in matmul
+  return .5 * (np.trace(A[:, :-1]) - len(d) + d @ A[:, -1] + np.linalg.slogdet(Cq)[1] - np.linalg.slogdet(Cp)[1])
+src/openw/policy.py:184: RuntimeWarning: invalid value encountered in multiply
+  reach = (gains * st.allowed[:, None]).sum(0)
+src/openw/policy.py:188: RuntimeWarning: invalid value encountered in multiply
+  return (weight * np.minimum(gains, 1.5 * gap) / gap * (reach >= gap)).sum(1)
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+729 s, 1140 rows
+falsify                  {'open': 0.458, 'exact': 0.4, 'wrong': 0.079, 'localised': 0.053, 'partial': 0.005, 'qualified': 0.005} cost 17.8
+sparse identification    {'exact': 0.516, 'wrong': 0.347, 'false alarm': 0.074, 'partial': 0.037, 'missed': 0.026} cost 17.8
+bounded memory           {'open': 0.568, 'exact': 0.221, 'wrong': 0.111, 'localised': 0.058, 'detected': 0.016, 'partial': 0.011, 'false alarm': 0.011, 'qualified': 0.005} cost 17.8
+closed greedy            {'exact': 0.405, 'wrong': 0.379, 'open': 0.142, 'missed': 0.047, 'partial': 0.021, 'false alarm': 0.005} cost 9.1
+open-set rejection       {'exact': 0.316, 'detected': 0.305, 'wrong': 0.153, 'unexplained': 0.111, 'open': 0.074, 'partial': 0.021, 'missed': 0.016, 'false alarm': 0.005} cost 9.1
+old greedy               {'exact': 0.426, 'wrong': 0.221, 'detected': 0.221, 'open': 0.079, 'missed': 0.026, 'unexplained': 0.016, 'partial': 0.005, 'false alarm': 0.005} cost 7.4
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/seek/infer.py:156: RuntimeWarning: invalid value encountered in sqrt
+  move = np.max(np.abs(new - t) / np.sqrt(np.diag(P)))
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:204: RuntimeWarning: invalid value encountered in divide
+  w = b.prob[slots] / b.prob[slots].sum()
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+765 s, 1140 rows
+falsify                  {'open': 0.437, 'exact': 0.374, 'localised': 0.095, 'wrong': 0.063, 'qualified': 0.011, 'detected': 0.011, 'partial': 0.011} cost 17.3
+sparse identification    {'exact': 0.532, 'wrong': 0.332, 'false alarm': 0.084, 'partial': 0.042, 'missed': 0.011} cost 17.3
+bounded memory           {'open': 0.511, 'exact': 0.2, 'wrong': 0.1, 'localised': 0.1, 'detected': 0.058, 'qualified': 0.016, 'partial': 0.016} cost 17.3
+closed greedy            {'exact': 0.453, 'wrong': 0.353, 'open': 0.137, 'missed': 0.047, 'partial': 0.011} cost 8.9
+open-set rejection       {'exact': 0.384, 'detected': 0.326, 'wrong': 0.121, 'unexplained': 0.079, 'open': 0.053, 'missed': 0.026, 'partial': 0.011} cost 8.9
+old greedy               {'exact': 0.447, 'detected': 0.211, 'wrong': 0.2, 'open': 0.053, 'missed': 0.053, 'partial': 0.032, 'unexplained': 0.005} cost 7.9
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in add
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/physics.py:183: RuntimeWarning: invalid value encountered in subtract
+  S[:, active] = (Y[:, 1:len(active) + 1] - y0[:, None]) / STEP_X[active]
+src/openw/physics.py:184: RuntimeWarning: invalid value encountered in subtract
+  return y0, S, (Y[:, -2:] - y0[:, None]) / .1
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: overflow encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+src/openw/policy.py:165: RuntimeWarning: divide by zero encountered in log
+  gap = np.log(st.set["confidence"] / (1 - st.set["confidence"])) - np.log(mass[L]) + np.log(max(mass[r], 1e-300))
+src/openw/policy.py:129: RuntimeWarning: invalid value encountered in matmul
+  table.append([(s.predict(base, b.mean[j])[0], Cs[VARIANTS.index(b.labels[j].variant)] + S @ b.cov[j] @ S.T) for j in slots])
+src/seek/model.py:201: RuntimeWarning: overflow encountered in matmul
+  return C + A @ np.diag([.17**2, cfg["gap_sd"] ** 2]) @ A.T
+/usr/local/lib/python3.13/site-packages/numpy/_core/numeric.py:990: RuntimeWarning: overflow encountered in multiply
+  return multiply(a.ravel()[:, newaxis], b.ravel()[newaxis, :], out)
+src/openw/physics.py:245: RuntimeWarning: invalid value encountered in matmul
+  out.append(C + D + .25 * np.sqrt(D) @ (both * (chan[:, None] == chan[None])) @ np.sqrt(D))
+/usr/local/lib/python3.13/site-packages/numpy/linalg/_linalg.py:2371: RuntimeWarning: invalid value encountered in slogdet
+  sign, logdet = _umath_linalg.slogdet(a, signature=signature)
+635 s, 608 rows
+posterior                {'exact': 0.569, 'open': 0.293, 'localised': 0.105, 'wrong': 0.026, 'missed': 0.003, 'detected': 0.003} cost 15.1
+nometer                  {'exact': 0.474, 'open': 0.359, 'localised': 0.105, 'qualified': 0.039, 'wrong': 0.02, 'detected': 0.003} cost 16.3
+finished
