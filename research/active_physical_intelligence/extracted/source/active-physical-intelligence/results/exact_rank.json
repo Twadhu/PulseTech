@@ -1,0 +1,196 @@
+{
+ "loaded running": {
+  "magnet vs encoder, J anchored": [
+   "K",
+   "g_w",
+   "tc",
+   "b"
+  ],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "J"
+  ],
+  "all physical + current and speed gains": [
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_w"
+  ]
+ },
+ "loaded running (arbitrary load)": {
+  "magnet vs encoder, J anchored": [
+   "K",
+   "g_w",
+   "tc",
+   "b"
+  ],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "J"
+  ],
+  "all physical + current and speed gains": [
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_w"
+  ]
+ },
+ "loaded running + loaded coast": {
+  "magnet vs encoder, J anchored": [
+   "K",
+   "g_w",
+   "tc",
+   "b"
+  ],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "J"
+  ],
+  "all physical + current and speed gains": [
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_w"
+  ]
+ },
+ "loaded running + loaded coast (arbitrary load)": {
+  "magnet vs encoder, J anchored": [
+   "K",
+   "g_w",
+   "tc",
+   "b"
+  ],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "J"
+  ],
+  "all physical + current and speed gains": [
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_w"
+  ]
+ },
+ "idle running": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [],
+  "all physical + current and speed gains": [
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_w"
+  ]
+ },
+ "idle coast": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "R"
+  ],
+  "all physical + current and speed gains": [
+   "R",
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_i",
+   "g_w"
+  ]
+ },
+ "idle running + idle coast": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [
+   "K",
+   "g_w",
+   "tc",
+   "b",
+   "J"
+  ],
+  "all physical, sensors trusted": [],
+  "all physical + current and speed gains": [
+   "K",
+   "J",
+   "b",
+   "tc",
+   "g_w"
+  ]
+ },
+ "idle running + idle coast + tachometer": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [],
+  "all physical, sensors trusted": [],
+  "all physical + current and speed gains": []
+ },
+ "idle running + idle coast + tachometer + clamp": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [],
+  "all physical, sensors trusted": [],
+  "all physical + current and speed gains": []
+ },
+ "loaded running + tachometer": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "J"
+  ],
+  "all physical + current and speed gains": [
+   "J"
+  ]
+ },
+ "loaded running + tachometer (arbitrary load)": {
+  "magnet vs encoder, J anchored": [],
+  "magnet vs encoder, J free": [
+   "J"
+  ],
+  "all physical, sensors trusted": [
+   "J"
+  ],
+  "all physical + current and speed gains": [
+   "J"
+  ]
+ }
+}

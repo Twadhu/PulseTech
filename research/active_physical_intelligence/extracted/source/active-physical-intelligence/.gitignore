@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+results/dev*
+results/full/
+results/round1_full/
+results/follow/
