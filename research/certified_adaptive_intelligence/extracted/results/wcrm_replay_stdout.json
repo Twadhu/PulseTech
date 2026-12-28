@@ -1,0 +1,17 @@
+{
+  "scope": "Exact rational algebra sanity checks only; not diagnostic performance or hardware validation.",
+  "seed": 71090,
+  "witness_containment_cases": 2000,
+  "quantized_containment_cases": 2000,
+  "suffix_identity_cases": 500,
+  "ABA_smooth_interval": [
+    "1/8",
+    "53/200"
+  ],
+  "ABA_abrupt_interval": [
+    "-33/40",
+    "243/200"
+  ],
+  "identical_worlds_check": true,
+  "status": "pass"
+}
