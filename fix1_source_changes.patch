@@ -1,0 +1,79 @@
+diff --git a/src/tempo/bench.py b/src/tempo/bench.py
+index a8b12a6..0bba7e4 100644
+--- a/src/tempo/bench.py
++++ b/src/tempo/bench.py
+@@ -158,7 +158,7 @@ def candidates(b):
+ def live_sets(b):
+     """Every set of places that the evidence does not reject (e-value below 20)."""
+     out = {tuple(sorted(V.where_key(k))) for k, e in b.open_classes().items() if e < np.log(20)}
+-    own = max(b.log[j] for j in b.lead)
++    own = max((b.log[j] for j in b.lead), default=np.inf)  # empty: nothing could be fitted
+     for j in b.lead:  # classes without an unknown law have no e-value; they stay if their evidence is within the same factor of the best
+         if b.labels[j].key[1] is None and b.log[j] > own - np.log(20):
+             out.add(tuple(sorted(V.where_key(b.labels[j].key))))
+diff --git a/src/tempo/investigate.py b/src/tempo/investigate.py
+index 1d5f248..d2261fc 100644
+--- a/src/tempo/investigate.py
++++ b/src/tempo/investigate.py
+@@ -127,6 +127,11 @@ def same_place(claim):
+     return [(claim[0] - {c}, HOME[c]) for c in claim[0]]
+ 
+ 
++def nothing_fits(verdict):
++    """No hypothesis could be fitted to the data. The remaining numbers come from the linear screen only: nothing may be stated from them."""
++    return dict(verdict, kind="ambiguous", law=None, components=None, unverified=[])
++
++
+ class State:
+     def __init__(self, engine, experiments, context, belief, data, envelope, settings, watcher):
+         self.__dict__.update(engine=engine, menu=experiments, context=context, belief=belief, data=data, set=settings)
+@@ -322,7 +327,7 @@ def investigate(policy, machine, engine, experiments, start, belief=None, settin
+     machine.peak[:] = (-1e9, 0, 0)
+     ended = "stated"
+     checks, stated = settings.get("confirm", 0), None
+-    while stop is None:
++    while stop is None and belief.lead:
+         if verdict["kind"] not in ("ambiguous", "localised"):
+             if not checks or verdict["kind"] == "outside" or len(trace) >= settings["max_steps"]:
+                 break
+@@ -363,7 +368,9 @@ def investigate(policy, machine, engine, experiments, start, belief=None, settin
+         verdict = claims(belief, settings)
+         spent += float(st.cost[k])
+         trace.append(dict(name=experiments[k].name, cost=float(st.cost[k]), allowed=int(st.allowed.sum()), cut=stop is not None))
+-    if verdict["kind"] == "ambiguous" and stop is None:
++    if not belief.lead:  # fix 1: no statement, no further experiment, and no return to an earlier statement
++        verdict, stated, ended = nothing_fits(verdict), None, "no hypothesis fits"
++    elif verdict["kind"] == "ambiguous" and stop is None:
+         verdict = claims(belief, settings, getattr(policy, "hopeless", ()), final=True)
+     if stated and stop is None and verdict["kind"] in ("ambiguous", "localised", "at least") and verdict["top"] == stated["top"] and verdict["p"] >= settings["keep"]:
+         # The second look was voluntary. The statement had already met its level, and a level that holds at every stopping time holds here
+diff --git a/src/tempo/pairs.py b/src/tempo/pairs.py
+index 332c33e..1856207 100644
+--- a/src/tempo/pairs.py
++++ b/src/tempo/pairs.py
+@@ -425,6 +425,8 @@ class PairEngine(Engine):
+         return self.extend(data, b)
+ 
+     def extend(self, data, b):
++        if not b.lead:  # fix 1: no hypothesis has a joint mode; there is no first mechanism to put a second one beside
++            return b
+         try:
+             frame, _ = self.frame(data, b.at)
+             frame.rows = sum(len(z) for _, z in data.items)
+@@ -535,8 +537,14 @@ class PairEngine(Engine):
+                 if d.parts[1][0] in FAULT:
+                     turns.append(d.parts[::-1])
+                 for (p, s), (q, _) in turns:  # hold one mechanism, screen every time scale of the other
+-                    found = [(v, e) for v, e in self.screen(data, frame, plain(self.h((), p, s)), r[1], {p: r[5][p]}, (1.0,), 0.0) if q in e.places() and not e.modes]
+-                    zero = next(v for v, e in found if name(e) == name(d))
++                    try:  # fix 2: as at the first call. Without a screen the pairs refined so far stay as they are
++                        found = self.screen(data, frame, plain(self.h((), p, s)), r[1], {p: r[5][p]}, (1.0,), 0.0)
++                    except (Outside, np.linalg.LinAlgError, ZeroDivisionError, ValueError):
++                        continue
++                    found = [(v, e) for v, e in found if q in e.places() and not e.modes]
++                    zero = next((v for v, e in found if name(e) == name(d)), None)
++                    if zero is None:  # the reference pair itself was not finite: the others cannot be put on its scale
++                        continue
+                     for v, e in found:
+                         if name(e) not in have:
+                             have.add(name(e))
