@@ -1,0 +1,105 @@
+{
+ "status": "frozen before any held-out run",
+ "development_seeds": [
+  101,
+  102,
+  103,
+  104,
+  105,
+  106
+ ],
+ "zone": {
+  "offset": {
+   "eps": 0.016,
+   "margin": 0.025,
+   "cells": 1,
+   "radius": 1000000000.0,
+   "lipschitz": 0.0,
+   "label_step": 0.0,
+   "slope_prior": 0.0,
+   "aid": 0.0
+  },
+  "emf": {
+   "eps": 0.0022,
+   "margin": 0.005,
+   "cells": 1,
+   "radius": 1000000000.0,
+   "lipschitz": 0.0,
+   "label_step": 0.0,
+   "slope_prior": 0.0,
+   "aid": 0.0
+  },
+  "friction": {
+   "eps": 0.025,
+   "margin": 0.13,
+   "cells": 24,
+   "radius": 2.0,
+   "lipschitz": 0.006,
+   "label_step": 0.0,
+   "slope_prior": 0.01,
+   "aid": 0.005
+  },
+  "resistance": {
+   "eps": 0.032,
+   "margin": 0.035,
+   "cells": 1,
+   "radius": 1000000000.0,
+   "lipschitz": 0.0,
+   "label_step": 0.0,
+   "slope_prior": 0.0,
+   "aid": 0.03
+  },
+  "cooling": {
+   "eps": 0.017,
+   "margin": 0.05,
+   "cells": 24,
+   "radius": 3.0,
+   "lipschitz": 0.01,
+   "label_step": 0.8,
+   "slope_prior": 0.0,
+   "aid": 0.0
+  },
+  "jump": 1.6,
+  "jump_margin": 2.0,
+  "growth": 1000000000.0,
+  "patience": 3,
+  "reopen": 0.35,
+  "certified": true,
+  "retain": 0.0,
+  "two_phase": true,
+  "windows": [
+   [
+    240,
+    0.12,
+    0.3
+   ],
+   [
+    480,
+    0.1,
+    0.3
+   ],
+   [
+    900,
+    0.047,
+    0.3
+   ]
+  ],
+  "charts": [
+   [
+    0,
+    1.0,
+    0.025
+   ],
+   [
+    1,
+    1.0,
+    0.005
+   ],
+   [
+    3,
+    0.2,
+    0.045
+   ]
+  ]
+ }
+}

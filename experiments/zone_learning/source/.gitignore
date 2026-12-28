@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.cache/
+benchmark/
+results/dev_*.json
+results/full/
